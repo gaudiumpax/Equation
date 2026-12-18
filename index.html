@@ -88,6 +88,11 @@ main>*{max-width:860px;margin-inline:auto}
 .vr{display:grid;grid-template-columns:subgrid;grid-column:1/-1;border-radius:8px;overflow:hidden;background:var(--bg)}
 .vr>.vs{min-width:64px;display:flex;flex-wrap:wrap;gap:0 4px;align-items:center;justify-content:center;background:var(--variables);padding:8px 12px;font-size:18px}.vs .m{padding:2px 4px}@media(max-width:760px){.vr>.vs{padding:6px 4px;font-size:15px}.vr>.vt{padding-inline:10px}}
 .vr>.vt{padding:9px 14px;align-self:center;white-space:pre-wrap;overflow-wrap:anywhere}.vr>.vw{grid-column:1/-1;padding:9px 14px}
+.vrow{display:grid;grid-template-columns:104px minmax(0,1fr) 44px;gap:6px;margin-bottom:6px;align-items:start}
+.in .vrow input{font:16px ui-monospace,Menlo,Consolas,monospace;text-align:center;min-height:44px;padding:9px 6px}
+.in .vrow textarea{min-height:44px;max-height:none;font:16px/1.45 'Instrument Sans',system-ui,sans-serif;padding:10px 12px;resize:none;overflow:hidden}
+.vrow .x{min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-size:20px;line-height:1}
+.vhead{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px;font-size:14px;font-weight:600;margin-bottom:4px}
 .bad-tex{color:var(--err);font-family:ui-monospace,monospace;font-size:15px}
 .in textarea,.in input{width:100%;border:1.5px solid color-mix(in srgb,var(--c) 70%,var(--ink));border-radius:8px;background:var(--bg);padding:10px 12px}
 .in textarea{min-height:110px;resize:vertical;font:16px/1.5 ui-monospace,Menlo,Consolas,monospace;field-sizing:content;max-height:50vh}
@@ -411,6 +416,7 @@ function editor(v){
   const E=S.edit,fs=F.map(([k,l,hint])=>{
     if(k==='figures')return field(k,l,E.d[k].length?String(E.d[k].length):'',(box,tag)=>figEdit(E,box,tag));
     const brief=()=>(E.d[k]||'').trim().replace(/\s+/g,' ').slice(0,60);
+    if(k==='variables'&&!/\$\$|\\\[|\\begin\{/.test(E.d[k]||''))return field(k,l,brief(),(box,tag)=>varEdit(E,box,tag,brief));
     return field(k,l,brief(),(box,tag)=>{
       const i=SHORT.has(k)?el('input',{id:'e-'+k,value:E.d[k]||'',autocomplete:'off'}):el('textarea',{id:'e-'+k,value:E.d[k]||'',spellcheck:false});
       if(k==='topic'||k==='subtopic')i.setAttribute('list','dl-'+k);
@@ -428,6 +434,36 @@ function editor(v){
   v.replaceChildren(el('div',{className:'head'},el('h2',{textContent:E.isNew?'New record':'Edit record'})),
     el('div',{className:'row acts'},save,el('button',{className:'b',textContent:'Cancel',onclick:async()=>{if(await leave()){close();S.v=S.sel?'rec':'list';all()}}}),allBtn(fs)),...fs);
   dlSub()}
+/* ---------- variables: one row per symbol ---------- */
+function toRows(t){const rows=[];
+  for(const l of (t||'').split('\n')){if(!l.trim())continue;const r=varRow(l),last=rows.at(-1);
+    if(r)rows.push({s:r.s,t:r.t});else if(last)last.t+=(last.t?'\n':'')+l.trim();else rows.push({s:'',t:l.trim()})}
+  return rows.map(r=>({s:/^\$((?:\\.|[^$\\])+)\$$/.exec(r.s)?.[1]??r.s,t:r.t}))}
+const fromRows=a=>a.filter(r=>r.s.trim()||r.t.trim()).map(r=>{const q=r.s.trim(),t=r.t.trim();
+  return q?(/\$|\\\(/.test(q)?q:'$'+q+'$')+(t?' '+t:''):t}).join('\n');
+function varEdit(E,box,tag,brief){
+  const rows=toRows(E.d.variables);if(!rows.length)rows.push({s:'',t:''});
+  const p=el('div',{className:'tex prev'}),list=el('div');
+  const grow=a=>{a.style.height='auto';a.style.height=a.scrollHeight+3+'px'};
+  const save=()=>{E.d.variables=fromRows(rows);tag.textContent=brief();tex(p,'variables',E.d.variables);keep()};
+  const draw=(focus,part='s')=>{
+    list.replaceChildren(...rows.map((r,i)=>{
+      const a=el('input',{id:'v-s'+i,value:r.s,autocomplete:'off',spellcheck:false,placeholder:'m'}),b=el('textarea',{id:'v-t'+i,value:r.t,rows:1,placeholder:'What it stands for, with maths between $ signs'});
+      a.setAttribute('aria-label',`Symbol ${i+1}`);b.setAttribute('aria-label',`Meaning of symbol ${i+1}`);
+      a.oninput=()=>{r.s=a.value;save()};b.oninput=()=>{r.t=b.value;grow(b);save()};
+      a.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();b.focus()}
+        else if(e.key==='Backspace'&&!a.value&&!b.value&&rows.length>1){e.preventDefault();rows.splice(i,1);save();draw(Math.max(0,i-1),'t')}};
+      b.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();rows.splice(i+1,0,{s:'',t:''});draw(i+1)}};
+      const x=el('button',{type:'button',className:'x',textContent:'×',title:'Remove this line',onclick:()=>{rows.splice(i,1);if(!rows.length)rows.push({s:'',t:''});save();draw(Math.min(i,rows.length-1))}});
+      x.setAttribute('aria-label',`Remove line ${i+1}`);
+      return el('div',{className:'vrow'},a,b,x)}));
+    list.querySelectorAll('textarea').forEach(grow);
+    if(focus!=null)$((part==='t'?'v-t':'v-s')+focus)?.focus()};
+  draw();tex(p,'variables',E.d.variables);
+  box.append(el('p',{textContent:'Type each symbol in the small box, without $ signs, for example k_B or \\lambda. Press Enter to move on and to start a new line.'}),
+    el('div',{className:'vhead'},el('span',{textContent:'Symbol'}),el('span',{textContent:'Meaning'})),list,
+    el('button',{type:'button',className:'b',textContent:'Add a line',onclick:()=>{rows.push({s:'',t:''});draw(rows.length-1)}}),p)}
+
 /* ---------- figures ---------- */
 function figEdit(E,box,tag){
   const a=E.d.figures,again=()=>{tag.textContent=a.length?String(a.length):'';figEdit(E,box,tag);keep()};
