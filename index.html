@@ -17,7 +17,7 @@
 </style>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#190a1f);--ink:light-dark(#22092b,#f6ecf9);--soft:light-dark(#6b5573,#bda9c4);--line:light-dark(#e2d8e6,#402a49);--side:light-dark(#f5eef7,#22102a);--plum:#3a1248;--sun:#ffd400;--err:light-dark(#b3001e,#ff9aa8);
---name:light-dark(#ff9c8a,#8f3324);--topic:light-dark(#ffb84d,#855000);--subtopic:light-dark(#f7e04b,#6b5f00);--equation:light-dark(#86b8ff,#1f4f9c);--variables:light-dark(#8fdc8a,#25682a);--explanation:light-dark(#c9a6ff,#5f38a0);--figures:light-dark(#bcc6d4,#465361);--related:light-dark(#6fdcd6,#0f6461);--additional:light-dark(#ffa3d1,#8c2a5e)}
+--name:light-dark(#ff9c8a,#8f3324);--labels:light-dark(#ffb84d,#855000);--topic:light-dark(#ffb84d,#855000);--subtopic:light-dark(#f7e04b,#6b5f00);--equation:light-dark(#86b8ff,#1f4f9c);--variables:light-dark(#8fdc8a,#25682a);--explanation:light-dark(#c9a6ff,#5f38a0);--figures:light-dark(#bcc6d4,#465361);--related:light-dark(#6fdcd6,#0f6461);--additional:light-dark(#ffa3d1,#8c2a5e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%}
@@ -39,17 +39,23 @@ header{background:var(--plum);color:#fff;padding:14px max(16px,env(safe-area-ins
 header h1{font-size:30px}header small{font:500 16px 'Instrument Sans',sans-serif}
 header .b{border-color:transparent}header .dice{background:#fff;color:#22092b}
 header :focus-visible{outline-color:#fff}
-#tools{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:8px;padding:10px 16px;border-bottom:1px solid var(--line)}
-#tools input,#tools select{width:100%;height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
+#tools{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid var(--line)}
+#tools>input,#tools select{width:100%;height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
 header nav{display:flex;gap:4px;margin-right:auto}header nav button{min-height:44px;border:0;border-radius:8px;background:none;color:#fff;padding:0 14px;font-weight:600}header nav button[aria-current=true]{background:#ffffff2e;box-shadow:inset 0 -3px var(--sun)}
 body:not([data-page=eq]) :is(#tools,aside,#back,header .row){display:none}body:not([data-page=eq]) #app{grid-template-columns:minmax(0,1fr)}body:not([data-page=eq]) main{display:block!important}
-@media(max-width:640px){header nav{width:100%}header nav button{flex:1;padding:0 4px}#tools{grid-template-columns:1fr 1fr}#tools input{grid-column:1/-1}header h1{width:100%;font-size:26px}header .row{width:100%}header .b{flex:1 1 auto;padding:0 10px;font-size:15px}}
+@media(max-width:640px){header nav{width:100%}header nav button{flex:1;padding:0 4px}#tools{grid-template-columns:minmax(0,1fr)}header h1{width:100%;font-size:26px}header .row{width:100%}header .b{flex:1 1 auto;padding:0 10px;font-size:15px}}
+.fm{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.fm span{font-size:14px;color:var(--soft);margin-right:2px}
+.fm button{min-height:40px;border:1.5px solid var(--line);background:var(--bg);border-radius:8px;padding:0 12px;font-weight:600}.fm [aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.lbls{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;max-height:88px;overflow-y:auto}.lbls .none{font-size:14px;color:var(--soft)}
+.lf{min-height:34px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);padding:2px 12px;font-weight:500}.lf small{opacity:.65;font-size:13px}.lf[aria-pressed=true]{background:var(--labels);border-color:var(--labels)}
+.lchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.lab{display:inline-flex;align-items:center;gap:2px;background:var(--labels);border-radius:999px;padding:2px 2px 2px 12px;font-weight:500}.lab button{border:0;background:none;min-width:32px;min-height:32px;font-size:18px;border-radius:50%}
+.qlbls{display:grid;gap:8px}.qlbls>b{font-weight:600}.qlbls .lbls{max-height:150px}
 </style>
 <header><h1>Formula library</h1><nav aria-label="Sections"><button id="t-eq">Equations</button><button id="t-const">Constants</button><button id="t-sci">Scientists</button></nav><div class="row"><button class="b dice" id="rand">Random record</button><button class="b dice" id="quiz">Quiz</button><button class="b go" id="add">Add record</button></div></header>
 <div id="tools" role="search">
 <input id="q" type="search" placeholder="Search all fields" aria-label="Search all fields" autocomplete="off">
-<select id="ft" aria-label="Filter by topic"><option value="">All topics</option></select>
-<select id="fs" aria-label="Filter by subtopic"><option value="">All subtopics</option></select>
+<div class="fm" id="fm" role="group" aria-label="Show records with"><span>Match</span><button type="button" data-m="all">All labels</button><button type="button" data-m="any">Any label</button></div>
+<div class="lbls" id="lbls" aria-label="Filter by label"></div>
 </div>
 <style>
 #app{grid-row:3;display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);min-height:0}
@@ -100,7 +106,7 @@ main>*{max-width:860px;margin-inline:auto}
 .prev{margin-top:12px;min-height:28px}
 .prev:empty::before{content:"The typeset result appears here.";color:var(--soft);font-size:14px}
 .zero{display:grid;gap:22px;padding-top:2vh}.zero h2{font-size:clamp(28px,4vw,40px)}.zero p{margin:8px 0 0;max-width:56ch}
-.spines{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));height:min(38vh,300px);border-radius:10px;overflow:hidden}
+.spines{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));height:min(38vh,300px);border-radius:10px;overflow:hidden}
 .spines span{background:var(--c);writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;font-weight:600;padding:14px 0}
 #back{display:none;margin:0 0 14px}
 .lk{border:0;background:none;padding:0;font:inherit;color:inherit;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-align:left;overflow-wrap:anywhere}
@@ -124,7 +130,8 @@ body[data-game] #app{grid-template-columns:minmax(0,1fr)}body[data-game] :is(#to
 .opts button{min-height:60px;text-align:left;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 14px;font:600 18px/1.3 'STIX Two Text',Georgia,serif;overflow-wrap:anywhere}
 .opts button:hover:enabled{background:var(--side)}.opts button:disabled{cursor:default}
 .opts .yes,.say.yes{background:var(--variables);border-color:var(--variables)}.opts .no,.say.no{background:var(--name);border-color:var(--name)}
-.say.name{background:var(--side);font-size:22px}.say{border-radius:10px;padding:14px 16px;margin:14px 0;overflow-wrap:anywhere}.hint{margin-top:14px}
+.say.name{background:var(--side);font-size:22px}.say{border-radius:10px;padding:14px 16px;margin:14px 0;overflow-wrap:anywhere}.hint{margin-top:14px}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
+.kq dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0}.kq dt{color:var(--soft);align-self:center}.kq dd{margin:0;font-weight:500;overflow-wrap:anywhere}.kq .ask{text-align:center;font-size:clamp(22px,4vw,34px)}
 .sq{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px 28px;align-items:start}.sq .pic2{border:0;padding:0;border-radius:14px;overflow:hidden;background:var(--side);width:100%;min-height:200px;cursor:pointer}.sq .pic2:disabled{cursor:default}.sq img{display:block;width:100%;max-height:56vh;object-fit:contain}.sq h2{font-size:clamp(28px,4vw,40px);margin:0 0 14px}.sq dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0 0 18px}.sq dt{color:var(--soft)}.sq dd{margin:0;font-weight:500}.sq dd .nb{display:inline-block;margin:0 6px 4px 0}.sq p{margin:0 0 16px}
 @media(max-width:640px){.sq{grid-template-columns:minmax(0,1fr)}.sq img{max-height:44vh}}
 
@@ -160,6 +167,10 @@ body[data-game] #app{grid-template-columns:minmax(0,1fr)}body[data-game] :is(#to
 :is(#cdlg,#sdlg) :is(input,textarea){font-weight:400;width:100%;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}:is(#cdlg,#sdlg) textarea{min-height:76px;resize:vertical}:is(#cdlg,#sdlg) small{font-weight:400;font-size:14px;color:var(--soft)}
 .cp{background:color-mix(in srgb,var(--equation) 24%,var(--bg));border-radius:8px;padding:12px;min-height:52px;text-align:center;font-size:18px;overflow-x:auto}
 #zoom{max-width:none;width:min(96vw,1300px);background:#fff;color:#22092b;padding:14px}#zoom img{display:block;width:100%;height:min(78vh,900px);object-fit:contain}#zoom .row{justify-content:space-between;flex-wrap:nowrap;margin-top:10px}#zoom .b{background:#fff;border-color:#b9a9c0;flex:none}
+#idlg{max-width:min(580px,calc(100vw - 24px))}#idlg h2{font-size:28px;margin-bottom:10px}
+.imode{display:grid;gap:8px;margin-bottom:14px}.imode label{align-items:flex-start!important;padding:10px 12px!important}.imode input{margin-top:5px;flex:none}
+.imode span{display:grid;gap:2px}.imode small{font-weight:400;font-size:14px}
+#iwarn{background:light-dark(#ffe3e6,#5a1420);border-radius:8px;padding:10px 14px}
 dialog{border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding:22px;max-width:min(400px,calc(100vw - 32px))}dialog::backdrop{background:#1a0520a0}dialog p{margin:0 0 18px}dialog .row{justify-content:flex-end}
 #toast{position:fixed;bottom:18px;left:50%;translate:-50% 0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;max-width:calc(100vw - 32px);font-weight:500}
 @media(max-width:640px){#app{grid-template-columns:minmax(0,1fr)}aside{border:0}body[data-v=list] main,body[data-v=rec] aside{display:none}#back{display:block}body[data-v=rec] #tools{display:none}}
@@ -169,7 +180,13 @@ dialog{border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding
 <div id="backup" class="row"><button id="exp">Export backup</button><button id="imp">Import backup</button><input type="file" id="file" accept=".json,application/json" hidden><span style="color:var(--soft)">Saved only in this browser on this computer. Export a backup often.</span></div></aside>
 <main><div id="warn" role="alert" hidden></div><button class="b" id="back">Back to list</button><div id="view"></div></main>
 </div>
-<datalist id="dl-topic"></datalist><datalist id="dl-subtopic"></datalist><datalist id="dl-names"></datalist>
+<datalist id="dl-label"></datalist><datalist id="dl-names"></datalist>
+<dialog id="idlg" aria-labelledby="ih"><h2 id="ih">Import backup</h2><p id="iwhat"></p>
+<fieldset class="seg imode"><legend>How to import</legend>
+<label><input type="radio" name="i-m" id="i-add" value="add"><span><b>Add to my library</b><small>Keeps everything you have. Items that are also in the file are updated to the file’s version.</small></span></label>
+<label><input type="radio" name="i-m" id="i-eq" value="eq"><span><b>Replace my equations</b><small>Your equation records become exactly those in the file. Your constants and scientists stay, and any in the file are added.</small></span></label>
+<label><input type="radio" name="i-m" id="i-all" value="all"><span><b>Replace my whole library</b><small>Records, constants and scientists all become exactly those in the file.</small></span></label>
+</fieldset><p id="iwarn" role="status"></p><div class="row"><button class="b" id="ino">Cancel</button><button class="b go" id="iyes">Import</button></div></dialog>
 <dialog id="dlg"><p id="dlgt"></p><div class="row"><button class="b" id="dno">Cancel</button><button class="b go" id="dyes"></button></div></dialog>
 <datalist id="dl-ctopic"></datalist>
 <dialog id="cdlg" aria-labelledby="ch"><h2 id="ch"></h2><form id="cform">
@@ -229,8 +246,7 @@ window.claude={use:async k=>k==='db'?db:null};
 const $=i=>document.getElementById(i);
 const F=[
  ['name','Name','Required. Shown in the list.'],
- ['topic','Topic','Pick an existing topic or type a new one.'],
- ['subtopic','Subtopic','Pick an existing subtopic or type a new one.'],
+ ['labels','Labels',''],
  ['equation','Equation','Type LaTeX directly, for example E = mc^2. One equation per line. To mix in words, put the maths between $ signs.'],
  ['variables','Variables','Put maths between $ signs, for example: $m$ is the mass. Write one variable per line and they line up in two columns.'],
  ['explanation','Explanation','Put maths between $ signs, or $$ for a centred line.'],
@@ -241,8 +257,10 @@ const imgSrc=id=>figURL(id);
 const imgBlob=async id=>{const b=figBlob(id);if(!b)throw 0;return b};
 const okId=x=>/^[\w-]{8,80}$/.test(x||'');
 const figs=a=>(Array.isArray(a)?a:[]).filter(f=>f&&/^[\w-]{8,80}$/.test(f.id)).map(f=>({id:f.id,cap:typeof f.cap==='string'?f.cap:''}));
-const raw=(k,v)=>k==='figures'?JSON.stringify(figs(v)):(v||'').trim();
-const SHORT=new Set(['name','topic','subtopic']);
+const raw=(k,v)=>k==='labels'?JSON.stringify(cleanL(v)):k==='figures'?JSON.stringify(figs(v)):(v||'').trim();
+const SHORT=new Set(['name','labels']);
+/* labels: trimmed, no doubles (ignoring capitals and accents) */
+const cleanL=a=>{const o=[];for(const x of Array.isArray(a)?a:[]){if(typeof x!=='string')continue;const t=x.trim().replace(/\s+/g,' ');if(t&&!o.some(y=>norm(y)===norm(t)))o.push(t)}return o};
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,b]of Object.entries(p))a in e?e[a]=b:e.setAttribute(a,b);e.append(...k.filter(x=>x!=null));return e};
 
 /* ---------- LaTeX ---------- */
@@ -320,11 +338,13 @@ function tex(box,key,txt){
 
 /* ---------- state ---------- */
 let db=null,cons=[],cloaded=false,scis=[],sloaded=false,recs=[],loaded=false;
-let S={q:'',ft:'',fs:'',sel:null,edit:null,open:[],v:'list',trail:[],game:null,res:null,mode:'pick',len:'10',keep:true,kind:'eq',page:'eq',cq:'',ct:'',co:null,cd:null,cback:null,sc:null,sq:'',ss:'name',sd:null,pback:null,sback:null};
+let S={q:'',fl:[],fm:'all',sel:null,edit:null,open:[],v:'list',trail:[],game:null,res:null,mode:'pick',len:'10',keep:true,kind:'eq',cask:'symbol',qct:'',page:'eq',cq:'',ct:'',co:null,cd:null,cback:null,sc:null,sq:'',ss:'name',sd:null,pback:null,sback:null};
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i');
 const coll=new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
 const words=()=>norm(S.q).split(/\s+/).filter(Boolean);
-const shown=()=>{const w=words();return recs.filter(r=>(!S.ft||r.topic===S.ft)&&(!S.fs||r.subtopic===S.fs)&&w.every(x=>r._s.includes(x)))};
+const matchL=r=>!S.fl.length||(S.fm==='any'?S.fl.some(l=>r.labels.includes(l)):S.fl.every(l=>r.labels.includes(l)));
+const allLabels=()=>uniq(recs.flatMap(r=>r.labels));
+const shown=()=>{const w=words();return recs.filter(r=>matchL(r)&&w.every(x=>r._s.includes(x)))};
 const cur=()=>recs.find(r=>r.id===S.sel);
 const dirty=()=>S.edit&&F.some(([k])=>raw(k,S.edit.d[k])!==raw(k,S.edit.was[k]));
 let tt;const toast=t=>{const T=$('toast');([...document.querySelectorAll('dialog[open]')].pop()||document.body).append(T);T.textContent=t;T.hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,4000)};
@@ -352,19 +372,21 @@ const uniq=a=>[...new Set(a.filter(Boolean))].sort(coll.compare);
 function opts(sel,all,vals,v){sel.replaceChildren(new Option(all,''),...vals.map(x=>new Option(x,x)));sel.value=v}
 function filters(){
   names();
-  const T=uniq(recs.map(r=>r.topic));if(loaded&&S.ft&&!T.includes(S.ft))S.ft='';
-  const U=uniq(recs.filter(r=>!S.ft||r.topic===S.ft).map(r=>r.subtopic));if(loaded&&S.fs&&!U.includes(S.fs))S.fs='';
-  opts($('ft'),'All topics',T,S.ft);opts($('fs'),'All subtopics',U,S.fs);
-  $('dl-topic').replaceChildren(...T.map(x=>new Option(x,x)));dlSub()}
-function dlSub(){const t=S.edit?.d.topic?.trim();
-  $('dl-subtopic').replaceChildren(...uniq(recs.filter(r=>!t||r.topic===t).map(r=>r.subtopic)).map(x=>new Option(x,x)))}
+  const L=allLabels();if(loaded)S.fl=S.fl.filter(l=>L.includes(l));
+  labelChips($('lbls'),()=>{filters();list()});modes($('fm'),()=>{filters();list()});
+  $('dl-label').replaceChildren(...L.map(x=>new Option(x,x)))}
+function dlSub(){}
+function labelChips(box,done){const L=allLabels();
+  box.replaceChildren(...L.map(l=>{const on=S.fl.includes(l),b=el('button',{type:'button',className:'lf',onclick:()=>{S.fl=on?S.fl.filter(x=>x!==l):[...S.fl,l];done()}},l,el('small',{textContent:' '+recs.filter(r=>r.labels.includes(l)).length}));b.setAttribute('aria-pressed',on);return b}));
+  if(!L.length)box.append(el('span',{className:'none',textContent:loaded?'No labels yet. Add them when you edit a record.':''}))}
+function modes(box,done){for(const b of box.querySelectorAll('button')){b.setAttribute('aria-pressed',b.dataset.m===S.fm);b.onclick=()=>{S.fm=b.dataset.m;done()}}}
 function list(){
-  const a=shown(),f=S.q.trim()||S.ft||S.fs;
+  const a=shown(),f=S.q.trim()||S.fl.length;
   $('n').textContent=!loaded?'Loading the records…':f?`${a.length} of ${recs.length} records`:recs.length===1?'1 record':`${recs.length} records`;
   $('clear').hidden=!f;$('rand').disabled=!a.length;$('exp').disabled=!recs.length&&!cons.length&&!scis.length;
   $('list').replaceChildren(...a.map(r=>{
     const b=el('b');mixed(b,r.name);
-    const btn=el('button',{onclick:()=>open(r.id)},b,el('small',{textContent:[r.topic,r.subtopic].filter(Boolean).join(' / ')}));
+    const btn=el('button',{onclick:()=>open(r.id)},b,el('small',{textContent:r.labels.join(' · ')}));
     btn.setAttribute('aria-current',r.id===S.sel&&!S.edit?.isNew);return el('li',{},btn)}));
   if(loaded&&f&&!a.length)$('list').append(el('li',{textContent:'Nothing matches. Try fewer words or clear the filters.',style:'padding:10px'}))}
 
@@ -396,12 +418,12 @@ function view(){
   const fs=F.filter(([k])=>!SHORT.has(k)).map(([k,l])=>field(k,l,!r[k].length?'Empty':w.length&&w.some(x=>norm(k==='figures'?r[k].map(f=>f.cap).join(' '):r[k]).includes(x))?'Matches search':k==='figures'?String(r[k].length):'',
     box=>box.append(k==='figures'&&r[k].length?gallery(r[k]):r[k].length?tex(el('div',{className:'tex'}),k,r[k]):'Nothing here yet. Use Edit to fill it in.')));
   const h=el('h2');mixed(h,r.name);
-  const chip=(k,t)=>{if(!t)return null;const c=el('button',{className:'chip',textContent:t,title:'Show all records here',onclick:()=>{S.q='';$('q').value='';S.ft=r.topic||'';S.fs=k==='subtopic'?t:'';S.v='list';filters();list();document.body.dataset.v=S.v}});c.style.background=`var(--${k})`;return c};
+  const chip=t=>{const c=el('button',{className:'chip',textContent:t,title:'Show all records with this label',onclick:()=>{S.q='';$('q').value='';S.fl=[t];S.v='list';filters();list();document.body.dataset.v=S.v}});c.style.background='var(--labels)';return c};
   const from=recs.find(x=>x.id===S.trail.at(-1));
   const bk=from?el('button',{className:'b ret',onclick:()=>{const t=S.trail.slice(0,-1);open(from.id,false,t)}},'Return to ',(()=>{const x=el('span');mixed(x,from.name);return x})()):null;
   const sb=!bk&&S.sback?backTo(S.sback):null;
   const rb=resBtn();
-  v.replaceChildren(...(rb?[rb]:[]),...(bk?[bk]:sb?[sb]:[]),el('div',{className:'head'},h,el('div',{className:'row'},chip('topic',r.topic),chip('subtopic',r.subtopic),...scis.filter(x=>about(x,r)).map(x=>{const c=el('button',{className:'chip',textContent:x.name,title:'Open this scientist',onclick:()=>goSci(x.id)});c.style.background='var(--explanation)';return c}))),
+  v.replaceChildren(...(rb?[rb]:[]),...(bk?[bk]:sb?[sb]:[]),el('div',{className:'head'},h,el('div',{className:'row'},...r.labels.map(chip),...scis.filter(x=>about(x,r)).map(x=>{const c=el('button',{className:'chip',textContent:x.name,title:'Open this scientist',onclick:()=>goSci(x.id)});c.style.background='var(--explanation)';return c}))),
     el('div',{className:'row acts'},allBtn(fs),el('button',{className:'b ed',textContent:'Edit',onclick:()=>edit(r)}),el('button',{className:'b bad ed',textContent:'Delete',onclick:()=>del(r)})),...fs)}
 const show=f=>{$('zimg').src=imgSrc(f.id);$('zimg').alt=f.cap||'Figure';$('zcap').replaceChildren();mixed($('zcap'),f.cap);$('zoom').showModal()};
 $('zx').onclick=$('zimg').onclick=()=>$('zoom').close();
@@ -414,15 +436,15 @@ function empty(v){
     el('p',{textContent:!loaded?'The records will appear in a moment.':none?'This library has no records yet.':'Pick one from the list, or let Random record choose for you.'}))))}
 function editor(v){
   const E=S.edit,fs=F.map(([k,l,hint])=>{
+    if(k==='labels')return field(k,l,E.d.labels.join(', '),(box,tag)=>labEdit(E,box,tag));
     if(k==='figures')return field(k,l,E.d[k].length?String(E.d[k].length):'',(box,tag)=>figEdit(E,box,tag));
     const brief=()=>(E.d[k]||'').trim().replace(/\s+/g,' ').slice(0,60);
     if(k==='variables'&&!/\$\$|\\\[|\\begin\{/.test(E.d[k]||''))return field(k,l,brief(),(box,tag)=>varEdit(E,box,tag,brief));
     return field(k,l,brief(),(box,tag)=>{
       const i=SHORT.has(k)?el('input',{id:'e-'+k,value:E.d[k]||'',autocomplete:'off'}):el('textarea',{id:'e-'+k,value:E.d[k]||'',spellcheck:false});
-      if(k==='topic'||k==='subtopic')i.setAttribute('list','dl-'+k);
       i.setAttribute('aria-label',l);
       const p=SHORT.has(k)?null:el('div',{className:'tex prev'});if(p)tex(p,k,E.d[k]);
-      i.oninput=()=>{E.d[k]=i.value;tag.textContent=brief();if(p)tex(p,k,i.value);if(k==='topic')dlSub();keep()};
+      i.oninput=()=>{E.d[k]=i.value;tag.textContent=brief();if(p)tex(p,k,i.value);keep()};
       let pk=null;
       if(k==='related'){
         const s=el('input',{id:'e-link',autocomplete:'off',placeholder:'Find a record, constant or scientist'});s.setAttribute('list','dl-names');s.setAttribute('aria-label','Find a record, constant or scientist');
@@ -434,6 +456,16 @@ function editor(v){
   v.replaceChildren(el('div',{className:'head'},el('h2',{textContent:E.isNew?'New record':'Edit record'})),
     el('div',{className:'row acts'},save,el('button',{className:'b',textContent:'Cancel',onclick:async()=>{if(await leave()){close();S.v=S.sel?'rec':'list';all()}}}),allBtn(fs)),...fs);
   dlSub()}
+/* ---------- labels in the editor ---------- */
+function labEdit(E,box,tag){
+  const a=E.d.labels,chips=el('div',{className:'lchips'}),inp=el('input',{id:'e-labels',autocomplete:'off',placeholder:'Type a label and press Enter'});
+  inp.setAttribute('list','dl-label');inp.setAttribute('aria-label','Add a label');
+  const draw=()=>{chips.replaceChildren(...a.map((t,i)=>el('span',{className:'lab'},t,el('button',{type:'button',textContent:'×',title:'Remove this label','aria-label':'Remove label '+t,onclick:()=>{a.splice(i,1);draw();keep();inp.focus()}}))));tag.textContent=a.join(', ')};
+  const add=()=>{const L=allLabels();for(const p of inp.value.split(',')){const t=p.trim().replace(/\s+/g,' ');if(!t)continue;const x=L.find(y=>norm(y)===norm(t))||t;if(!a.some(y=>norm(y)===norm(x)))a.push(x)}if(inp.value.trim()){inp.value='';draw();keep()}};
+  inp.onkeydown=e=>{if(e.key==='Enter'||e.key===','){e.preventDefault();add()}else if(e.key==='Backspace'&&!inp.value&&a.length){a.pop();draw();keep()}};
+  inp.oninput=e=>{if(!e.inputType||e.inputType==='insertReplacementText')add()};inp.onblur=add;
+  draw();box.append(el('p',{textContent:'Type a label and press Enter. Suggestions show labels you already use. A record can have as many labels as you like.'}),chips,inp)}
+
 /* ---------- variables: one row per symbol ---------- */
 function toRows(t){const rows=[];
   for(const l of (t||'').split('\n')){if(!l.trim())continue;const r=varRow(l),last=rows.at(-1);
@@ -507,11 +539,11 @@ async function open(id,follow,trail,sback=null){if(!await leave())return;stamp()
   S.trail=trail||(follow&&was&&was!==id&&!ed?[...S.trail,was]:[]);if(follow)S.open=['equation'];S.sel=id;S.v='rec';list();view();document.querySelector('main').scrollTop=0;mark()}
 async function edit(r,pre){
   if(window.RO)return;if(!await leave())return;stamp();if(S.edit)close();S.game=S.res=null;S.page='eq';
-  const d={};for(const[k]of F)d[k]=k==='figures'?figs(r?.figures):r?r[k]||'':pre?.[k]?pre[k]:k==='topic'?S.ft:k==='subtopic'?S.fs:'';
+  const d={};for(const[k]of F)d[k]=k==='figures'?figs(r?.figures):k==='labels'?[...(r?r.labels:S.fl)]:r?r[k]||'':pre?.[k]?pre[k]:'';
   S.edit={id:r?.id||null,isNew:!r,d,was:JSON.parse(JSON.stringify(d)),up:[],created:r?.created||null};S.open=[];S.v='rec';list();view();
   document.querySelector('main').scrollTop=0;$('b-name').focus();mark()}
 async function store(){
-  const E=S.edit,d={};for(const[k]of F)d[k]=k==='figures'?figs(E.d[k]).map(f=>({...f,cap:f.cap.trim()})):(E.d[k]||'').trim();
+  const E=S.edit,d={};$('e-labels')?.onblur?.();for(const[k]of F)d[k]=k==='labels'?cleanL(E.d[k]):k==='figures'?figs(E.d[k]).map(f=>({...f,cap:f.cap.trim()})):(E.d[k]||'').trim();
   if(busy)return toast('Wait for the images to finish uploading.');
   if(!d.name){if($('p-name').hidden)$('b-name').click();$('e-name').focus();return toast('Give the record a name first.')}
   if(!db)return toast('Not connected to your library yet. Your text is still here, so try again shortly.');
@@ -526,56 +558,59 @@ async function del(r){
   if(!await ask(`Delete “${r.name}”? This cannot be undone.`,'Delete record'))return;
   try{await db.doc('records/'+r.id).delete();recs=recs.filter(x=>x.id!==r.id);release(r.figures.map(f=>f.id));S.trail=S.trail.filter(x=>x!==r.id);if(S.sel===r.id){S.sel=null;S.open=[];S.v='list'}all();toast('Record deleted')}
   catch{toast('Deleting failed. Try again.')}}
-const wrap=(id,x)=>{const r={id,created:x.created,updated:x.updated};for(const[k]of F)r[k]=k==='figures'?figs(x[k]):typeof x[k]==='string'?x[k]:'';r.name=r.name||'Untitled';r._s=norm(F.map(([k])=>k==='figures'?r[k].map(f=>f.cap).join('\n'):r[k]).join('\n'));return r};
+const wrap=(id,x)=>{const r={id,created:x.created,updated:x.updated};for(const[k]of F)r[k]=k==='labels'?cleanL(Array.isArray(x.labels)?x.labels:[x.topic,x.subtopic]):k==='figures'?figs(x[k]):typeof x[k]==='string'?x[k]:'';r.name=r.name||'Untitled';r._s=norm(F.map(([k])=>k==='labels'?r[k].join('\n'):k==='figures'?r[k].map(f=>f.cap).join('\n'):r[k]).join('\n'));return r};
 const sort=()=>recs.sort((a,b)=>coll.compare(a.name,b.name));
 const put=(id,x)=>{recs=recs.filter(r=>r.id!==id);recs.push(wrap(id,x));sort()};
 $('add').onclick=()=>edit(null);
 $('rand').onclick=()=>{const a=shown(),b=a.filter(r=>r.id!==S.sel),p=b.length?b:a;if(p.length)open(p[Math.random()*p.length|0].id)};
 $('back').onclick=async()=>{if(await leave()){stamp();close();S.v='list';list();view();mark()}};
 $('q').oninput=e=>{S.q=e.target.value;list();if(!S.edit&&!S.game&&S.sel)view()};
-$('ft').onchange=e=>{S.ft=e.target.value;S.fs='';filters();list()};
-$('fs').onchange=e=>{S.fs=e.target.value;list()};
-$('clear').onclick=()=>{S.q=S.ft=S.fs='';$('q').value='';filters();list();if(!S.edit&&S.sel)view()};
+$('clear').onclick=()=>{S.q='';S.fl=[];$('q').value='';filters();list();if(!S.edit&&S.sel)view()};
 
 /* ---------- quiz ---------- */
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const bare=s=>norm(s).replace(/[^\p{L}\p{N}]/gu,'');
 const eqKey=r=>r.equation.replace(/\s+/g,'');
-const pool=()=>recs.filter(r=>r.equation.trim()&&(!S.ft||r.topic===S.ft)&&(!S.fs||r.subtopic===S.fs));
+const pool=()=>recs.filter(r=>r.equation.trim()&&matchL(r));
 /* every record showing the same equation is a right answer */
 const rights=r=>recs.filter(x=>eqKey(x)===eqKey(r));
 function choices(r){
-  const seen=new Set(rights(r).map(x=>bare(x.name))),near=x=>(x.topic&&x.topic===r.topic?1:0)+(x.subtopic&&x.subtopic===r.subtopic?2:0),o=[];
+  const seen=new Set(rights(r).map(x=>bare(x.name))),near=x=>x.labels.filter(l=>r.labels.includes(l)).length,o=[];
   for(const x of mix(recs).sort((a,b)=>near(b)-near(a))){const k=bare(x.name);if(seen.has(k))continue;seen.add(k);o.push(x.id);if(o.length===3)break}
   return mix([...o,r.id])}
 const resBtn=()=>S.res?el('button',{className:'b',style:'margin:0 8px 14px 0',textContent:'Return to quiz results',onclick:()=>{S.page='eq';S.game=S.res;view()}}):null;
-const qset=G=>G.kind==='sci'?scis:recs;
-function begin(ids,kind=S.kind){const from=S.game?.from;S.res=null;S.game={ids:mix(ids),i:0,score:0,missed:[],ans:null,kind,from,mode:kind==='sci'?'sci':S.mode,keep:S.keep};try{localStorage.setItem('formula-quiz',JSON.stringify({kind:S.kind,mode:S.mode,len:S.len,keep:S.keep}))}catch{}ready();view();$('view').scrollIntoView()}
+const qset=G=>G.kind==='sci'?scis:G.kind==='const'?cons:recs;
+const kpool=()=>cons.filter(k=>(!S.qct||k.topic===S.qct)&&(S.cask!=='symbol'||k.symbol.trim()));
+function begin(ids,kind=S.kind){const from=S.game?.from;S.res=null;S.game={ids:mix(ids),i:0,score:0,missed:[],ans:null,kind,from,mode:kind==='eq'?S.mode:kind,ask:S.cask,keep:S.keep};try{localStorage.setItem('formula-quiz',JSON.stringify({kind:S.kind,cask:S.cask,mode:S.mode,len:S.len,keep:S.keep}))}catch{}ready();view();$('view').scrollIntoView()}
 function ready(){const G=S.game;
   while(G.i<G.ids.length&&!qset(G).some(r=>r.id===G.ids[G.i]))G.ids.splice(G.i,1);
   G.ans=null;G.hint=false;G.opts=G.i<G.ids.length&&G.mode==='pick'?choices(recs.find(r=>r.id===G.ids[G.i])):null}
-const quit=()=>{const f=S.game?.from;S.game=S.res=null;if(f==='sci'){S.page='sci';S.sc=S.pback=null;return view()}S.v=S.sel?'rec':'list';all()};
+const quit=()=>{const f=S.game?.from;S.game=S.res=null;if(f==='sci'){S.page='sci';S.sc=S.pback=null;return view()}if(f==='const'){S.page='const';return view()}S.v=S.sel?'rec':'list';all()};
 const btn=(t,f,c='b')=>el('button',{type:'button',className:c,textContent:t,onclick:f});
 function setup(v){
-  const T=el('select',{id:'g-t'}),U=el('select',{id:'g-s'}),L=el('select',{id:'g-l'}),note=el('p',{role:'status'});
+  const LB=el('div',{className:'lbls',id:'g-lbls'}),QM=el('div',{className:'fm',role:'group'},el('span',{textContent:'Match'}),el('button',{type:'button','data-m':'all'},'All labels'),el('button',{type:'button','data-m':'any'},'Any label')),L=el('select',{id:'g-l'}),note=el('p',{role:'status'});
   L.append(...[['5','5 questions'],['10','10 questions'],['20','20 questions'],['all','All of them']].map(([a,b])=>new Option(b,a)));L.value=S.len;L.onchange=()=>S.len=L.value;
-  const sci=()=>S.kind==='sci',faces=()=>scis.filter(p=>p.photo);
-  const go=btn('Start quiz',()=>{const a=mix((sci()?faces():pool()).map(r=>r.id));begin(S.len==='all'?a:a.slice(0,+S.len))},'b go');
-  const fill=()=>{filters();for(const[a,b]of[[T,'ft'],[U,'fs']]){a.replaceChildren(...[...$(b).options].map(o=>new Option(o.text,o.value)));a.value=S[b]}
-    eqOnly.forEach(x=>x.hidden=sci());title.textContent=sci()?'Who is this?':'Name the equation';
+  const sci=()=>S.kind==='sci',kq=()=>S.kind==='const',faces=()=>scis.filter(p=>p.photo);
+  const go=btn('Start quiz',()=>{const a=mix((sci()?faces():kq()?kpool():pool()).map(r=>r.id));begin(S.len==='all'?a:a.slice(0,+S.len))},'b go');
+  const fill=()=>{filters();labelChips(LB,()=>{fill();list()});modes(QM,()=>{fill();list()});
+    eqOnly.forEach(x=>x.hidden=sci()||kq());kOnly.forEach(x=>x.hidden=!kq());title.textContent=sci()?'Who is this?':kq()?'Know your constants':'Name the equation';
+    if(kq()){KT.replaceChildren(new Option('All topics',''),...uniq(cons.map(k=>k.topic)).map(x=>new Option(x,x)));KT.value=S.qct;if(KT.value!==S.qct)S.qct=KT.value='';
+      intro.textContent=S.cask==='symbol'?'You see the symbol of a constant. Recall its name and value, then check.':'You see the name of a constant. Recall its symbol and value, then check.';
+      const k=kpool().length;go.disabled=!k;note.textContent=k?`${k} ${k===1?'constant':'constants'} to draw from.`:cons.length?'No constants here. Choose another topic.':'No constants yet. Add some in the Constants tab first.';return}
     intro.textContent=sci()?'You see a picture. Click it once for the name, and again for the dates and Nobel Prizes.':'You see an equation from your library. Say what it is called.';
     if(sci()){const k=faces().length;go.disabled=!k;note.textContent=k?`${k} ${k===1?'picture':'pictures'} to draw from.`:'No scientists with a picture yet. Add a picture in the Scientists tab first.';return}
     const n=pool().length,names=new Set(recs.map(r=>bare(r.name))).size;
     go.disabled=!n||(S.mode==='pick'&&names<2);
-    note.textContent=!n?'No records with an equation here yet. Add some, or choose another topic.':S.mode==='pick'&&names<2?'You need at least two records to choose between. Add another, or use Show the name instead.':`${n} ${n===1?'equation':'equations'} to draw from.`};
-  T.onchange=()=>{S.ft=T.value;S.fs='';fill();list()};U.onchange=()=>{S.fs=U.value;fill();list()};
+    note.textContent=!n?'No records with an equation here yet. Add some, or choose other labels.':S.mode==='pick'&&names<2?'You need at least two records to choose between. Add another, or use Show the name instead.':`${n} ${n===1?'equation':'equations'} to draw from.`};
   const radio=(k,t)=>{const i=el('input',{type:'radio',name:'g-m',id:'g-'+k,checked:S.mode===k,onchange:()=>{S.mode=k;fill()}});return el('label',{},i,t)};
   const kind=(k,t)=>el('label',{},el('input',{type:'radio',name:'g-w',id:'g-k'+k,checked:S.kind===k,onchange:()=>{S.kind=k;fill()}}),t);
+  const KT=el('select',{id:'g-ct',onchange:()=>{S.qct=KT.value;fill()}}),ask=(k,t)=>el('label',{},el('input',{type:'radio',name:'g-a',id:'g-a'+k,checked:S.cask===k,onchange:()=>{S.cask=k;fill()}}),t);
+  const kOnly=[el('fieldset',{className:'seg'},el('legend',{textContent:'Show first'}),el('div',{className:'two'},ask('symbol','The symbol'),ask('name','The name'))),el('label',{},'Topic',KT)];
   const title=el('h2'),intro=el('p',{style:'margin-top:8px'}),eqOnly=[el('fieldset',{className:'seg'},el('legend',{textContent:'How to answer'}),el('div',{className:'two'},radio('pick','Choose from options'),radio('show','Show the name'))),
-    el('div',{className:'two'},el('label',{},'Topic',T),el('label',{},'Subtopic',U))];
+    el('div',{className:'qlbls'},el('b',{textContent:'Labels'}),el('p',{textContent:'Choose none to use every equation.'}),QM,LB)];
   fill();
   v.replaceChildren(el('div',{className:'set'},el('div',{},title,intro),
-    el('fieldset',{className:'seg'},el('legend',{textContent:'What to practise'}),el('div',{className:'two'},kind('eq','Equations'),kind('sci','Scientists'))),...eqOnly,el('label',{},'Length',L),
+    el('fieldset',{className:'seg'},el('legend',{textContent:'What to practise'}),el('div',{className:'three'},kind('eq','Equations'),kind('const','Constants'),kind('sci','Scientists'))),...eqOnly,...kOnly,el('label',{},'Length',L),
     el('fieldset',{className:'seg'},el('legend',{textContent:'Score'}),el('div',{className:'two'},...[[true,'Keep score'],[false,'No score']].map(([k,t])=>el('label',{},el('input',{type:'radio',name:'g-k',id:k?'g-score':'g-noscore',checked:S.keep===k,onchange:()=>S.keep=k}),t)))),note,el('div',{className:'row'},go,btn('Back to library',quit))))}
 /* picture first; one click shows the name, a second the dates and prizes */
 function faceQ(v,G){
@@ -590,10 +625,27 @@ function faceQ(v,G){
     el('div',{className:'sq'},b,el('div',{role:'status'},...[step?el('h2',{textContent:p.name}):null,step>1?dl:el('p',{textContent:step?'Click the picture again for the dates and Nobel Prizes.':'Who is this? Click the picture to see the name.'}),
       step?el('div',{className:'row'},...(G.keep?[el('button',{type:'button',className:'b go',id:'next',textContent:'I knew it',onclick:()=>{G.score++;go()}}),btn('I did not know it',()=>{G.missed.push(p.id);go()})]
         :[el('button',{type:'button',className:'b go',id:'next',textContent:last?'Finish':'Next picture',onclick:go})])):null].filter(Boolean))))}
+/* constants: symbol or name first, then the rest */
+function constQ(v,G){
+  const k=cons.find(x=>x.id===G.ids[G.i]);if(!k){ready();return game(v)}
+  const A=G.ans,last=G.i===G.ids.length-1,go=()=>{G.i++;ready();view();$('show')?.focus()};
+  const sym=()=>k.symbol.trim()?math(unmath(k.symbol),false):el('span',{textContent:'No symbol'}),val=()=>math(valTex(k.value)+unitTex(k.unit),false);
+  const q=el('div',{className:'ask'},G.ask==='symbol'?sym():el('div',{textContent:k.name}));
+  let ans=null;
+  if(A){const dl=el('dl'),add=(t,x)=>dl.append(el('dt',{textContent:t}),el('dd',{},x));
+    if(G.ask==='symbol')add('Name',k.name);else add('Symbol',sym());add('Value',val());
+    if(k.note.trim())add('Note',tex(el('div',{className:'tex'}),'note',k.note));
+    ans=el('div',{className:'say name',role:'status'},dl)}
+  const bar=el('div');bar.style.width=(G.i+(A?1:0))/G.ids.length*100+'%';
+  v.replaceChildren(el('div',{className:'kq'},el('div',{className:'bar'},el('span',{textContent:`Constant ${G.i+1} of ${G.ids.length}`}),G.keep?el('span',{textContent:`Score ${G.score}`}):'',btn('Leave quiz',quit)),el('div',{className:'prog'},bar),q,
+    !A?el('div',{className:'row'},el('button',{type:'button',className:'b go',id:'show',textContent:'Show the answer',onclick:()=>{G.ans={shown:true};view();$('next').focus()}})):ans,
+    A?el('div',{className:'row',style:'margin-top:14px'},...(G.keep?[el('button',{type:'button',className:'b go',id:'next',textContent:'I knew it',onclick:()=>{G.score++;go()}}),btn('I did not know it',()=>{G.missed.push(k.id);go()})]
+      :[el('button',{type:'button',className:'b go',id:'next',textContent:last?'Finish':'Next constant',onclick:go})])):null))}
 function game(v){
   const G=S.game;if(G.setup)return setup(v);
   if(G.i>=G.ids.length)return results(v);
   if(G.kind==='sci')return faceQ(v,G);
+  if(G.kind==='const')return constQ(v,G);
   const r=recs.find(x=>x.id===G.ids[G.i]);if(!r){ready();return game(v)}
   const A=G.ans,last=G.i===G.ids.length-1;
   const answer=(ok,x)=>{G.ans={ok,...x};if(ok)G.score++;else G.missed.push(r.id);view();$('next').focus()};
@@ -613,13 +665,13 @@ function game(v){
     :A?el('div',{className:'row',style:'margin-top:14px'},el('button',{className:'b go',id:'next',textContent:!last?'Next equation':G.keep?'See results':'Finish',onclick:go}))
     :G.mode==='pick'?el('div',{className:'hint row'},btn('I don’t know',()=>answer(false,{none:true}))):null,hint].filter(Boolean))}
 function results(v){
-  const G=S.game,n=G.ids.length,sci=G.kind==='sci',m=G.missed.map(i=>qset(G).find(r=>r.id===i)).filter(Boolean);
-  if(!G.keep)return v.replaceChildren(el('div',{className:'set'},el('div',{},el('h2',{textContent:'End of the quiz'}),el('p',{style:'margin-top:8px',textContent:`You went through ${n} ${sci?(n===1?'picture':'pictures'):n===1?'equation':'equations'}.`})),
+  const G=S.game,n=G.ids.length,sci=G.kind==='sci',kc=G.kind==='const',m=G.missed.map(i=>qset(G).find(r=>r.id===i)).filter(Boolean);
+  if(!G.keep)return v.replaceChildren(el('div',{className:'set'},el('div',{},el('h2',{textContent:'End of the quiz'}),el('p',{style:'margin-top:8px',textContent:`You went through ${n} ${sci?(n===1?'picture':'pictures'):kc?(n===1?'constant':'constants'):n===1?'equation':'equations'}.`})),
     el('div',{className:'row'},btn('Go again',()=>begin(G.ids,G.kind),'b go'),btn('New quiz',()=>{S.game={setup:true,from:G.from};view()}),btn('Back to library',quit))));
   S.res=G;
   v.replaceChildren(el('div',{className:'set',style:'max-width:none'},el('div',{},el('div',{className:'big',textContent:`${G.score} / ${n}`}),
-      el('p',{style:'margin-top:8px',textContent:!m.length?sci?'You recognised everyone.':'You named every equation.':`${m.length} to look at again. Click a name to ${sci?'open the page':'open its record'}.`})),
-    m.length?el('ul',{className:'miss'},...m.map(r=>{const b=el('button',{type:'button',className:'lk',onclick:()=>sci?goSci(r.id,null):open(r.id,true,[])});if(sci)b.textContent=r.name;else mixed(b,r.name);return el('li',{},b,sci?el('div',{textContent:span(r)}):tex(el('div',{className:'tex'}),'equation',r.equation))})):null,
+      el('p',{style:'margin-top:8px',textContent:!m.length?sci?'You recognised everyone.':kc?'You knew every constant.':'You named every equation.':`${m.length} to look at again. Click a name to ${sci?'open the page':kc?'see the constant':'open its record'}.`})),
+    m.length?el('ul',{className:'miss'},...m.map(r=>{const b=el('button',{type:'button',className:'lk',onclick:()=>sci?goSci(r.id,null):kc?goConst(r.id):open(r.id,true,[])});if(sci||kc)b.textContent=r.name;else mixed(b,r.name);return el('li',{},b,sci?el('div',{textContent:span(r)}):kc?el('div',{},math((r.symbol.trim()?unmath(r.symbol)+'=':'')+valTex(r.value)+unitTex(r.unit),false)):tex(el('div',{className:'tex'}),'equation',r.equation))})):null,
     el('div',{className:'row'},m.length?btn('Practise the missed ones',()=>begin(m.map(r=>r.id),G.kind),'b go'):null,btn('New quiz',()=>{S.res=null;S.game={setup:true,from:G.from};view()},m.length?'b':'b go'),btn('Back to library',quit))))}
 $('quiz').onclick=async()=>{if(!await leave())return;stamp();close();S.res=null;S.game={setup:true};view();document.querySelector('main').scrollTop=0;mark()};
 document.addEventListener('keydown',e=>{const G=S.game;if(!G||G.setup||G.ans||G.mode!=='pick'||S.edit||e.ctrlKey||e.metaKey||e.altKey)return;if(/^[1-4]$/.test(e.key))$('o-'+(e.key-1))?.click()});
@@ -675,9 +727,9 @@ async function addCommon(){
 function constants(v){
   const from=S.cback&&backTo(S.cback),q=el('input',{id:'cq',type:'search',value:S.cq,placeholder:'Search constants',autocomplete:'off',oninput:e=>{S.cq=e.target.value;clist()}}),t=el('select',{id:'ct',onchange:e=>{S.ct=e.target.value;clist()}});
   q.setAttribute('aria-label','Search constants');t.setAttribute('aria-label','Filter constants by topic');
-  v.replaceChildren(...[from,
+  v.replaceChildren(...[resBtn(),from,
     el('div',{className:'head'},el('h2',{textContent:'Constants'})),
-    el('div',{className:'row'},btn('Add constant',()=>{S.cd=blank();cform()},'b go ed'),el('button',{className:'b',id:'cadd',onclick:addCommon})),
+    el('div',{className:'row'},btn('Add constant',()=>{S.cd=blank();cform()},'b go ed'),el('button',{className:'b',id:'cadd',onclick:addCommon}),btn('Quiz',()=>{stamp();S.kind='const';S.page='eq';S.res=null;S.game={setup:true,from:'const'};view();pane().scrollTop=0;mark()})),
     el('div',{id:'cf'},q,t),el('div',{id:'cl'})].filter(Boolean));clist()}
 const blank=k=>{const d={};for(const f of CK)d[f]=k?k[f]:f==='topic'?S.ct:'';return{id:k?.id||null,d,was:{...d}}};
 function clist(){
@@ -702,7 +754,7 @@ async function goConst(id){if(!await leave())return;const was=S.page==='sci'?S.s
 function cprev(){const d=S.cd.d,box=$('cp');box.replaceChildren();const l=unmath(d.symbol),r=d.value.trim()?valTex(d.value)+unitTex(d.unit):'';
   if(l||r)box.append(math(l&&r?l+'='+r:l||r,false));else box.textContent='The typeset constant appears here.'}
 function cform(){$('ch').textContent=S.cd.id?'Edit constant':'New constant';for(const f of CK)$('c-'+f).value=S.cd.d[f];
-  $('dl-ctopic').replaceChildren(...uniq([...cons.map(k=>k.topic),...recs.map(r=>r.topic)]).map(x=>new Option(x,x)));cprev();$('cok').disabled=false;if(!$('cdlg').open)$('cdlg').showModal();$('c-name').focus()}
+  $('dl-ctopic').replaceChildren(...uniq([...cons.map(k=>k.topic),...recs.flatMap(r=>r.labels)]).map(x=>new Option(x,x)));cprev();$('cok').disabled=false;if(!$('cdlg').open)$('cdlg').showModal();$('c-name').focus()}
 for(const f of CK)$('c-'+f).oninput=e=>{S.cd.d[f]=e.target.value;cprev()};
 const cdone=()=>{S.cd=null;$('cdlg').close()};
 async function cstop(){if(CK.some(f=>S.cd.d[f].trim()!==S.cd.was[f].trim())&&!await ask('You have unsaved changes in this constant. Discard them?','Discard changes'))return;cdone()}
@@ -828,7 +880,20 @@ $('file').onchange=async e=>{
   if(!db||!loaded||!sloaded)return toast('Not connected to your library yet. Try again shortly.');
   const id=x=>/^[\w-]{1,100}$/.test(x.id||'')?x.id:null,over=a.filter(x=>id(x)&&recs.some(r=>r.id===x.id)).length+ks.filter(x=>id(x)&&cons.some(r=>r.id===x.id)).length+ps.filter(x=>id(x)&&scis.some(r=>r.id===x.id)).length;
   const what=[a.length?`${a.length} ${a.length===1?'record':'records'}`:'',ks.length?`${ks.length} ${ks.length===1?'constant':'constants'}`:'',ps.length?`${ps.length} ${ps.length===1?'scientist':'scientists'}`:''].filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1');
-  if(!await ask(`Import ${what}?`+(over?` ${over} of them will replace the version you have now.`:''),'Import'))return;
+  const F={records:new Set(a.map(id).filter(Boolean)),constants:new Set(ks.map(id).filter(Boolean)),scientists:new Set(ps.map(id).filter(Boolean))};
+  const secs=m=>m==='all'?['records','constants','scientists']:m==='eq'?['records']:[],have=()=>({records:recs,constants:cons,scientists:scis});
+  const lose=m=>secs(m).map(k=>{const n=have()[k].filter(r=>!F[k].has(r.id)).length;return n?`${n} ${n===1?k.slice(0,-1):k}`:''}).filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1');
+  const mode=await new Promise(res=>{const d=$('idlg');
+    $('iwhat').textContent=`The file has ${what}.`+(over?` ${over} of them are already in your library and will be updated to the file’s version.`:'');
+    $('i-add').checked=true;
+    const upd=()=>{const m=document.querySelector('[name=i-m]:checked').value,l=lose(m);$('iwarn').hidden=m==='add';
+      $('iwarn').textContent=l?`This permanently deletes your ${l} that ${/^1 /.test(l)&&!l.includes(' and ')?'is':'are'} not in the file, with their pictures. Export a backup first if you might want them back.`:'Nothing will be deleted, because everything you have is also in the file.';
+      $('iwarn').style.background=l?'':'var(--side)';$('iyes').textContent=m==='add'?'Import':l?'Delete and import':'Import'};
+    document.querySelectorAll('[name=i-m]').forEach(r=>r.onchange=upd);upd();
+    let ok=null;$('iyes').onclick=()=>{ok=document.querySelector('[name=i-m]:checked').value;d.close()};$('ino').onclick=()=>d.close();d.onclose=()=>res(ok);d.showModal()});
+  if(!mode)return;
+  const got={records:new Set,constants:new Set,scientists:new Set};
+  const put=async(k,x,b)=>{const c=db.collection(k),d=id(x)?c.doc(id(x)):c.doc();await d.set(b);got[k].add(d.id)};
   const prev=[...recs.flatMap(r=>r.figures.map(f=>f.id)),...scis.map(x=>x.photo)].filter(Boolean);let n=0;
   const inUse=i=>recs.some(r=>r.figures.some(y=>y.id===i))||scis.some(x=>x.photo===i);
   const unpack=async(i,data)=>{ /* store an image from the file, unless the library already has it */
@@ -837,10 +902,15 @@ $('file').onchange=async e=>{
   try{for(const x of a){const{id:_,_s,...b}=wrap('x',x),now=new Date().toISOString();
       for(const f of b.figures)f.id=await unpack(f.id,x.figures.find(y=>y?.id===f.id)?.data);
       b.created=typeof x.created==='string'?x.created:now;b.updated=now;
-      const c=db.collection('records');await(id(x)?c.doc(id(x)):c.doc()).set(b);n++}
-    for(const x of ks){const{id:_,_s,...b}=kwrap('x',x),c=db.collection('constants');await(id(x)?c.doc(id(x)):c.doc()).set(b);n++}
-    for(const x of ps){const{id:_,_s,...b}=swrap('x',x),c=db.collection('scientists');if(b.photo)b.photo=await unpack(b.photo,x.photoData);await(id(x)?c.doc(id(x)):c.doc()).set(b);n++}
-    toast(`Imported ${what}`);release(prev)}
+      await put('records',x,b);n++}
+    for(const x of ks){const{id:_,_s,...b}=kwrap('x',x);await put('constants',x,b);n++}
+    for(const x of ps){const{id:_,_s,...b}=swrap('x',x);if(b.photo)b.photo=await unpack(b.photo,x.photoData);await put('scientists',x,b);n++}
+    let gone=0;
+    try{for(const k of secs(mode))for(const r of have()[k].filter(r=>!got[k].has(r.id))){await db.doc(k+'/'+r.id).delete();gone++}}
+    catch{toast('The file was imported, but some old items could not be deleted. Try again.')}
+    for(const k of secs(mode)){const keep=r=>got[k].has(r.id);if(k==='records')recs=recs.filter(keep);if(k==='constants')cons=cons.filter(keep);if(k==='scientists')scis=scis.filter(keep)}
+    if(gone){if(S.sel&&!cur()){S.sel=null;S.v='list'}if(S.sc&&!scis.some(x=>x.id===S.sc))S.sc=null;S.trail=S.trail.filter(t=>recs.some(r=>r.id===t));all();if(S.page!=='eq')view()}
+    toast(`Imported ${what}`+(gone?`, and deleted ${gone} old ${gone===1?'item':'items'}`:''));release(prev)}
   catch{toast(`Stopped after ${n} of ${a.length+ks.length+ps.length} items. Import the file again to finish.`)}};
 
 /* ---------- unsaved draft ---------- */
@@ -848,9 +918,9 @@ const keep=()=>{try{dirty()?localStorage.setItem('formula-library-draft',JSON.st
 
 /* ---------- start ---------- */
 async function start(d){
-  try{const z=JSON.parse(localStorage.getItem('formula-quiz'));if(z){S.mode=z.mode==='pick'?'pick':'show';if(['5','10','20','all'].includes(z.len))S.len=z.len;S.keep=z.keep!==false;S.kind=z.kind==='sci'?'sci':'eq'}}catch{}
+  try{const z=JSON.parse(localStorage.getItem('formula-quiz'));if(z){S.mode=z.mode==='pick'?'pick':'show';if(['5','10','20','all'].includes(z.len))S.len=z.len;S.keep=z.keep!==false;S.kind=['sci','const'].includes(z.kind)?z.kind:'eq';S.cask=z.cask==='name'?'name':'symbol'}}catch{}
   if(d&&d.S)S={...S,...d.S};if(S.mode!=='pick')S.mode='show';
-  if(!S.edit)try{const x=JSON.parse(localStorage.getItem('formula-library-draft'));if(x?.d&&x.was){x.d.figures=figs(x.d.figures);x.was.figures=figs(x.was.figures);S.edit=x;S.v='rec';toast('Your unsaved record is back.')}}catch{}
+  if(!S.edit)try{const x=JSON.parse(localStorage.getItem('formula-library-draft'));if(x?.d&&x.was){for(const o of[x.d,x.was]){o.figures=figs(o.figures);o.labels=cleanL(Array.isArray(o.labels)?o.labels:[o.topic,o.subtopic])}S.edit=x;S.v='rec';toast('Your unsaved record is back.')}}catch{}
   $('q').value=S.q;all();if(S.cd)cform();if(S.sd)sform();stamp();
   const late=setTimeout(()=>warn('Your library is taking a while to answer. It will appear here as soon as it does.'),10000);
   try{db=await window.claude?.use('db')||null}catch{}
