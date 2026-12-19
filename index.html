@@ -361,7 +361,7 @@ const where=()=>{const r=S.page==='eq'&&S.v==='rec'&&cur(),p=S.page==='sci'&&S.s
   document.title=(r||p||k)?(r||p||k).name+' · Formula library':'Formula library: physics and mathematics equations, constants and scientists';
   if(!loaded)return location.pathname+location.search;return r?'?eq='+encodeURIComponent(r.id):p?'?sc='+encodeURIComponent(p.id):k?'?c='+encodeURIComponent(k.id):location.pathname};
 const stamp=()=>{try{history.replaceState(spot(),'',where())}catch{}};          /* remember where we are before leaving */
-const mark=()=>{try{history.pushState(spot(),'',where())}catch{}};
+const mark=()=>{try{history.pushState(spot(),'',where())}catch{}if(location.search)try{window.goatcounter?.count?.({path:location.pathname+location.search,title:document.title})}catch{}};
 addEventListener('popstate',async e=>{
   const h=e.state;if(!h?.lib)return;
   for(const d of document.querySelectorAll('dialog[open]'))if(d.id!=='cdlg'&&d.id!=='sdlg'&&d.id!=='dlg')d.close();
@@ -958,4 +958,5 @@ const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({S}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
-</script></body></html>
+</script><script data-goatcounter="https://gaudiumpax.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
