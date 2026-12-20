@@ -51,7 +51,7 @@ body:not([data-page=eq]) :is(#tools,aside,#back,header .row){display:none}body:n
 .lchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.lab{display:inline-flex;align-items:center;gap:2px;background:var(--labels);border-radius:999px;padding:2px 2px 2px 12px;font-weight:500}.lab button{border:0;background:none;min-width:32px;min-height:32px;font-size:18px;border-radius:50%}
 .qlbls{display:grid;gap:8px}.qlbls>b{font-weight:600}.qlbls .lbls{max-height:150px}
 </style>
-<header><h1>Formula library</h1><nav aria-label="Sections"><button id="t-eq">Equations</button><button id="t-const">Constants</button><button id="t-sci">Scientists</button><button id="t-nb">Nobel</button><button id="t-nob">Games</button></nav><div class="row"><button class="b dice" id="rand">Random record</button><button class="b dice" id="quiz">Quiz</button><button class="b go" id="add">Add record</button></div></header>
+<header><h1>Formula library</h1><nav aria-label="Sections"><button id="t-eq">Equations</button><button id="t-const">Constants</button><button id="t-sci">Scientists</button><button id="t-nb">Nobel</button><button id="t-tl">Timeline</button><button id="t-nob">Games</button></nav><div class="row"><button class="b dice" id="rand">Random record</button><button class="b dice" id="quiz">Quiz</button><button class="b go" id="add">Add record</button></div></header>
 <div id="tools" role="search">
 <input id="q" type="search" placeholder="Search all fields" aria-label="Search all fields" autocomplete="off">
 <div class="fm" id="fm" role="group" aria-label="Show records with"><span>Match</span><button type="button" data-m="all">All labels</button><button type="button" data-m="any">Any label</button></div>
@@ -286,6 +286,37 @@ button.nb.nbl{border:0;cursor:pointer;text-decoration:underline;text-underline-o
 #pdlg :is(input,textarea,select){font-weight:400;width:100%;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}#pdlg textarea{min-height:76px;resize:vertical}#pdlg small{font-weight:400;font-size:14px;color:var(--soft)}
 @media(max-width:640px){.pq-row{grid-template-columns:minmax(0,1fr)}.pq-v{text-align:left}.pq-event{grid-template-columns:64px minmax(0,1fr)}}
 </style>
+<style>
+/* ---------- Timeline tab ---------- */
+.tlp-c{font:600 22px/1.2 'STIX Two Text',Georgia,serif;margin:26px 0 10px}
+.tlp{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--related);display:grid;gap:10px}
+.tlp li{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:6px 14px;align-items:center;background:color-mix(in srgb,var(--related) 14%,var(--bg));border-radius:10px;padding:10px 12px}
+.tlp li::before{content:"";position:absolute;left:-27px;top:50%;width:13px;height:13px;margin-top:-7px;border-radius:50%;background:var(--bg);border:3px solid var(--related)}
+.tlp-y{font:600 22px/1 'STIX Two Text',Georgia,serif}.tlp-t{display:grid;gap:6px;font-weight:500}.tlp-t .chip{min-height:30px;font-size:14px}
+.tlp-e{min-height:36px!important;padding:0 12px!important}
+@media(max-width:640px){.tlp li{grid-template-columns:56px minmax(0,1fr)}.tlp-e{grid-column:2;justify-self:start}.tlp-y{font-size:19px}header nav button{font-size:13.5px!important}}
+</style>
+<style>
+@media(max-width:640px){header nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px!important}header nav button{min-height:40px!important;font-size:15px!important;padding:0 4px!important}}
+</style>
+<style>
+/* ---------- labels column / fold-out ---------- */
+#lside{display:none}
+@media(min-width:1000px){
+  body[data-page=eq]:not([data-game]) #app{grid-template-columns:minmax(220px,280px) minmax(0,1fr) minmax(190px,250px)}
+  body[data-page=eq]:not([data-game]) #lside{display:flex;flex-direction:column;gap:10px;background:var(--side);border-left:1px solid var(--line);overflow-y:auto;padding:12px 12px 24px}
+  #lside>*{flex:none}#lside .lh{font-size:14px;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+  #lside #lq{width:100%;height:40px;padding:0 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
+  #lside .fm{gap:4px}#lside .fm span{width:100%}#lside .fm button{flex:1;padding:0 8px}
+  #lside .lbls{max-height:none;overflow:visible;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:4px}
+  #lside .lf{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border-radius:8px;min-height:36px}
+  #tools{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:999px){
+  #tools{grid-template-columns:minmax(0,1fr) auto}#tools #ltog{min-height:44px;white-space:nowrap}
+  #tools:not(.lopen) :is(#fm,#lq,#lbls){display:none}
+  #tools #fm,#tools #lq{grid-column:1/-1}#tools #lq{height:40px;padding:0 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
+  #tools.lopen #lbls{max-height:40vh}}
+</style>
 <div id="app">
 <aside aria-label="Records"><p id="count"><span id="n" role="status">Loading your records…</span><button id="clear" hidden>Clear filters</button></p><ul id="list"></ul>
 <div id="backup" class="row"><button id="exp">Export backup</button><button id="imp">Import backup</button><input type="file" id="file" accept=".json,application/json" hidden><span style="color:var(--soft)">Saved only in this browser on this computer. Export a backup often.</span></div></aside>
@@ -483,7 +514,7 @@ addEventListener('popstate',async e=>{
   for(const d of document.querySelectorAll('dialog[open]'))if(d.id!=='cdlg'&&d.id!=='sdlg'&&d.id!=='dlg')d.close();
   if($('cdlg').open||$('sdlg').open||$('dlg').open)return mark();
   if(dirty()){const ok=await leave();if(!ok)return mark()}
-  close();S.game=null;S.page=['const','sci','nobel','nob'].includes(h.page)?h.page:'eq';S.sc=h.sc;S.pback=h.pback;S.sback=h.sback;S.nb=h.nb;S.sel=h.sel;S.v=h.v;S.trail=h.trail||[];S.co=h.co;S.cback=h.cback;S.open=h.open||[];
+  close();S.game=null;S.page=['const','sci','nobel','nob','tline'].includes(h.page)?h.page:'eq';S.sc=h.sc;S.pback=h.pback;S.sback=h.sback;S.nb=h.nb;S.sel=h.sel;S.v=h.v;S.trail=h.trail||[];S.co=h.co;S.cback=h.cback;S.open=h.open||[];
   if(S.page==='eq'&&S.v==='rec'&&!cur())S.v='list';
   all();pane().scrollTop=h.top||0});
 
@@ -493,7 +524,7 @@ function opts(sel,all,vals,v){sel.replaceChildren(new Option(all,''),...vals.map
 function filters(){
   names();
   const L=allLabels();if(loaded)S.fl=S.fl.filter(l=>L.includes(l));
-  labelChips($('lbls'),()=>{filters();list()});modes($('fm'),()=>{filters();list()});
+  labelChips($('lbls'),()=>{filters();list()});modes($('fm'),()=>{filters();list()});if(typeof lfil==='function')lfil();
   $('dl-label').replaceChildren(...L.map(x=>new Option(x,x)))}
 function dlSub(){}
 function labelChips(box,done){const L=allLabels();
@@ -527,11 +558,12 @@ const allBtn=fs=>{const b=el('button',{className:'b',type:'button'}),lab=()=>b.t
 /* ---------- main view ---------- */
 function view(){
   document.body.dataset.v=S.v;document.body.dataset.page=S.page;const v=$('view');
-  $('t-eq').setAttribute('aria-current',S.page==='eq');$('t-const').setAttribute('aria-current',S.page==='const');$('t-sci').setAttribute('aria-current',S.page==='sci');$('t-nb').setAttribute('aria-current',S.page==='nob');$('t-nob').setAttribute('aria-current',S.page==='nobel');v.classList.toggle('ngw',S.page==='nobel');
+  $('t-eq').setAttribute('aria-current',S.page==='eq');$('t-const').setAttribute('aria-current',S.page==='const');$('t-sci').setAttribute('aria-current',S.page==='sci');$('t-nb').setAttribute('aria-current',S.page==='nob');$('t-tl').setAttribute('aria-current',S.page==='tline');$('t-nob').setAttribute('aria-current',S.page==='nobel');v.classList.toggle('ngw',S.page==='nobel');
   if(S.game&&!S.edit&&S.page==='eq')document.body.dataset.game='';else delete document.body.dataset.game;
   if(S.edit)return editor(v);
   if(S.page==='nobel')return nobel(v);
   if(S.page==='nob')return nobels(v);
+  if(S.page==='tline')return tlPage(v);
   if(S.page==='const')return constants(v);
   if(S.page==='sci')return scientists(v);
   if(S.game)return game(v);
@@ -1574,10 +1606,45 @@ async function pqSave(e){e.preventDefault();const E=PQE,d=E.d,t=E.t,b={type:t};
   if(t==='equation'){b.right=d.right.trim();b.wrong=d.wrong.trim();if(!b.right)return no('right','Write the correct equation.')}
   if(!db)return toast('Not connected to your library yet. Try again shortly.');
   const ref=E.id?db.doc('physics/'+E.id):db.collection('physics').doc();E.id=ref.id;$('pq-ok').disabled=true;
-  try{await ref.set(b);phys=phys.filter(x=>x.id!==ref.id);phys.push(hwrap(ref.id,b));pbuild();PQE=null;pqd.close();if(NV==='pdata')view();toast('Saved')}
+  try{await ref.set(b);phys=phys.filter(x=>x.id!==ref.id);phys.push(hwrap(ref.id,b));pbuild();PQE=null;pqd.close();if(NV==='pdata'||S.page==='tline')view();toast('Saved')}
   catch{$('pq-ok').disabled=false;toast('Saving failed. Try again.')}}
 async function pqDel(){const E=PQE;if(!await ask('Delete this entry? This cannot be undone.','Delete'))return;
-  try{await db.doc('physics/'+E.id).delete();phys=phys.filter(x=>x.id!==E.id);pbuild();PQE=null;pqd.close();if(NV==='pdata')view();toast('Deleted')}catch{toast('Deleting failed. Try again.')}}
+  try{await db.doc('physics/'+E.id).delete();phys=phys.filter(x=>x.id!==E.id);pbuild();PQE=null;pqd.close();if(NV==='pdata'||S.page==='tline')view();toast('Deleted')}catch{toast('Deleting failed. Try again.')}}
+
+/* ---------- Timeline tab: the timeline events, to browse ---------- */
+let TLq='';
+const cent=y=>{if(y<=0)return'Before the Common Era';const c=Math.floor((y-1)/100)+1,s=c%100>10&&c%100<14?'th':({1:'st',2:'nd',3:'rd'})[c%10]||'th';return`${c}${s} century`};
+function tlPage(v){
+  const q=el('input',{type:'search',value:TLq,placeholder:'Search events',autocomplete:'off',oninput:e=>{TLq=e.target.value;tlpList()}});q.setAttribute('aria-label','Search events');
+  pset(v,el('div',{className:'head'},el('h2',{textContent:'Timeline of discoveries'})),
+    el('div',{className:'row'},btn('Add event',()=>{PQt='event';pqEdit(null)},'b go ed'),btn('Play the Timeline game',()=>{stamp();S.page='nobel';pstart('tl',null);mark()})),
+    el('div',{className:'pq-search',style:'margin-top:14px'},q),el('div',{id:'tlp'}));
+  tlpList()}
+function tlpList(){
+  const L=$('tlp');if(!L)return;const w=norm(TLq).split(/\s+/).filter(Boolean);
+  const a=phys.filter(x=>x.type==='event'&&x.text&&w.every(t=>x._s.includes(t))).sort((x,y)=>x.year-y.year||coll.compare(x.text,y.text));
+  if(!a.length)return L.replaceChildren(el('div',{className:'nb-empty'},el('p',{textContent:!hloaded?'Loading…':phys.some(x=>x.type==='event')?'Nothing matches. Try fewer words.':
+    window.RO?'No timeline events have been added to this library yet.':'No timeline events yet. Import physics_questions.json with Import backup, or add your first event.'})));
+  /* scientists from your library whose surname appears in the event */
+  const who=x=>{const t=toks(x.text);return scis.filter(p=>{const n=surname(p);return n.length>2&&t.includes(n)})};
+  const out=[el('p',{className:'nb-n',textContent:`${a.length} ${a.length===1?'event':'events'}, ${a[0].year<0?-a[0].year+' BC':a[0].year} to ${a.at(-1).year}`})];let h=null,ol;
+  for(const x of a){const c=cent(x.year);if(c!==h){h=c;out.push(el('h3',{className:'tlp-c',textContent:c}));ol=el('ol',{className:'tlp'});out.push(ol)}
+    const ps=who(x);
+    ol.append(el('li',{},el('b',{className:'tlp-y',textContent:x.year<0?`${-x.year} BC`:x.year}),
+      el('div',{className:'tlp-t'},el('span',{textContent:x.text}),ps.length?el('span',{className:'row'},...ps.map(p=>{const c=el('button',{type:'button',className:'chip',textContent:p.name,title:'Open this scientist',onclick:()=>goSci(p.id,null)});c.style.background='var(--explanation)';return c})):null),
+      window.RO?null:btn('Edit',()=>pqEdit(x),'b tlp-e ed')))}
+  L.replaceChildren(...out)}
+$('t-tl').onclick=async()=>{if(S.page==='tline'||!await leave())return;stamp();close();S.page='tline';view();pane().scrollTop=0;mark()};
+
+/* ---------- labels: a scrolling column on the right in wide windows, a fold-out panel in narrow ones ---------- */
+const lside=el('aside',{id:'lside','aria-label':'Labels'}),lhead=el('div',{className:'lh'},el('b',{textContent:'Labels'}));
+const lq=el('input',{id:'lq',type:'search',placeholder:'Find a label',autocomplete:'off',oninput:()=>lfil()});lq.setAttribute('aria-label','Find a label');
+const ltog=el('button',{type:'button',id:'ltog',className:'b',onclick:()=>{$('tools').classList.toggle('lopen');ltxt()}});
+function ltxt(){const n=S.fl.length,o=$('tools').classList.contains('lopen');ltog.textContent=`Labels${n?` · ${n} selected`:''} ${o?'▴':'▾'}`;ltog.setAttribute('aria-expanded',o)}
+function lfil(){try{const w=norm(lq.value).trim();for(const b of $('lbls').querySelectorAll('.lf'))b.hidden=!!w&&!norm(b.firstChild.textContent).includes(w);ltxt()}catch{}}
+const lwide=matchMedia('(min-width:1000px)');
+function lplace(){if(lwide.matches){ltog.remove();lside.append(lhead,$('fm'),lq,$('lbls'))}else $('tools').append(ltog,$('fm'),lq,$('lbls'));ltxt()}
+$('app').append(lside);lwide.addEventListener('change',lplace);lplace();
 
 /* ---------- backup ---------- */
 $('exp').onclick=async()=>{
@@ -1660,7 +1727,7 @@ async function start(d){
   db.collection('physics').onSnapshot(s=>{
     phys=s.docs.map(x=>hwrap(x.id,x.data()));hloaded=true;pbuild();
     $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length&&!phys.length;
-    if(S.page==='nobel'&&(NV==='hub'||NV==='pdata')&&!PQE)view();
+    if((S.page==='nobel'&&(NV==='hub'||NV==='pdata')||S.page==='tline')&&!PQE)view();
   },()=>{hloaded=true});
   db.collection('scientists').onSnapshot(s=>{
     const old=JSON.stringify(scis.map(k=>k.name));scis=s.docs.map(x=>swrap(x.id,x.data()));
