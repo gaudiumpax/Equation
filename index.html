@@ -258,6 +258,20 @@ button.nb.nbl{border:0;cursor:pointer;text-decoration:underline;text-underline-o
 @media(max-width:640px){#nbfl{grid-template-columns:1fr 1fr}#nbfl input{grid-column:1/-1}.nb-row{grid-template-columns:52px minmax(0,1fr) auto}.nb-f{grid-column:2;grid-row:1}.nb-t{grid-column:1/-1}.nb-pic{grid-column:3;grid-row:1}
   header nav button{font-size:14px!important}}
 </style>
+<style>
+/* ---------- welcome picture ---------- */
+.wel{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px 30px;align-items:center;background:var(--side);border-radius:14px;padding:clamp(16px,3vw,26px);min-height:min(38vh,300px)}
+.wel-wait{background:var(--side)}
+.wel>.ph{border:0;padding:0;border-radius:12px;font-size:64px;cursor:pointer}
+.wel-tx{display:grid;gap:6px;justify-items:start}.wel-from{color:var(--soft);font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.wel-name{border:0;background:none;padding:0;font:600 clamp(26px,3.6vw,38px)/1.15 'STIX Two Text',Georgia,serif;text-align:left;cursor:pointer}.wel-name:hover{text-decoration:underline;text-underline-offset:4px}
+.wel-facts{margin:0;color:var(--soft)}
+.wel-eq{display:grid;gap:4px;justify-items:start;border:0;border-radius:10px;background:color-mix(in srgb,var(--equation) 30%,var(--bg));padding:10px 16px;margin-top:8px;max-width:100%;text-align:left;font-size:clamp(17px,2.4vw,22px);cursor:pointer}
+.wel-eq:hover{background:color-mix(in srgb,var(--equation) 50%,var(--bg))}.wel-eq .tex{max-width:100%;overflow-x:auto}.wel-eq .katex-display{margin:.2em 0}.wel-eq small{font-size:14px;color:var(--soft)}
+.wel-known{margin-top:6px;max-width:60ch}.wel-next{margin-top:10px}
+.wel-chalk{display:block;background:#2f4a3a;color:#eef3ea;font-size:clamp(17px,2.4vw,24px);line-height:2;border-bottom:12px solid #8a6a45;min-height:0}
+@media(max-width:640px){.wel{grid-template-columns:minmax(0,1fr)}.wel>.ph{max-width:200px}}
+</style>
 <div id="app">
 <aside aria-label="Records"><p id="count"><span id="n" role="status">Loading your records…</span><button id="clear" hidden>Clear filters</button></p><ul id="list"></ul>
 <div id="backup" class="row"><button id="exp">Export backup</button><button id="imp">Import backup</button><input type="file" id="file" accept=".json,application/json" hidden><span style="color:var(--soft)">Saved only in this browser on this computer. Export a backup often.</span></div></aside>
@@ -526,7 +540,7 @@ const pic=f=>{const i=el('img',{src:imgSrc(f.id),alt:f.cap||'Figure',loading:'la
 const gallery=a=>el('div',{className:'figs'},...a.map(f=>{const c=f.cap?tex(el('figcaption',{className:'tex'}),'',f.cap):null;return el('figure',{},pic(f),c)}));
 function empty(v){
   const none=loaded&&!recs.length,sp=el('div',{className:'spines'},...F.map(([k,l])=>{const s=el('span',{textContent:l});s.style.setProperty('--c',`var(--${k})`);return s}));sp.setAttribute('aria-hidden','true');
-  v.replaceChildren(el('div',{className:'zero'},sp,el('div',{},el('h2',{textContent:!loaded?'Opening the library':none?'No records yet':'Choose a record'}),
+  v.replaceChildren(el('div',{className:'zero'},welcome(),el('div',{},el('h2',{textContent:!loaded?'Opening the library':none?'No records yet':'Choose a record'}),
     el('p',{textContent:!loaded?'The records will appear in a moment.':none?'This library has no records yet.':'Pick one from the list, or let Random record choose for you.'}))))}
 function editor(v){
   const E=S.edit,fs=F.map(([k,l,hint])=>{
@@ -1220,7 +1234,7 @@ function nentry(v,n){
   const h=el('h2',{},el('span',{className:'nb-y',textContent:n.year+' '}),n.field);
   v.replaceChildren(...[btn('All Nobel Prizes',()=>{stamp();S.nb=null;view();pane().scrollTop=0;mark();$('nb-'+n.id)?.scrollIntoView({block:'center'})},'b ret'),
     el('div',{className:'head nb-head'},h),
-    el('div',{className:'row acts'},btn('Edit',()=>nedit(n),'b ed'),btn('Delete',()=>ndel(n),'b bad ed'),pv?btn('← '+pv.year,()=>goNob(pv.id)):null,nx?btn(nx.year+' →',()=>goNob(nx.id)):null),
+    el('div',{className:'row acts'},btn('Edit',()=>nedit(n),'b ed'),btn('Delete',()=>ndel(n),'b bad ed'),btn('Add Nobel Prize',()=>nedit(null),'b ed'),pv?btn('← '+pv.year,()=>goNob(pv.id)):null,nx?btn(nx.year+' →',()=>goNob(nx.id)):null),
     sec(n.laureates.length===1?'Laureate':'Laureates','name',n.laureates.length?who:'Not entered yet.'),
     sec('Discovery','topic',n.discovery.length?el('ul',{},...n.discovery.map(x=>el('li',{textContent:x}))):'Not entered yet.'),
     n.figures.length?sec('Pictures','figures',gallery(n.figures)):null,
@@ -1233,15 +1247,19 @@ async function ndel(n){
 
 /* ----- the editor ----- */
 const npick=el('input',{type:'file',accept:'image/png,image/jpeg,image/gif,image/webp,image/svg+xml',multiple:true,hidden:true});document.body.append(npick);
+/* the year after the latest prize in that field */
+const nnext=f=>String(Math.max(...nobs.filter(x=>x.field===f).map(x=>x.year),new Date().getFullYear()-1)+1);
 function nedit(n){
   const d=n?{year:String(n.year),field:n.field,laureates:n.laureates.join('\n'),discovery:n.discovery.join('\n'),nominees:n.nominees.join('\n'),trivia:n.trivia,figures:n.figures.map(f=>({...f}))}
-    :{year:'',field:NBf||'Physics',laureates:'',discovery:'',nominees:'',trivia:'',figures:[]};
-  S.nd={id:n?.id||null,d,was:JSON.parse(JSON.stringify(d)),up:[]};
+    :{year:'',field:(nobs.find(x=>x.id===S.nb)||{}).field||NBf||'Physics',laureates:'',discovery:'',nominees:'',trivia:'',figures:[]};
+  if(!n)d.year=nnext(d.field);
+  S.nd={id:n?.id||null,d,was:JSON.parse(JSON.stringify(d)),up:[],auto:!n};
   $('nh').textContent=n?`Edit ${ntitle(n)}`:'New Nobel Prize';
   $('n-field').replaceChildren(...[...new Set([...PRIZES,d.field])].map(x=>new Option(x,x)));
   for(const k of['year','field','laureates','discovery','nominees','trivia'])$('n-'+k).value=d[k];
-  npics();$('nok').disabled=false;if(!$('ndlg').open)$('ndlg').showModal();$(n?'n-laureates':'n-year').focus()}
-for(const k of['year','field','laureates','discovery','nominees','trivia'])$('n-'+k).oninput=e=>{if(S.nd)S.nd.d[k]=e.target.value};
+  npics();$('nok').disabled=false;if(!$('ndlg').open)$('ndlg').showModal();$('n-laureates').focus()}
+for(const k of['year','field','laureates','discovery','nominees','trivia'])$('n-'+k).oninput=e=>{const C=S.nd;if(!C)return;C.d[k]=e.target.value;
+  if(k==='year')C.auto=false;if(k==='field'&&C.auto){C.d.year=C.was.year=nnext(C.d.field);$('n-year').value=C.d.year}};
 function npics(){const a=S.nd.d.figures,again=()=>npics();
   $('n-pics').replaceChildren(el('b',{textContent:'Pictures'}),
     el('div',{className:'drop',style:'--c:var(--figures)'},btn(nbusy?'Uploading…':'Choose pictures',()=>npick.click(),'b'),el('p',{textContent:'You can also drop or paste pictures here: portraits, the medal, the diploma.'})),
@@ -1271,6 +1289,34 @@ $('nform').onsubmit=async e=>{e.preventDefault();const C=S.nd,D=C.d;
   try{await ref.set(b);nobs=nobs.filter(x=>x.id!==ref.id);nobs.push(nwrap(ref.id,b));nbuild();ndone();if(S.page==='nob'){S.nb=ref.id;view()}toast('Nobel Prize saved')}
   catch{$('nok').disabled=false;toast('Saving failed. Your text is still here, so try again.')}};
 $('t-nb').onclick=async()=>{if(S.page==='nob'&&!S.nb||!await leave())return;stamp();close();S.page='nob';S.nb=null;view();pane().scrollTop=0;mark()};
+
+/* ---------- welcome picture: a scientist from your own library, with one of their equations ---------- */
+let WSci=null;
+function welcome(){
+  if(!sloaded){setTimeout(()=>{if(S.page==='eq'&&!S.edit&&!S.game&&!cur()&&document.querySelector('.wel-wait'))view()},250);return el('div',{className:'wel wel-wait','aria-hidden':'true'})}
+  const eqs=p=>recs.filter(r=>r.equation.trim()&&about(p,r));
+  const pick=()=>{const best=scis.filter(p=>p.photo&&eqs(p).length),ok=scis.filter(p=>p.photo||eqs(p).length),a=best.length?best:ok.length?ok:scis;
+    const b=a.length>1?a.filter(p=>p.id!==WSci):a;WSci=b.length?b[Math.floor(Math.random()*b.length)].id:null};
+  if(!scis.some(p=>p.id===WSci))pick();
+  const p=scis.find(x=>x.id===WSci);
+  if(!p)return chalk();
+  const R=eqs(p),r=R.length?R[Math.floor(Math.random()*R.length)]:null;
+  const ph=face(p,'button');ph.type='button';ph.title='Open '+p.name;ph.onclick=()=>goSci(p.id,null);
+  const facts=[span(p),p.nobel.length?'Nobel '+p.nobel.map(n=>n.year).filter(Boolean).join(', '):''].filter(Boolean).join(' · ');
+  let eq=null;
+  if(r){const line=r.equation.split('\n').find(l=>l.trim()),m=tex(el('div',{className:'tex'}),'equation',line),n=el('span');mixed(n,r.name);
+    eq=el('button',{type:'button',className:'wel-eq',title:'Open this record',onclick:()=>open(r.id)},m,el('small',{},n))}
+  else if(p.known.trim()){const k=el('div',{className:'tex wel-known'});mixed(k,p.known.split('\n').find(l=>l.trim()),1);eq=k}
+  return el('div',{className:'wel'},ph,el('div',{className:'wel-tx'},
+    el('small',{className:'wel-from',textContent:'From your library'}),
+    el('button',{type:'button',className:'wel-name',textContent:p.name,onclick:()=>goSci(p.id,null)}),
+    facts?el('p',{className:'wel-facts',textContent:facts}):null,eq,
+    scis.length>1?el('button',{type:'button',className:'b wel-next',textContent:'Show another',onclick:()=>{pick();if(!S.edit&&!cur())view()}}):null))}
+/* before any scientists are added: a chalkboard of famous equations */
+function chalk(){const b=el('div',{className:'wel wel-chalk','aria-hidden':'true'});
+  for(const[t,x]of[['E = mc^2',4],['\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0',46],['i\\hbar\\,\\partial_t\\psi=\\hat H\\psi',12],['e^{i\\pi}+1=0',58],['F=G\\dfrac{m_1m_2}{r^2}',24]]){
+    const d=el('div',{style:`margin-left:${x}%`});try{d.innerHTML=katex.renderToString(t,{throwOnError:false})}catch{d.textContent=t}b.append(d)}
+  return b}
 
 /* ---------- Physics games: timeline, higher or lower, units and dimensions ---------- */
 const PHY={"tl":[[1609,"Kepler publishes his first two laws of planetary motion"],[1610,"Galileo observes the moons of Jupiter"],[1643,"Torricelli invents the mercury barometer"],[1662,"Boyle's law for gases"],[1676,"Rømer makes the first estimate of the speed of light"],[1687,"Newton publishes the Principia"],[1690,"Huygens publishes his wave theory of light"],[1752,"Franklin's kite experiment on lightning"],[1785,"Coulomb's law of electric force"],[1798,"Cavendish measures the density of the Earth (G)"],[1800,"Volta builds the first battery"],[1801,"Young's double-slit experiment with light"],[1814,"Fraunhofer maps dark lines in the solar spectrum"],[1820,"Ørsted finds that a current deflects a compass"],[1824,"Carnot's theory of heat engines"],[1827,"Ohm's law"],[1831,"Faraday discovers electromagnetic induction"],[1842,"Doppler proposes the Doppler effect"],[1850,"Clausius states the second law of thermodynamics"],[1851,"Foucault's pendulum shows the Earth rotates"],[1859,"Kirchhoff and Bunsen found spectroscopy"],[1865,"Maxwell's dynamical theory of the electromagnetic field"],[1877,"Boltzmann's statistical definition of entropy"],[1887,"Michelson–Morley experiment"],[1895,"Röntgen discovers X-rays"],[1896,"Becquerel discovers radioactivity"],[1897,"Thomson discovers the electron"],[1900,"Planck's quantum hypothesis"],[1905,"Einstein's special relativity"],[1911,"Rutherford's model of the atomic nucleus"],[1912,"Hess discovers cosmic rays"],[1913,"Bohr model of the atom"],[1915,"Einstein's general relativity"],[1919,"Eclipse expedition confirms light bending by the Sun"],[1922,"Stern–Gerlach experiment"],[1923,"Compton scattering of X-rays"],[1924,"de Broglie proposes matter waves"],[1925,"Pauli exclusion principle"],[1926,"Schrödinger equation"],[1927,"Heisenberg's uncertainty principle"],[1928,"Dirac equation for the electron"],[1929,"Hubble's law of the expanding universe"],[1930,"Pauli proposes the neutrino"],[1932,"Chadwick discovers the neutron"],[1933,"Zwicky infers dark matter in the Coma Cluster"],[1934,"Cherenkov radiation observed"],[1936,"Discovery of the muon"],[1937,"Superfluidity of liquid helium-4"],[1938,"Discovery of nuclear fission"],[1942,"First nuclear reactor, Chicago Pile-1"],[1947,"Invention of the transistor"],[1948,"Alpher–Bethe–Gamow theory of Big Bang nucleosynthesis"],[1952,"Glaser invents the bubble chamber"],[1955,"Discovery of the antiproton"],[1956,"First detection of the neutrino (Cowan–Reines)"],[1957,"BCS theory of superconductivity"],[1958,"Mössbauer effect"],[1960,"First working laser"],[1964,"Quark model proposed"],[1965,"Discovery of the cosmic microwave background"],[1967,"Discovery of pulsars"],[1968,"Deep inelastic scattering reveals quarks"],[1974,"Discovery of the J/psi particle"],[1975,"Discovery of the tau lepton"],[1979,"Discovery of the gluon at DESY"],[1980,"Discovery of the quantum Hall effect"],[1981,"Invention of the scanning tunnelling microscope"],[1983,"Discovery of the W and Z bosons"],[1986,"High-temperature superconductivity in cuprates"],[1995,"First Bose–Einstein condensate in a gas"],[1998,"Discovery of the accelerating expansion of the universe"],[2004,"Graphene isolated"],[2012,"Discovery of the Higgs boson"],[2015,"First direct detection of gravitational waves"],[2019,"First image of a black hole's shadow"]],"q":[["mass","Electron",9.109e-31],["mass","Muon",1.884e-28],["mass","Proton",1.673e-27],["mass","W boson",1.433e-25],["mass","Higgs boson",2.23e-25],["mass","Uranium-238 atom",3.953e-25],["mass","E. coli bacterium",1e-15],["mass","Planck mass",2.176e-08],["mass","An adult human",70.0],["mass","Blue whale",150000.0],["mass","The Moon",7.35e+22],["mass","The Earth",5.97e+24],["mass","Jupiter",1.9e+27],["mass","The Sun",1.989e+30],["mass","Sagittarius A* black hole",8.5e+36],["mass","Ordinary matter in the observable universe",1.5e+53],["length","Planck length",1.616e-35],["length","Proton radius",8.41e-16],["length","Classical electron radius",2.818e-15],["length","Bohr radius",5.29e-11],["length","Wavelength of green light",5.5e-07],["length","Width of a human hair",7e-05],["length","Height of Mount Everest",8849.0],["length","LHC circumference",26659.0],["length","Radius of the Earth",6371000.0],["length","Earth–Moon distance",384400000.0],["length","Radius of the Sun",695700000.0],["length","Astronomical unit",149600000000.0],["length","One light-year",9461000000000000.0],["length","One parsec",3.086e+16],["length","Distance to Proxima Centauri",4.02e+16],["length","Diameter of the Milky Way",9.5e+20],["length","Distance to the Andromeda galaxy",2.4e+22],["length","Radius of the observable universe",4.4e+26],["time","Planck time",5.39e-44],["time","Tau lepton lifetime",2.9e-13],["time","Period of the caesium-133 clock transition",1.088e-10],["time","Muon lifetime",2.197e-06],["time","Light travel time from the Sun to the Earth",499.0],["time","Free neutron lifetime",879.0],["time","One day",86400.0],["time","One year",31560000.0],["time","A human lifetime (80 years)",2500000000.0],["time","Half-life of carbon-14",181000000000.0],["time","Half-life of uranium-238",1.41e+17],["time","Age of the Earth",1.43e+17],["time","Age of the universe",4.35e+17],["energy","One electronvolt",1.602e-19],["energy","Ionization energy of hydrogen",2.18e-18],["energy","Rest energy of an electron",8.19e-14],["energy","Rest energy of a proton",1.503e-10],["energy","A 13.6 TeV proton collision at the LHC",2.18e-06],["energy","Most energetic cosmic ray seen (Oh-My-God particle)",51.0],["energy","One kilocalorie",4184.0],["energy","One kilowatt-hour",3600000.0],["energy","One tonne of TNT",4184000000.0],["energy","Hiroshima bomb",63000000000000.0],["energy","Tsar Bomba",2.1e+17],["energy","World energy use in one year",6e+20],["energy","Chicxulub asteroid impact",4e+23],["energy","Energy the Sun emits each second",3.828e+26],["energy","A core-collapse supernova",1e+44],["temperature","Coldest temperature reached in a lab",3.8e-11],["temperature","Cosmic microwave background",2.725],["temperature","Boiling point of liquid helium",4.22],["temperature","Boiling point of liquid nitrogen",77.4],["temperature","Critical temperature of YBCO superconductor",93.0],["temperature","Sublimation of dry ice",194.7],["temperature","Triple point of water",273.16],["temperature","Human body",310.0],["temperature","Boiling water at sea level",373.15],["temperature","Surface of Venus",737.0],["temperature","Melting point of tungsten",3695.0],["temperature","Surface of the Sun",5772.0],["temperature","Core of the Sun",15700000.0],["temperature","Quark–gluon plasma at the LHC",5500000000000.0],["speed","Continental drift",9.5e-10],["speed","Electron drift in a copper wire",0.0001],["speed","A garden snail",0.001],["speed","Walking human",1.4],["speed","Sound in air",343.0],["speed","Earth's rotation at the equator",465.0],["speed","Sound in steel",5960.0],["speed","International Space Station",7660.0],["speed","Escape velocity from the Earth",11200.0],["speed","Earth orbiting the Sun",29800.0],["speed","Sun orbiting the galactic centre",230000.0],["speed","Electron in the hydrogen ground state (Bohr model)",2190000.0],["speed","Light in vacuum",299800000.0]],"u":[["force","newton (N)","kg·m·s⁻²"],["energy","joule (J)","kg·m²·s⁻²"],["power","watt (W)","kg·m²·s⁻³"],["pressure","pascal (Pa)","kg·m⁻¹·s⁻²"],["electric charge","coulomb (C)","A·s"],["electric potential","volt (V)","kg·m²·s⁻³·A⁻¹"],["electrical resistance","ohm (Ω)","kg·m²·s⁻³·A⁻²"],["capacitance","farad (F)","kg⁻¹·m⁻²·s⁴·A²"],["inductance","henry (H)","kg·m²·s⁻²·A⁻²"],["magnetic flux","weber (Wb)","kg·m²·s⁻²·A⁻¹"],["magnetic flux density","tesla (T)","kg·s⁻²·A⁻¹"],["frequency","hertz (Hz)","s⁻¹"],["electrical conductance","siemens (S)","kg⁻¹·m⁻²·s³·A²"],["absorbed dose","gray (Gy)","m²·s⁻²"],["momentum","kilogram metre per second","kg·m·s⁻¹"],["angular momentum","joule second","kg·m²·s⁻¹"],["the Planck constant h","joule second","kg·m²·s⁻¹"],["the gravitational constant G","N·m²·kg⁻²","m³·kg⁻¹·s⁻²"],["the Boltzmann constant k_B","joule per kelvin","kg·m²·s⁻²·K⁻¹"],["the vacuum permittivity ε₀","farad per metre","kg⁻¹·m⁻³·s⁴·A²"],["the vacuum permeability μ₀","henry per metre","kg·m·s⁻²·A⁻²"],["dynamic viscosity","pascal second","kg·m⁻¹·s⁻¹"],["surface tension","newton per metre","kg·s⁻²"],["electric field","volt per metre","kg·m·s⁻³·A⁻¹"],["torque","newton metre","kg·m²·s⁻²"],["the Stefan–Boltzmann constant σ","W·m⁻²·K⁻⁴","kg·s⁻³·K⁻⁴"],["entropy","joule per kelvin","kg·m²·s⁻²·K⁻¹"],["density","kilogram per cubic metre","kg·m⁻³"],["acceleration","metre per second squared","m·s⁻²"]],"r":[["emc","E=mc^2"],["fma","F=ma"],["pmv","p=mv"],["ehv","E=h\\nu"],["db","\\lambda=\\dfrac{h}{p}"],["grav","F=\\dfrac{Gm_1m_2}{r^2}"],["ke","E_k=\\tfrac12 mv^2"],["piv","P=IV"],["ohm","V=IR"],["pir","P=I^2R"],["lor","F=qvB"],["kep","E_k=\\dfrac{p^2}{2m}"],["sho","\\omega=\\sqrt{\\dfrac{k}{m}}"],["pend","T=2\\pi\\sqrt{\\dfrac{L}{g}}"],["fall","v=\\sqrt{2gh}"],["hooke","F=kx"],["gas","pV=nRT"],["light","c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}"],["cap","U=\\tfrac12 CV^2"],["ind","U=\\tfrac12 LI^2"],["rc","\\tau=RC"],["cent","a=\\dfrac{v^2}{r}"],["pres","p=\\dfrac{F}{A}"],["work","W=Fd"],["esc","v_{\\mathrm{esc}}=\\sqrt{\\dfrac{2GM}{r}}"],["pe","U=mgh"],["wave","v=f\\lambda"],["coul","F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r^2}"],["imp","J=F\\,\\Delta t"]],"w":[["emc","E=mc","E=mc^2"],["fma","F=mv","F=ma"],["pmv","p=mv^2","p=mv"],["ehv","E=\\dfrac{h}{\\nu}","E=h\\nu"],["db","\\lambda=hp","\\lambda=\\dfrac{h}{p}"],["grav","F=\\dfrac{Gm_1m_2}{r}","F=\\dfrac{Gm_1m_2}{r^2}"],["ke","E_k=\\tfrac12 mv","E_k=\\tfrac12 mv^2"],["piv","P=IV^2","P=IV"],["ohm","V=\\dfrac{I}{R}","V=IR"],["sho","\\omega=\\sqrt{\\dfrac{m}{k}}","\\omega=\\sqrt{\\dfrac{k}{m}}"],["pend","T=2\\pi\\sqrt{\\dfrac{g}{L}}","T=2\\pi\\sqrt{\\dfrac{L}{g}}"],["fall","v=\\sqrt{2gh^2}","v=\\sqrt{2gh}"],["light","c=\\sqrt{\\mu_0\\varepsilon_0}","c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}"],["cap","U=\\tfrac12 CV","U=\\tfrac12 CV^2"],["rc","\\tau=\\dfrac{R}{C}","\\tau=RC"],["cent","a=\\dfrac{v}{r^2}","a=\\dfrac{v^2}{r}"],["esc","v_{\\mathrm{esc}}=\\sqrt{2GMr}","v_{\\mathrm{esc}}=\\sqrt{\\dfrac{2GM}{r}}"],["lor","F=\\dfrac{qB}{v}","F=qvB"],["wave","v=\\dfrac{f}{\\lambda}","v=f\\lambda"],["coul","F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r}","F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r^2}"]]};
@@ -1516,7 +1562,7 @@ async function start(d){
   db.collection('scientists').onSnapshot(s=>{
     const old=JSON.stringify(scis.map(k=>k.name));scis=s.docs.map(x=>swrap(x.id,x.data()));
     if(!s.metadata.fromCache)sloaded=true;
-    if(old!==JSON.stringify(scis.map(k=>k.name))){names();if(!S.edit&&!S.game&&S.page==='eq'&&S.sel)view()}
+    if(old!==JSON.stringify(scis.map(k=>k.name))){names();if(!S.edit&&!S.game&&S.page==='eq'&&(S.sel||!cur()))view()}
     $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length;if(S.page==='sci'){if(S.sc)view();else slist()}
   },()=>{});
   db.collection('records').onSnapshot(s=>{
