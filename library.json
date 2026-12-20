@@ -29553,5 +29553,1457 @@
    "trivia": "",
    "figures": []
   }
+ ],
+ "physics": [
+  {
+   "id": "eq-001",
+   "type": "equation",
+   "right": "E=mc^2",
+   "wrong": "E=mc"
+  },
+  {
+   "id": "eq-002",
+   "type": "equation",
+   "right": "F=ma",
+   "wrong": "F=mv"
+  },
+  {
+   "id": "eq-003",
+   "type": "equation",
+   "right": "p=mv",
+   "wrong": "p=mv^2"
+  },
+  {
+   "id": "eq-004",
+   "type": "equation",
+   "right": "E=h\\nu",
+   "wrong": "E=\\dfrac{h}{\\nu}"
+  },
+  {
+   "id": "eq-005",
+   "type": "equation",
+   "right": "\\lambda=\\dfrac{h}{p}",
+   "wrong": "\\lambda=hp"
+  },
+  {
+   "id": "eq-006",
+   "type": "equation",
+   "right": "F=\\dfrac{Gm_1m_2}{r^2}",
+   "wrong": "F=\\dfrac{Gm_1m_2}{r}"
+  },
+  {
+   "id": "eq-007",
+   "type": "equation",
+   "right": "E_k=\\tfrac12 mv^2",
+   "wrong": "E_k=\\tfrac12 mv"
+  },
+  {
+   "id": "eq-008",
+   "type": "equation",
+   "right": "P=IV",
+   "wrong": "P=IV^2"
+  },
+  {
+   "id": "eq-009",
+   "type": "equation",
+   "right": "V=IR",
+   "wrong": "V=\\dfrac{I}{R}"
+  },
+  {
+   "id": "eq-010",
+   "type": "equation",
+   "right": "P=I^2R",
+   "wrong": ""
+  },
+  {
+   "id": "eq-011",
+   "type": "equation",
+   "right": "F=qvB",
+   "wrong": "F=\\dfrac{qB}{v}"
+  },
+  {
+   "id": "eq-012",
+   "type": "equation",
+   "right": "E_k=\\dfrac{p^2}{2m}",
+   "wrong": ""
+  },
+  {
+   "id": "eq-013",
+   "type": "equation",
+   "right": "\\omega=\\sqrt{\\dfrac{k}{m}}",
+   "wrong": "\\omega=\\sqrt{\\dfrac{m}{k}}"
+  },
+  {
+   "id": "eq-014",
+   "type": "equation",
+   "right": "T=2\\pi\\sqrt{\\dfrac{L}{g}}",
+   "wrong": "T=2\\pi\\sqrt{\\dfrac{g}{L}}"
+  },
+  {
+   "id": "eq-015",
+   "type": "equation",
+   "right": "v=\\sqrt{2gh}",
+   "wrong": "v=\\sqrt{2gh^2}"
+  },
+  {
+   "id": "eq-016",
+   "type": "equation",
+   "right": "F=kx",
+   "wrong": ""
+  },
+  {
+   "id": "eq-017",
+   "type": "equation",
+   "right": "pV=nRT",
+   "wrong": ""
+  },
+  {
+   "id": "eq-018",
+   "type": "equation",
+   "right": "c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}",
+   "wrong": "c=\\sqrt{\\mu_0\\varepsilon_0}"
+  },
+  {
+   "id": "eq-019",
+   "type": "equation",
+   "right": "U=\\tfrac12 CV^2",
+   "wrong": "U=\\tfrac12 CV"
+  },
+  {
+   "id": "eq-020",
+   "type": "equation",
+   "right": "U=\\tfrac12 LI^2",
+   "wrong": ""
+  },
+  {
+   "id": "eq-021",
+   "type": "equation",
+   "right": "\\tau=RC",
+   "wrong": "\\tau=\\dfrac{R}{C}"
+  },
+  {
+   "id": "eq-022",
+   "type": "equation",
+   "right": "a=\\dfrac{v^2}{r}",
+   "wrong": "a=\\dfrac{v}{r^2}"
+  },
+  {
+   "id": "eq-023",
+   "type": "equation",
+   "right": "p=\\dfrac{F}{A}",
+   "wrong": ""
+  },
+  {
+   "id": "eq-024",
+   "type": "equation",
+   "right": "W=Fd",
+   "wrong": ""
+  },
+  {
+   "id": "eq-025",
+   "type": "equation",
+   "right": "v_{\\mathrm{esc}}=\\sqrt{\\dfrac{2GM}{r}}",
+   "wrong": "v_{\\mathrm{esc}}=\\sqrt{2GMr}"
+  },
+  {
+   "id": "eq-026",
+   "type": "equation",
+   "right": "U=mgh",
+   "wrong": ""
+  },
+  {
+   "id": "eq-027",
+   "type": "equation",
+   "right": "v=f\\lambda",
+   "wrong": "v=\\dfrac{f}{\\lambda}"
+  },
+  {
+   "id": "eq-028",
+   "type": "equation",
+   "right": "F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r^2}",
+   "wrong": "F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r}"
+  },
+  {
+   "id": "eq-029",
+   "type": "equation",
+   "right": "J=F\\,\\Delta t",
+   "wrong": ""
+  },
+  {
+   "id": "q-001",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Electron",
+   "value": 9.109e-31
+  },
+  {
+   "id": "q-002",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Muon",
+   "value": 1.884e-28
+  },
+  {
+   "id": "q-003",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Proton",
+   "value": 1.673e-27
+  },
+  {
+   "id": "q-004",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "W boson",
+   "value": 1.433e-25
+  },
+  {
+   "id": "q-005",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Higgs boson",
+   "value": 2.23e-25
+  },
+  {
+   "id": "q-006",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Uranium-238 atom",
+   "value": 3.953e-25
+  },
+  {
+   "id": "q-007",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "E. coli bacterium",
+   "value": 1e-15
+  },
+  {
+   "id": "q-008",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Planck mass",
+   "value": 2.176e-8
+  },
+  {
+   "id": "q-009",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "An adult human",
+   "value": 70
+  },
+  {
+   "id": "q-010",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Blue whale",
+   "value": 150000
+  },
+  {
+   "id": "q-011",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "The Moon",
+   "value": 7.35e+22
+  },
+  {
+   "id": "q-012",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "The Earth",
+   "value": 5.97e+24
+  },
+  {
+   "id": "q-013",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Jupiter",
+   "value": 1.9e+27
+  },
+  {
+   "id": "q-014",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "The Sun",
+   "value": 1.989e+30
+  },
+  {
+   "id": "q-015",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Sagittarius A* black hole",
+   "value": 8.5e+36
+  },
+  {
+   "id": "q-016",
+   "type": "quantity",
+   "dim": "mass",
+   "name": "Ordinary matter in the observable universe",
+   "value": 1.5e+53
+  },
+  {
+   "id": "q-017",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Planck length",
+   "value": 1.616e-35
+  },
+  {
+   "id": "q-018",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Proton radius",
+   "value": 8.41e-16
+  },
+  {
+   "id": "q-019",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Classical electron radius",
+   "value": 2.818e-15
+  },
+  {
+   "id": "q-020",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Bohr radius",
+   "value": 5.29e-11
+  },
+  {
+   "id": "q-021",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Wavelength of green light",
+   "value": 5.5e-7
+  },
+  {
+   "id": "q-022",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Width of a human hair",
+   "value": 0.00007
+  },
+  {
+   "id": "q-023",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Height of Mount Everest",
+   "value": 8849
+  },
+  {
+   "id": "q-024",
+   "type": "quantity",
+   "dim": "length",
+   "name": "LHC circumference",
+   "value": 26659
+  },
+  {
+   "id": "q-025",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Radius of the Earth",
+   "value": 6371000
+  },
+  {
+   "id": "q-026",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Earth–Moon distance",
+   "value": 384400000
+  },
+  {
+   "id": "q-027",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Radius of the Sun",
+   "value": 695700000
+  },
+  {
+   "id": "q-028",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Astronomical unit",
+   "value": 149600000000
+  },
+  {
+   "id": "q-029",
+   "type": "quantity",
+   "dim": "length",
+   "name": "One light-year",
+   "value": 9461000000000000
+  },
+  {
+   "id": "q-030",
+   "type": "quantity",
+   "dim": "length",
+   "name": "One parsec",
+   "value": 30860000000000000
+  },
+  {
+   "id": "q-031",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Distance to Proxima Centauri",
+   "value": 40200000000000000
+  },
+  {
+   "id": "q-032",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Diameter of the Milky Way",
+   "value": 950000000000000000000
+  },
+  {
+   "id": "q-033",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Distance to the Andromeda galaxy",
+   "value": 2.4e+22
+  },
+  {
+   "id": "q-034",
+   "type": "quantity",
+   "dim": "length",
+   "name": "Radius of the observable universe",
+   "value": 4.4e+26
+  },
+  {
+   "id": "q-035",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Planck time",
+   "value": 5.39e-44
+  },
+  {
+   "id": "q-036",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Tau lepton lifetime",
+   "value": 2.9e-13
+  },
+  {
+   "id": "q-037",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Period of the caesium-133 clock transition",
+   "value": 1.088e-10
+  },
+  {
+   "id": "q-038",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Muon lifetime",
+   "value": 0.000002197
+  },
+  {
+   "id": "q-039",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Light travel time from the Sun to the Earth",
+   "value": 499
+  },
+  {
+   "id": "q-040",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Free neutron lifetime",
+   "value": 879
+  },
+  {
+   "id": "q-041",
+   "type": "quantity",
+   "dim": "time",
+   "name": "One day",
+   "value": 86400
+  },
+  {
+   "id": "q-042",
+   "type": "quantity",
+   "dim": "time",
+   "name": "One year",
+   "value": 31560000
+  },
+  {
+   "id": "q-043",
+   "type": "quantity",
+   "dim": "time",
+   "name": "A human lifetime (80 years)",
+   "value": 2500000000
+  },
+  {
+   "id": "q-044",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Half-life of carbon-14",
+   "value": 181000000000
+  },
+  {
+   "id": "q-045",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Half-life of uranium-238",
+   "value": 141000000000000000
+  },
+  {
+   "id": "q-046",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Age of the Earth",
+   "value": 143000000000000000
+  },
+  {
+   "id": "q-047",
+   "type": "quantity",
+   "dim": "time",
+   "name": "Age of the universe",
+   "value": 435000000000000000
+  },
+  {
+   "id": "q-048",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "One electronvolt",
+   "value": 1.602e-19
+  },
+  {
+   "id": "q-049",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Ionization energy of hydrogen",
+   "value": 2.18e-18
+  },
+  {
+   "id": "q-050",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Rest energy of an electron",
+   "value": 8.19e-14
+  },
+  {
+   "id": "q-051",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Rest energy of a proton",
+   "value": 1.503e-10
+  },
+  {
+   "id": "q-052",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "A 13.6 TeV proton collision at the LHC",
+   "value": 0.00000218
+  },
+  {
+   "id": "q-053",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Most energetic cosmic ray seen (Oh-My-God particle)",
+   "value": 51
+  },
+  {
+   "id": "q-054",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "One kilocalorie",
+   "value": 4184
+  },
+  {
+   "id": "q-055",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "One kilowatt-hour",
+   "value": 3600000
+  },
+  {
+   "id": "q-056",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "One tonne of TNT",
+   "value": 4184000000
+  },
+  {
+   "id": "q-057",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Hiroshima bomb",
+   "value": 63000000000000
+  },
+  {
+   "id": "q-058",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Tsar Bomba",
+   "value": 210000000000000000
+  },
+  {
+   "id": "q-059",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "World energy use in one year",
+   "value": 600000000000000000000
+  },
+  {
+   "id": "q-060",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Chicxulub asteroid impact",
+   "value": 4e+23
+  },
+  {
+   "id": "q-061",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "Energy the Sun emits each second",
+   "value": 3.828e+26
+  },
+  {
+   "id": "q-062",
+   "type": "quantity",
+   "dim": "energy",
+   "name": "A core-collapse supernova",
+   "value": 1e+44
+  },
+  {
+   "id": "q-063",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Coldest temperature reached in a lab",
+   "value": 3.8e-11
+  },
+  {
+   "id": "q-064",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Cosmic microwave background",
+   "value": 2.725
+  },
+  {
+   "id": "q-065",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Boiling point of liquid helium",
+   "value": 4.22
+  },
+  {
+   "id": "q-066",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Boiling point of liquid nitrogen",
+   "value": 77.4
+  },
+  {
+   "id": "q-067",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Critical temperature of YBCO superconductor",
+   "value": 93
+  },
+  {
+   "id": "q-068",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Sublimation of dry ice",
+   "value": 194.7
+  },
+  {
+   "id": "q-069",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Triple point of water",
+   "value": 273.16
+  },
+  {
+   "id": "q-070",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Human body",
+   "value": 310
+  },
+  {
+   "id": "q-071",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Boiling water at sea level",
+   "value": 373.15
+  },
+  {
+   "id": "q-072",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Surface of Venus",
+   "value": 737
+  },
+  {
+   "id": "q-073",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Melting point of tungsten",
+   "value": 3695
+  },
+  {
+   "id": "q-074",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Surface of the Sun",
+   "value": 5772
+  },
+  {
+   "id": "q-075",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Core of the Sun",
+   "value": 15700000
+  },
+  {
+   "id": "q-076",
+   "type": "quantity",
+   "dim": "temperature",
+   "name": "Quark–gluon plasma at the LHC",
+   "value": 5500000000000
+  },
+  {
+   "id": "q-077",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Continental drift",
+   "value": 9.5e-10
+  },
+  {
+   "id": "q-078",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Electron drift in a copper wire",
+   "value": 0.0001
+  },
+  {
+   "id": "q-079",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "A garden snail",
+   "value": 0.001
+  },
+  {
+   "id": "q-080",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Walking human",
+   "value": 1.4
+  },
+  {
+   "id": "q-081",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Sound in air",
+   "value": 343
+  },
+  {
+   "id": "q-082",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Earth's rotation at the equator",
+   "value": 465
+  },
+  {
+   "id": "q-083",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Sound in steel",
+   "value": 5960
+  },
+  {
+   "id": "q-084",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "International Space Station",
+   "value": 7660
+  },
+  {
+   "id": "q-085",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Escape velocity from the Earth",
+   "value": 11200
+  },
+  {
+   "id": "q-086",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Earth orbiting the Sun",
+   "value": 29800
+  },
+  {
+   "id": "q-087",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Sun orbiting the galactic centre",
+   "value": 230000
+  },
+  {
+   "id": "q-088",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Electron in the hydrogen ground state (Bohr model)",
+   "value": 2190000
+  },
+  {
+   "id": "q-089",
+   "type": "quantity",
+   "dim": "speed",
+   "name": "Light in vacuum",
+   "value": 299800000
+  },
+  {
+   "id": "tl-001",
+   "type": "event",
+   "year": 1609,
+   "text": "Kepler publishes his first two laws of planetary motion"
+  },
+  {
+   "id": "tl-002",
+   "type": "event",
+   "year": 1610,
+   "text": "Galileo observes the moons of Jupiter"
+  },
+  {
+   "id": "tl-003",
+   "type": "event",
+   "year": 1643,
+   "text": "Torricelli invents the mercury barometer"
+  },
+  {
+   "id": "tl-004",
+   "type": "event",
+   "year": 1662,
+   "text": "Boyle's law for gases"
+  },
+  {
+   "id": "tl-005",
+   "type": "event",
+   "year": 1676,
+   "text": "Rømer makes the first estimate of the speed of light"
+  },
+  {
+   "id": "tl-006",
+   "type": "event",
+   "year": 1687,
+   "text": "Newton publishes the Principia"
+  },
+  {
+   "id": "tl-007",
+   "type": "event",
+   "year": 1690,
+   "text": "Huygens publishes his wave theory of light"
+  },
+  {
+   "id": "tl-008",
+   "type": "event",
+   "year": 1752,
+   "text": "Franklin's kite experiment on lightning"
+  },
+  {
+   "id": "tl-009",
+   "type": "event",
+   "year": 1785,
+   "text": "Coulomb's law of electric force"
+  },
+  {
+   "id": "tl-010",
+   "type": "event",
+   "year": 1798,
+   "text": "Cavendish measures the density of the Earth (G)"
+  },
+  {
+   "id": "tl-011",
+   "type": "event",
+   "year": 1800,
+   "text": "Volta builds the first battery"
+  },
+  {
+   "id": "tl-012",
+   "type": "event",
+   "year": 1801,
+   "text": "Young's double-slit experiment with light"
+  },
+  {
+   "id": "tl-013",
+   "type": "event",
+   "year": 1814,
+   "text": "Fraunhofer maps dark lines in the solar spectrum"
+  },
+  {
+   "id": "tl-014",
+   "type": "event",
+   "year": 1820,
+   "text": "Ørsted finds that a current deflects a compass"
+  },
+  {
+   "id": "tl-015",
+   "type": "event",
+   "year": 1824,
+   "text": "Carnot's theory of heat engines"
+  },
+  {
+   "id": "tl-016",
+   "type": "event",
+   "year": 1827,
+   "text": "Ohm's law"
+  },
+  {
+   "id": "tl-017",
+   "type": "event",
+   "year": 1831,
+   "text": "Faraday discovers electromagnetic induction"
+  },
+  {
+   "id": "tl-018",
+   "type": "event",
+   "year": 1842,
+   "text": "Doppler proposes the Doppler effect"
+  },
+  {
+   "id": "tl-019",
+   "type": "event",
+   "year": 1850,
+   "text": "Clausius states the second law of thermodynamics"
+  },
+  {
+   "id": "tl-020",
+   "type": "event",
+   "year": 1851,
+   "text": "Foucault's pendulum shows the Earth rotates"
+  },
+  {
+   "id": "tl-021",
+   "type": "event",
+   "year": 1859,
+   "text": "Kirchhoff and Bunsen found spectroscopy"
+  },
+  {
+   "id": "tl-022",
+   "type": "event",
+   "year": 1865,
+   "text": "Maxwell's dynamical theory of the electromagnetic field"
+  },
+  {
+   "id": "tl-023",
+   "type": "event",
+   "year": 1877,
+   "text": "Boltzmann's statistical definition of entropy"
+  },
+  {
+   "id": "tl-024",
+   "type": "event",
+   "year": 1887,
+   "text": "Michelson–Morley experiment"
+  },
+  {
+   "id": "tl-025",
+   "type": "event",
+   "year": 1895,
+   "text": "Röntgen discovers X-rays"
+  },
+  {
+   "id": "tl-026",
+   "type": "event",
+   "year": 1896,
+   "text": "Becquerel discovers radioactivity"
+  },
+  {
+   "id": "tl-027",
+   "type": "event",
+   "year": 1897,
+   "text": "Thomson discovers the electron"
+  },
+  {
+   "id": "tl-028",
+   "type": "event",
+   "year": 1900,
+   "text": "Planck's quantum hypothesis"
+  },
+  {
+   "id": "tl-029",
+   "type": "event",
+   "year": 1905,
+   "text": "Einstein's special relativity"
+  },
+  {
+   "id": "tl-030",
+   "type": "event",
+   "year": 1911,
+   "text": "Rutherford's model of the atomic nucleus"
+  },
+  {
+   "id": "tl-031",
+   "type": "event",
+   "year": 1912,
+   "text": "Hess discovers cosmic rays"
+  },
+  {
+   "id": "tl-032",
+   "type": "event",
+   "year": 1913,
+   "text": "Bohr model of the atom"
+  },
+  {
+   "id": "tl-033",
+   "type": "event",
+   "year": 1915,
+   "text": "Einstein's general relativity"
+  },
+  {
+   "id": "tl-034",
+   "type": "event",
+   "year": 1919,
+   "text": "Eclipse expedition confirms light bending by the Sun"
+  },
+  {
+   "id": "tl-035",
+   "type": "event",
+   "year": 1922,
+   "text": "Stern–Gerlach experiment"
+  },
+  {
+   "id": "tl-036",
+   "type": "event",
+   "year": 1923,
+   "text": "Compton scattering of X-rays"
+  },
+  {
+   "id": "tl-037",
+   "type": "event",
+   "year": 1924,
+   "text": "de Broglie proposes matter waves"
+  },
+  {
+   "id": "tl-038",
+   "type": "event",
+   "year": 1925,
+   "text": "Pauli exclusion principle"
+  },
+  {
+   "id": "tl-039",
+   "type": "event",
+   "year": 1926,
+   "text": "Schrödinger equation"
+  },
+  {
+   "id": "tl-040",
+   "type": "event",
+   "year": 1927,
+   "text": "Heisenberg's uncertainty principle"
+  },
+  {
+   "id": "tl-041",
+   "type": "event",
+   "year": 1928,
+   "text": "Dirac equation for the electron"
+  },
+  {
+   "id": "tl-042",
+   "type": "event",
+   "year": 1929,
+   "text": "Hubble's law of the expanding universe"
+  },
+  {
+   "id": "tl-043",
+   "type": "event",
+   "year": 1930,
+   "text": "Pauli proposes the neutrino"
+  },
+  {
+   "id": "tl-044",
+   "type": "event",
+   "year": 1932,
+   "text": "Chadwick discovers the neutron"
+  },
+  {
+   "id": "tl-045",
+   "type": "event",
+   "year": 1933,
+   "text": "Zwicky infers dark matter in the Coma Cluster"
+  },
+  {
+   "id": "tl-046",
+   "type": "event",
+   "year": 1934,
+   "text": "Cherenkov radiation observed"
+  },
+  {
+   "id": "tl-047",
+   "type": "event",
+   "year": 1936,
+   "text": "Discovery of the muon"
+  },
+  {
+   "id": "tl-048",
+   "type": "event",
+   "year": 1937,
+   "text": "Superfluidity of liquid helium-4"
+  },
+  {
+   "id": "tl-049",
+   "type": "event",
+   "year": 1938,
+   "text": "Discovery of nuclear fission"
+  },
+  {
+   "id": "tl-050",
+   "type": "event",
+   "year": 1942,
+   "text": "First nuclear reactor, Chicago Pile-1"
+  },
+  {
+   "id": "tl-051",
+   "type": "event",
+   "year": 1947,
+   "text": "Invention of the transistor"
+  },
+  {
+   "id": "tl-052",
+   "type": "event",
+   "year": 1948,
+   "text": "Alpher–Bethe–Gamow theory of Big Bang nucleosynthesis"
+  },
+  {
+   "id": "tl-053",
+   "type": "event",
+   "year": 1952,
+   "text": "Glaser invents the bubble chamber"
+  },
+  {
+   "id": "tl-054",
+   "type": "event",
+   "year": 1955,
+   "text": "Discovery of the antiproton"
+  },
+  {
+   "id": "tl-055",
+   "type": "event",
+   "year": 1956,
+   "text": "First detection of the neutrino (Cowan–Reines)"
+  },
+  {
+   "id": "tl-056",
+   "type": "event",
+   "year": 1957,
+   "text": "BCS theory of superconductivity"
+  },
+  {
+   "id": "tl-057",
+   "type": "event",
+   "year": 1958,
+   "text": "Mössbauer effect"
+  },
+  {
+   "id": "tl-058",
+   "type": "event",
+   "year": 1960,
+   "text": "First working laser"
+  },
+  {
+   "id": "tl-059",
+   "type": "event",
+   "year": 1964,
+   "text": "Quark model proposed"
+  },
+  {
+   "id": "tl-060",
+   "type": "event",
+   "year": 1965,
+   "text": "Discovery of the cosmic microwave background"
+  },
+  {
+   "id": "tl-061",
+   "type": "event",
+   "year": 1967,
+   "text": "Discovery of pulsars"
+  },
+  {
+   "id": "tl-062",
+   "type": "event",
+   "year": 1968,
+   "text": "Deep inelastic scattering reveals quarks"
+  },
+  {
+   "id": "tl-063",
+   "type": "event",
+   "year": 1974,
+   "text": "Discovery of the J/psi particle"
+  },
+  {
+   "id": "tl-064",
+   "type": "event",
+   "year": 1975,
+   "text": "Discovery of the tau lepton"
+  },
+  {
+   "id": "tl-065",
+   "type": "event",
+   "year": 1979,
+   "text": "Discovery of the gluon at DESY"
+  },
+  {
+   "id": "tl-066",
+   "type": "event",
+   "year": 1980,
+   "text": "Discovery of the quantum Hall effect"
+  },
+  {
+   "id": "tl-067",
+   "type": "event",
+   "year": 1981,
+   "text": "Invention of the scanning tunnelling microscope"
+  },
+  {
+   "id": "tl-068",
+   "type": "event",
+   "year": 1983,
+   "text": "Discovery of the W and Z bosons"
+  },
+  {
+   "id": "tl-069",
+   "type": "event",
+   "year": 1986,
+   "text": "High-temperature superconductivity in cuprates"
+  },
+  {
+   "id": "tl-070",
+   "type": "event",
+   "year": 1995,
+   "text": "First Bose–Einstein condensate in a gas"
+  },
+  {
+   "id": "tl-071",
+   "type": "event",
+   "year": 1998,
+   "text": "Discovery of the accelerating expansion of the universe"
+  },
+  {
+   "id": "tl-072",
+   "type": "event",
+   "year": 2004,
+   "text": "Graphene isolated"
+  },
+  {
+   "id": "tl-073",
+   "type": "event",
+   "year": 2012,
+   "text": "Discovery of the Higgs boson"
+  },
+  {
+   "id": "tl-074",
+   "type": "event",
+   "year": 2015,
+   "text": "First direct detection of gravitational waves"
+  },
+  {
+   "id": "tl-075",
+   "type": "event",
+   "year": 2019,
+   "text": "First image of a black hole's shadow"
+  },
+  {
+   "id": "u-001",
+   "type": "unit",
+   "quantity": "force",
+   "unit": "newton (N)",
+   "base": "kg·m·s⁻²"
+  },
+  {
+   "id": "u-002",
+   "type": "unit",
+   "quantity": "energy",
+   "unit": "joule (J)",
+   "base": "kg·m²·s⁻²"
+  },
+  {
+   "id": "u-003",
+   "type": "unit",
+   "quantity": "power",
+   "unit": "watt (W)",
+   "base": "kg·m²·s⁻³"
+  },
+  {
+   "id": "u-004",
+   "type": "unit",
+   "quantity": "pressure",
+   "unit": "pascal (Pa)",
+   "base": "kg·m⁻¹·s⁻²"
+  },
+  {
+   "id": "u-005",
+   "type": "unit",
+   "quantity": "electric charge",
+   "unit": "coulomb (C)",
+   "base": "A·s"
+  },
+  {
+   "id": "u-006",
+   "type": "unit",
+   "quantity": "electric potential",
+   "unit": "volt (V)",
+   "base": "kg·m²·s⁻³·A⁻¹"
+  },
+  {
+   "id": "u-007",
+   "type": "unit",
+   "quantity": "electrical resistance",
+   "unit": "ohm (Ω)",
+   "base": "kg·m²·s⁻³·A⁻²"
+  },
+  {
+   "id": "u-008",
+   "type": "unit",
+   "quantity": "capacitance",
+   "unit": "farad (F)",
+   "base": "kg⁻¹·m⁻²·s⁴·A²"
+  },
+  {
+   "id": "u-009",
+   "type": "unit",
+   "quantity": "inductance",
+   "unit": "henry (H)",
+   "base": "kg·m²·s⁻²·A⁻²"
+  },
+  {
+   "id": "u-010",
+   "type": "unit",
+   "quantity": "magnetic flux",
+   "unit": "weber (Wb)",
+   "base": "kg·m²·s⁻²·A⁻¹"
+  },
+  {
+   "id": "u-011",
+   "type": "unit",
+   "quantity": "magnetic flux density",
+   "unit": "tesla (T)",
+   "base": "kg·s⁻²·A⁻¹"
+  },
+  {
+   "id": "u-012",
+   "type": "unit",
+   "quantity": "frequency",
+   "unit": "hertz (Hz)",
+   "base": "s⁻¹"
+  },
+  {
+   "id": "u-013",
+   "type": "unit",
+   "quantity": "electrical conductance",
+   "unit": "siemens (S)",
+   "base": "kg⁻¹·m⁻²·s³·A²"
+  },
+  {
+   "id": "u-014",
+   "type": "unit",
+   "quantity": "absorbed dose",
+   "unit": "gray (Gy)",
+   "base": "m²·s⁻²"
+  },
+  {
+   "id": "u-015",
+   "type": "unit",
+   "quantity": "momentum",
+   "unit": "kilogram metre per second",
+   "base": "kg·m·s⁻¹"
+  },
+  {
+   "id": "u-016",
+   "type": "unit",
+   "quantity": "angular momentum",
+   "unit": "joule second",
+   "base": "kg·m²·s⁻¹"
+  },
+  {
+   "id": "u-017",
+   "type": "unit",
+   "quantity": "the Planck constant h",
+   "unit": "joule second",
+   "base": "kg·m²·s⁻¹"
+  },
+  {
+   "id": "u-018",
+   "type": "unit",
+   "quantity": "the gravitational constant G",
+   "unit": "N·m²·kg⁻²",
+   "base": "m³·kg⁻¹·s⁻²"
+  },
+  {
+   "id": "u-019",
+   "type": "unit",
+   "quantity": "the Boltzmann constant k_B",
+   "unit": "joule per kelvin",
+   "base": "kg·m²·s⁻²·K⁻¹"
+  },
+  {
+   "id": "u-020",
+   "type": "unit",
+   "quantity": "the vacuum permittivity ε₀",
+   "unit": "farad per metre",
+   "base": "kg⁻¹·m⁻³·s⁴·A²"
+  },
+  {
+   "id": "u-021",
+   "type": "unit",
+   "quantity": "the vacuum permeability μ₀",
+   "unit": "henry per metre",
+   "base": "kg·m·s⁻²·A⁻²"
+  },
+  {
+   "id": "u-022",
+   "type": "unit",
+   "quantity": "dynamic viscosity",
+   "unit": "pascal second",
+   "base": "kg·m⁻¹·s⁻¹"
+  },
+  {
+   "id": "u-023",
+   "type": "unit",
+   "quantity": "surface tension",
+   "unit": "newton per metre",
+   "base": "kg·s⁻²"
+  },
+  {
+   "id": "u-024",
+   "type": "unit",
+   "quantity": "electric field",
+   "unit": "volt per metre",
+   "base": "kg·m·s⁻³·A⁻¹"
+  },
+  {
+   "id": "u-025",
+   "type": "unit",
+   "quantity": "torque",
+   "unit": "newton metre",
+   "base": "kg·m²·s⁻²"
+  },
+  {
+   "id": "u-026",
+   "type": "unit",
+   "quantity": "the Stefan–Boltzmann constant σ",
+   "unit": "W·m⁻²·K⁻⁴",
+   "base": "kg·s⁻³·K⁻⁴"
+  },
+  {
+   "id": "u-027",
+   "type": "unit",
+   "quantity": "entropy",
+   "unit": "joule per kelvin",
+   "base": "kg·m²·s⁻²·K⁻¹"
+  },
+  {
+   "id": "u-028",
+   "type": "unit",
+   "quantity": "density",
+   "unit": "kilogram per cubic metre",
+   "base": "kg·m⁻³"
+  },
+  {
+   "id": "u-029",
+   "type": "unit",
+   "quantity": "acceleration",
+   "unit": "metre per second squared",
+   "base": "m·s⁻²"
+  }
  ]
 }
