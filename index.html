@@ -1388,6 +1388,7 @@ const pnum=(v,u)=>{const e=Math.floor(Math.log10(v)+1e-9);let s;
   else{let m=+(v/10**e).toPrecision(3);s=`${m} × 10<sup>${e}</sup>`}
   return s+(u?` ${u}`:'')};
 const pratio=(a,b)=>{const r=Math.max(a,b)/Math.min(a,b);return r<20?`about ${+r.toPrecision(2)} times`:`about 10<sup>${Math.round(Math.log10(r))}</sup> times`};
+const pyear=y=>y<0?`${-y} BC`:String(y);
 const pset=(v,...a)=>v.replaceChildren(...a.filter(x=>x!=null));
 const ptex=t=>{try{return katex.renderToString(t,{throwOnError:false,displayMode:false})}catch{return t}};
 
@@ -1447,13 +1448,13 @@ function tlView(v){
       dn=btn('↓',()=>{[G.order[i+1],G.order[i]]=[G.order[i],G.order[i+1]];view();$('tl-'+(i+1))?.querySelector('.tl-d')?.focus()},'b tl-d');
     up.disabled=G.done||i===0;dn.disabled=G.done||i===G.order.length-1;up.setAttribute('aria-label','Move earlier');dn.setAttribute('aria-label','Move later');
     const li=el('li',{id:'tl-'+i,className:G.done?(ok?'ok':'bad'):''},el('span',{className:'tl-n',textContent:i+1,title:'Drag to move'}),
-      el('span',{className:'tl-t'},e[1],G.done?el('b',{textContent:' '+e[0]}):null),G.done?el('span',{className:'tl-m',textContent:ok?'✓':'✗'}):el('span',{className:'row'},up,dn));
+      el('span',{className:'tl-t'},e[1],G.done?el('b',{textContent:' '+pyear(e[0])}):null),G.done?el('span',{className:'tl-m',textContent:ok?'✓':'✗'}):el('span',{className:'row'},up,dn));
     if(!G.done)tlDrag(li,i);return li});
   const check=()=>{const s=G.ev.slice().sort((a,b)=>a[0]-b[0]);G.marks=G.order.map((e,i)=>s[i]===e?'🟩':'⬜');pend(G.order.filter((e,i)=>s[i]===e).length);view();pane().scrollTop=0};
   pset(v,...phead('Timeline',G.done?[]:[btn('Check order',check,'b go')]),G.done?pres():null,
     el('p',{className:'ng-help',textContent:G.done?'Green rows are in the right place. Years are shown in bold.':'Put the events in order, earliest at the top. Drag a row, or use the arrows.'}),
     el('ol',{className:'tl-list'},...rows),
-    G.done?el('div',{className:'sec',style:'--c:var(--related);margin-top:16px'},el('h3',{textContent:'Correct order'}),el('div',{},el('ol',{className:'tl-key'},...G.ev.slice().sort((a,b)=>a[0]-b[0]).map(e=>el('li',{},el('b',{textContent:e[0]+' '}),e[1]))))):null)}
+    G.done?el('div',{className:'sec',style:'--c:var(--related);margin-top:16px'},el('h3',{textContent:'Correct order'}),el('div',{},el('ol',{className:'tl-key'},...G.ev.slice().sort((a,b)=>a[0]-b[0]).map(e=>el('li',{},el('b',{textContent:pyear(e[0])+' '}),e[1]))))):null)}
 function tlDrag(li,i){
   li.onpointerdown=e=>{if(e.target.closest('button')||e.button!==0||e.pointerType!=='mouse'&&!e.target.closest('.tl-n'))return;const G=PG,ul=li.parentNode,y0=e.clientY;let to=i;
     li.setPointerCapture(e.pointerId);li.classList.add('tl-drag');if(e.pointerType==='touch')e.preventDefault();
