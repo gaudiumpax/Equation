@@ -20136,5 +20136,9422 @@
    "photo": "",
    "nobel": []
   }
+ ],
+ "nobel": [
+  {
+   "id": "nobel-1901-chemistry",
+   "year": 1901,
+   "field": "Chemistry",
+   "laureates": [
+    "Jacobus Henricus van 't Hoff"
+   ],
+   "discovery": [
+    "Laws of chemical dynamics and osmotic pressure"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1901-literature",
+   "year": 1901,
+   "field": "Literature",
+   "laureates": [
+    "Sully Prudhomme"
+   ],
+   "discovery": [
+    "French poet of the Parnassian school"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1901-peace",
+   "year": 1901,
+   "field": "Peace",
+   "laureates": [
+    "Henry Dunant",
+    "Frédéric Passy"
+   ],
+   "discovery": [
+    "Founding the Red Cross",
+    "Founding the Inter-Parliamentary Union and French peace movement"
+   ],
+   "nominees": [],
+   "trivia": "The first Nobel Peace Prize, shared by the founder of the Red Cross and a leading French pacifist.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1901-physics",
+   "year": 1901,
+   "field": "Physics",
+   "laureates": [
+    "Wilhelm Röntgen"
+   ],
+   "discovery": [
+    "Discovery of X-rays"
+   ],
+   "nominees": [],
+   "trivia": "The first Nobel Prize in Physics.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1901-physiology-or-medicine",
+   "year": 1901,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Emil von Behring"
+   ],
+   "discovery": [
+    "Serum therapy against diphtheria"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1902-chemistry",
+   "year": 1902,
+   "field": "Chemistry",
+   "laureates": [
+    "Emil Fischer"
+   ],
+   "discovery": [
+    "Synthesis of sugars and purines"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1902-literature",
+   "year": 1902,
+   "field": "Literature",
+   "laureates": [
+    "Theodor Mommsen"
+   ],
+   "discovery": [
+    "History of Rome"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1902-peace",
+   "year": 1902,
+   "field": "Peace",
+   "laureates": [
+    "Élie Ducommun",
+    "Charles Albert Gobat"
+   ],
+   "discovery": [
+    "International Peace Bureau"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1902-physics",
+   "year": 1902,
+   "field": "Physics",
+   "laureates": [
+    "Hendrik Lorentz",
+    "Pieter Zeeman"
+   ],
+   "discovery": [
+    "Effect of magnetism on radiation (Zeeman effect)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1902-physiology-or-medicine",
+   "year": 1902,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Ronald Ross"
+   ],
+   "discovery": [
+    "How malaria enters the body"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1903-chemistry",
+   "year": 1903,
+   "field": "Chemistry",
+   "laureates": [
+    "Svante Arrhenius"
+   ],
+   "discovery": [
+    "Electrolytic theory of dissociation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1903-literature",
+   "year": 1903,
+   "field": "Literature",
+   "laureates": [
+    "Bjørnstjerne Bjørnson"
+   ],
+   "discovery": [
+    "Norwegian poet, author of Norway's national anthem"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1903-peace",
+   "year": 1903,
+   "field": "Peace",
+   "laureates": [
+    "Randal Cremer"
+   ],
+   "discovery": [
+    "Arbitration and the Inter-Parliamentary Union"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1903-physics",
+   "year": 1903,
+   "field": "Physics",
+   "laureates": [
+    "Henri Becquerel",
+    "Pierre Curie",
+    "Marie Curie"
+   ],
+   "discovery": [
+    "Spontaneous radioactivity",
+    "Joint research on radiation phenomena"
+   ],
+   "nominees": [],
+   "trivia": "Marie Curie became the first woman to receive a Nobel Prize.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1903-physiology-or-medicine",
+   "year": 1903,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Niels Ryberg Finsen"
+   ],
+   "discovery": [
+    "Light radiation treatment of diseases"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1904-chemistry",
+   "year": 1904,
+   "field": "Chemistry",
+   "laureates": [
+    "William Ramsay"
+   ],
+   "discovery": [
+    "Discovery of the noble gases"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1904-literature",
+   "year": 1904,
+   "field": "Literature",
+   "laureates": [
+    "Frédéric Mistral",
+    "José Echegaray"
+   ],
+   "discovery": [
+    "Provençal poetry (Mirèio)",
+    "Spanish drama"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1904-peace",
+   "year": 1904,
+   "field": "Peace",
+   "laureates": [
+    "Institute of International Law"
+   ],
+   "discovery": [
+    "Codifying international law"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1904-physics",
+   "year": 1904,
+   "field": "Physics",
+   "laureates": [
+    "Lord Rayleigh"
+   ],
+   "discovery": [
+    "Densities of gases and discovery of argon"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1904-physiology-or-medicine",
+   "year": 1904,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Ivan Pavlov"
+   ],
+   "discovery": [
+    "Physiology of digestion"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1905-chemistry",
+   "year": 1905,
+   "field": "Chemistry",
+   "laureates": [
+    "Adolf von Baeyer"
+   ],
+   "discovery": [
+    "Organic dyes and hydroaromatic compounds"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1905-literature",
+   "year": 1905,
+   "field": "Literature",
+   "laureates": [
+    "Henryk Sienkiewicz"
+   ],
+   "discovery": [
+    "Historical novel Quo Vadis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1905-peace",
+   "year": 1905,
+   "field": "Peace",
+   "laureates": [
+    "Bertha von Suttner"
+   ],
+   "discovery": [
+    "Anti-war novel Lay Down Your Arms"
+   ],
+   "nominees": [],
+   "trivia": "Bertha von Suttner, a friend of Alfred Nobel, was the first woman to receive the Peace Prize.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1905-physics",
+   "year": 1905,
+   "field": "Physics",
+   "laureates": [
+    "Philipp Lenard"
+   ],
+   "discovery": [
+    "Work on cathode rays"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1905-physiology-or-medicine",
+   "year": 1905,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Robert Koch"
+   ],
+   "discovery": [
+    "Discoveries on tuberculosis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1906-chemistry",
+   "year": 1906,
+   "field": "Chemistry",
+   "laureates": [
+    "Henri Moissan"
+   ],
+   "discovery": [
+    "Isolation of fluorine and the electric furnace"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1906-literature",
+   "year": 1906,
+   "field": "Literature",
+   "laureates": [
+    "Giosuè Carducci"
+   ],
+   "discovery": [
+    "Italian lyric poetry (Barbarian Odes)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1906-peace",
+   "year": 1906,
+   "field": "Peace",
+   "laureates": [
+    "Theodore Roosevelt"
+   ],
+   "discovery": [
+    "Mediating the end of the Russo-Japanese War"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1906-physics",
+   "year": 1906,
+   "field": "Physics",
+   "laureates": [
+    "J. J. Thomson"
+   ],
+   "discovery": [
+    "Conduction of electricity in gases (the electron)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1906-physiology-or-medicine",
+   "year": 1906,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Camillo Golgi",
+    "Santiago Ramón y Cajal"
+   ],
+   "discovery": [
+    "Structure of the nervous system"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1907-chemistry",
+   "year": 1907,
+   "field": "Chemistry",
+   "laureates": [
+    "Eduard Buchner"
+   ],
+   "discovery": [
+    "Cell-free fermentation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1907-literature",
+   "year": 1907,
+   "field": "Literature",
+   "laureates": [
+    "Rudyard Kipling"
+   ],
+   "discovery": [
+    "The Jungle Book and Kim"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1907-peace",
+   "year": 1907,
+   "field": "Peace",
+   "laureates": [
+    "Ernesto Teodoro Moneta",
+    "Louis Renault"
+   ],
+   "discovery": [
+    "Lombard League of Peace",
+    "International law and the Hague conferences"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1907-physics",
+   "year": 1907,
+   "field": "Physics",
+   "laureates": [
+    "Albert A. Michelson"
+   ],
+   "discovery": [
+    "Precision optical instruments and measurements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1907-physiology-or-medicine",
+   "year": 1907,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Alphonse Laveran"
+   ],
+   "discovery": [
+    "Protozoa as causes of disease"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1908-chemistry",
+   "year": 1908,
+   "field": "Chemistry",
+   "laureates": [
+    "Ernest Rutherford"
+   ],
+   "discovery": [
+    "Disintegration of elements and chemistry of radioactive substances"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1908-literature",
+   "year": 1908,
+   "field": "Literature",
+   "laureates": [
+    "Rudolf Eucken"
+   ],
+   "discovery": [
+    "German idealist philosophy of life"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1908-peace",
+   "year": 1908,
+   "field": "Peace",
+   "laureates": [
+    "Klas Pontus Arnoldson",
+    "Fredrik Bajer"
+   ],
+   "discovery": [
+    "Swedish and Danish peace societies"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1908-physics",
+   "year": 1908,
+   "field": "Physics",
+   "laureates": [
+    "Gabriel Lippmann"
+   ],
+   "discovery": [
+    "Colour photography by interference"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1908-physiology-or-medicine",
+   "year": 1908,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Ilya Mechnikov",
+    "Paul Ehrlich"
+   ],
+   "discovery": [
+    "Work on immunity"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1909-chemistry",
+   "year": 1909,
+   "field": "Chemistry",
+   "laureates": [
+    "Wilhelm Ostwald"
+   ],
+   "discovery": [
+    "Catalysis, chemical equilibria and reaction rates"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1909-literature",
+   "year": 1909,
+   "field": "Literature",
+   "laureates": [
+    "Selma Lagerlöf"
+   ],
+   "discovery": [
+    "The Wonderful Adventures of Nils"
+   ],
+   "nominees": [],
+   "trivia": "Selma Lagerlöf was the first woman to receive the Nobel Prize in Literature.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1909-peace",
+   "year": 1909,
+   "field": "Peace",
+   "laureates": [
+    "Auguste Beernaert",
+    "Paul Henri d'Estournelles de Constant"
+   ],
+   "discovery": [
+    "Permanent Court of Arbitration at The Hague"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1909-physics",
+   "year": 1909,
+   "field": "Physics",
+   "laureates": [
+    "Guglielmo Marconi",
+    "Ferdinand Braun"
+   ],
+   "discovery": [
+    "Development of wireless telegraphy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1909-physiology-or-medicine",
+   "year": 1909,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Emil Theodor Kocher"
+   ],
+   "discovery": [
+    "Physiology, pathology and surgery of the thyroid gland"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1910-chemistry",
+   "year": 1910,
+   "field": "Chemistry",
+   "laureates": [
+    "Otto Wallach"
+   ],
+   "discovery": [
+    "Alicyclic compounds (terpenes)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1910-literature",
+   "year": 1910,
+   "field": "Literature",
+   "laureates": [
+    "Paul Heyse"
+   ],
+   "discovery": [
+    "German novellas and the falcon theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1910-peace",
+   "year": 1910,
+   "field": "Peace",
+   "laureates": [
+    "International Peace Bureau"
+   ],
+   "discovery": [
+    "Coordinating the world peace movement"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1910-physics",
+   "year": 1910,
+   "field": "Physics",
+   "laureates": [
+    "Johannes Diderik van der Waals"
+   ],
+   "discovery": [
+    "Equation of state for gases and liquids"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1910-physiology-or-medicine",
+   "year": 1910,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Albrecht Kossel"
+   ],
+   "discovery": [
+    "Cell chemistry: proteins and nucleic substances"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1911-chemistry",
+   "year": 1911,
+   "field": "Chemistry",
+   "laureates": [
+    "Marie Curie"
+   ],
+   "discovery": [
+    "Discovery of radium and polonium"
+   ],
+   "nominees": [],
+   "trivia": "Marie Curie became the first person to receive two Nobel Prizes, and remains the only person honoured in two different sciences.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1911-literature",
+   "year": 1911,
+   "field": "Literature",
+   "laureates": [
+    "Maurice Maeterlinck"
+   ],
+   "discovery": [
+    "Symbolist play The Blue Bird"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1911-peace",
+   "year": 1911,
+   "field": "Peace",
+   "laureates": [
+    "Tobias Asser",
+    "Alfred Fried"
+   ],
+   "discovery": [
+    "Private international law",
+    "Pacifist journalism (Die Friedens-Warte)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1911-physics",
+   "year": 1911,
+   "field": "Physics",
+   "laureates": [
+    "Wilhelm Wien"
+   ],
+   "discovery": [
+    "Laws of heat radiation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1911-physiology-or-medicine",
+   "year": 1911,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Allvar Gullstrand"
+   ],
+   "discovery": [
+    "Dioptrics of the eye"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1912-chemistry",
+   "year": 1912,
+   "field": "Chemistry",
+   "laureates": [
+    "Victor Grignard",
+    "Paul Sabatier"
+   ],
+   "discovery": [
+    "Grignard reagent",
+    "Hydrogenation with finely divided metals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1912-literature",
+   "year": 1912,
+   "field": "Literature",
+   "laureates": [
+    "Gerhart Hauptmann"
+   ],
+   "discovery": [
+    "Naturalist drama The Weavers"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1912-peace",
+   "year": 1912,
+   "field": "Peace",
+   "laureates": [
+    "Elihu Root"
+   ],
+   "discovery": [
+    "Arbitration treaties and Pan-American cooperation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1912-physics",
+   "year": 1912,
+   "field": "Physics",
+   "laureates": [
+    "Gustaf Dalén"
+   ],
+   "discovery": [
+    "Automatic regulators for lighthouse gas lamps"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1912-physiology-or-medicine",
+   "year": 1912,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Alexis Carrel"
+   ],
+   "discovery": [
+    "Vascular suture and transplantation of blood vessels and organs"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1913-chemistry",
+   "year": 1913,
+   "field": "Chemistry",
+   "laureates": [
+    "Alfred Werner"
+   ],
+   "discovery": [
+    "Bonding of atoms in molecules (coordination chemistry)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1913-literature",
+   "year": 1913,
+   "field": "Literature",
+   "laureates": [
+    "Rabindranath Tagore"
+   ],
+   "discovery": [
+    "Gitanjali (Song Offerings)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1913-peace",
+   "year": 1913,
+   "field": "Peace",
+   "laureates": [
+    "Henri La Fontaine"
+   ],
+   "discovery": [
+    "Head of the International Peace Bureau"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1913-physics",
+   "year": 1913,
+   "field": "Physics",
+   "laureates": [
+    "Heike Kamerlingh Onnes"
+   ],
+   "discovery": [
+    "Low-temperature physics and liquid helium"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1913-physiology-or-medicine",
+   "year": 1913,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Charles Richet"
+   ],
+   "discovery": [
+    "Anaphylaxis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1914-chemistry",
+   "year": 1914,
+   "field": "Chemistry",
+   "laureates": [
+    "Theodore William Richards"
+   ],
+   "discovery": [
+    "Accurate atomic weights"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1914-physics",
+   "year": 1914,
+   "field": "Physics",
+   "laureates": [
+    "Max von Laue"
+   ],
+   "discovery": [
+    "Diffraction of X-rays by crystals"
+   ],
+   "nominees": [],
+   "trivia": "In 1940 George de Hevesy dissolved von Laue's gold medal in aqua regia to hide it from the Nazis; the Nobel Foundation later recast it from the recovered gold.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1914-physiology-or-medicine",
+   "year": 1914,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Robert Bárány"
+   ],
+   "discovery": [
+    "Physiology and pathology of the vestibular apparatus"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1915-chemistry",
+   "year": 1915,
+   "field": "Chemistry",
+   "laureates": [
+    "Richard Willstätter"
+   ],
+   "discovery": [
+    "Plant pigments, especially chlorophyll"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1915-literature",
+   "year": 1915,
+   "field": "Literature",
+   "laureates": [
+    "Romain Rolland"
+   ],
+   "discovery": [
+    "Novel cycle Jean-Christophe"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1915-physics",
+   "year": 1915,
+   "field": "Physics",
+   "laureates": [
+    "William Henry Bragg",
+    "William Lawrence Bragg"
+   ],
+   "discovery": [
+    "Crystal structure analysis with X-rays"
+   ],
+   "nominees": [],
+   "trivia": "Father and son. William Lawrence Bragg was 25, and is still the youngest physics laureate.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1916-literature",
+   "year": 1916,
+   "field": "Literature",
+   "laureates": [
+    "Verner von Heidenstam"
+   ],
+   "discovery": [
+    "Swedish poetry and historical novels"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1917-literature",
+   "year": 1917,
+   "field": "Literature",
+   "laureates": [
+    "Karl Gjellerup",
+    "Henrik Pontoppidan"
+   ],
+   "discovery": [
+    "Danish idealist poetry",
+    "Danish novels of contemporary life (Lucky Per)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1917-peace",
+   "year": 1917,
+   "field": "Peace",
+   "laureates": [
+    "International Committee of the Red Cross"
+   ],
+   "discovery": [
+    "Care for prisoners of war in World War I"
+   ],
+   "nominees": [],
+   "trivia": "The first of the International Committee of the Red Cross's three Peace Prizes (1917, 1944 and 1963).",
+   "figures": []
+  },
+  {
+   "id": "nobel-1917-physics",
+   "year": 1917,
+   "field": "Physics",
+   "laureates": [
+    "Charles Glover Barkla"
+   ],
+   "discovery": [
+    "Characteristic X-rays of the elements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1918-chemistry",
+   "year": 1918,
+   "field": "Chemistry",
+   "laureates": [
+    "Fritz Haber"
+   ],
+   "discovery": [
+    "Synthesis of ammonia from its elements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1918-physics",
+   "year": 1918,
+   "field": "Physics",
+   "laureates": [
+    "Max Planck"
+   ],
+   "discovery": [
+    "Discovery of energy quanta"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1919-literature",
+   "year": 1919,
+   "field": "Literature",
+   "laureates": [
+    "Carl Spitteler"
+   ],
+   "discovery": [
+    "Epic poem Olympian Spring"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1919-peace",
+   "year": 1919,
+   "field": "Peace",
+   "laureates": [
+    "Woodrow Wilson"
+   ],
+   "discovery": [
+    "Founding the League of Nations"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1919-physics",
+   "year": 1919,
+   "field": "Physics",
+   "laureates": [
+    "Johannes Stark"
+   ],
+   "discovery": [
+    "Doppler effect in canal rays and splitting of lines in electric fields"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1919-physiology-or-medicine",
+   "year": 1919,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Jules Bordet"
+   ],
+   "discovery": [
+    "Discoveries relating to immunity (complement)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1920-chemistry",
+   "year": 1920,
+   "field": "Chemistry",
+   "laureates": [
+    "Walther Nernst"
+   ],
+   "discovery": [
+    "Thermochemistry (third law of thermodynamics)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1920-literature",
+   "year": 1920,
+   "field": "Literature",
+   "laureates": [
+    "Knut Hamsun"
+   ],
+   "discovery": [
+    "Growth of the Soil"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1920-peace",
+   "year": 1920,
+   "field": "Peace",
+   "laureates": [
+    "Léon Bourgeois"
+   ],
+   "discovery": [
+    "President of the League of Nations Council"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1920-physics",
+   "year": 1920,
+   "field": "Physics",
+   "laureates": [
+    "Charles Édouard Guillaume"
+   ],
+   "discovery": [
+    "Anomalies in nickel steel alloys (invar)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1920-physiology-or-medicine",
+   "year": 1920,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "August Krogh"
+   ],
+   "discovery": [
+    "Capillary motor regulating mechanism"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1921-chemistry",
+   "year": 1921,
+   "field": "Chemistry",
+   "laureates": [
+    "Frederick Soddy"
+   ],
+   "discovery": [
+    "Radioactive substances and isotopes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1921-literature",
+   "year": 1921,
+   "field": "Literature",
+   "laureates": [
+    "Anatole France"
+   ],
+   "discovery": [
+    "French ironic novels (Penguin Island)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1921-peace",
+   "year": 1921,
+   "field": "Peace",
+   "laureates": [
+    "Hjalmar Branting",
+    "Christian Lous Lange"
+   ],
+   "discovery": [
+    "League of Nations work and disarmament"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1921-physics",
+   "year": 1921,
+   "field": "Physics",
+   "laureates": [
+    "Albert Einstein"
+   ],
+   "discovery": [
+    "Law of the photoelectric effect"
+   ],
+   "nominees": [],
+   "trivia": "The prize was reserved and handed out in 1922. It was given for the photoelectric effect, not for relativity.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1922-chemistry",
+   "year": 1922,
+   "field": "Chemistry",
+   "laureates": [
+    "Francis William Aston"
+   ],
+   "discovery": [
+    "Mass spectrograph and isotopes of non-radioactive elements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1922-literature",
+   "year": 1922,
+   "field": "Literature",
+   "laureates": [
+    "Jacinto Benavente"
+   ],
+   "discovery": [
+    "Spanish comedy The Bonds of Interest"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1922-peace",
+   "year": 1922,
+   "field": "Peace",
+   "laureates": [
+    "Fridtjof Nansen"
+   ],
+   "discovery": [
+    "Nansen passports for refugees"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1922-physics",
+   "year": 1922,
+   "field": "Physics",
+   "laureates": [
+    "Niels Bohr"
+   ],
+   "discovery": [
+    "Structure of atoms and their radiation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1922-physiology-or-medicine",
+   "year": 1922,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Archibald V. Hill",
+    "Otto Meyerhof"
+   ],
+   "discovery": [
+    "Heat production in muscle",
+    "Lactic acid metabolism in muscle"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1923-chemistry",
+   "year": 1923,
+   "field": "Chemistry",
+   "laureates": [
+    "Fritz Pregl"
+   ],
+   "discovery": [
+    "Microanalysis of organic substances"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1923-literature",
+   "year": 1923,
+   "field": "Literature",
+   "laureates": [
+    "William Butler Yeats"
+   ],
+   "discovery": [
+    "Irish poetry and Celtic revival drama"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1923-physics",
+   "year": 1923,
+   "field": "Physics",
+   "laureates": [
+    "Robert A. Millikan"
+   ],
+   "discovery": [
+    "Elementary charge and the photoelectric effect"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1923-physiology-or-medicine",
+   "year": 1923,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Frederick G. Banting",
+    "John Macleod"
+   ],
+   "discovery": [
+    "Discovery of insulin"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1924-literature",
+   "year": 1924,
+   "field": "Literature",
+   "laureates": [
+    "Władysław Reymont"
+   ],
+   "discovery": [
+    "Peasant epic The Peasants"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1924-physics",
+   "year": 1924,
+   "field": "Physics",
+   "laureates": [
+    "Manne Siegbahn"
+   ],
+   "discovery": [
+    "X-ray spectroscopy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1924-physiology-or-medicine",
+   "year": 1924,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Willem Einthoven"
+   ],
+   "discovery": [
+    "Mechanism of the electrocardiogram"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1925-chemistry",
+   "year": 1925,
+   "field": "Chemistry",
+   "laureates": [
+    "Richard Zsigmondy"
+   ],
+   "discovery": [
+    "Heterogeneous nature of colloid solutions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1925-literature",
+   "year": 1925,
+   "field": "Literature",
+   "laureates": [
+    "George Bernard Shaw"
+   ],
+   "discovery": [
+    "Plays Pygmalion and Saint Joan"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1925-peace",
+   "year": 1925,
+   "field": "Peace",
+   "laureates": [
+    "Austen Chamberlain",
+    "Charles G. Dawes"
+   ],
+   "discovery": [
+    "Locarno Treaties",
+    "Dawes Plan for German reparations"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1925-physics",
+   "year": 1925,
+   "field": "Physics",
+   "laureates": [
+    "James Franck",
+    "Gustav Hertz"
+   ],
+   "discovery": [
+    "Laws of electron impact on atoms"
+   ],
+   "nominees": [],
+   "trivia": "James Franck's medal was dissolved in aqua regia in 1940, alongside von Laue's, to keep it from the Nazis.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1926-chemistry",
+   "year": 1926,
+   "field": "Chemistry",
+   "laureates": [
+    "The Svedberg"
+   ],
+   "discovery": [
+    "Disperse systems and the ultracentrifuge"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1926-literature",
+   "year": 1926,
+   "field": "Literature",
+   "laureates": [
+    "Grazia Deledda"
+   ],
+   "discovery": [
+    "Novels of Sardinian life"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1926-peace",
+   "year": 1926,
+   "field": "Peace",
+   "laureates": [
+    "Aristide Briand",
+    "Gustav Stresemann"
+   ],
+   "discovery": [
+    "Franco-German reconciliation (Locarno)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1926-physics",
+   "year": 1926,
+   "field": "Physics",
+   "laureates": [
+    "Jean Baptiste Perrin"
+   ],
+   "discovery": [
+    "Discontinuous structure of matter (sedimentation equilibrium)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1926-physiology-or-medicine",
+   "year": 1926,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Johannes Fibiger"
+   ],
+   "discovery": [
+    "Spiroptera carcinoma"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1927-chemistry",
+   "year": 1927,
+   "field": "Chemistry",
+   "laureates": [
+    "Heinrich Wieland"
+   ],
+   "discovery": [
+    "Constitution of bile acids"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1927-literature",
+   "year": 1927,
+   "field": "Literature",
+   "laureates": [
+    "Henri Bergson"
+   ],
+   "discovery": [
+    "Philosophy of creative evolution"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1927-peace",
+   "year": 1927,
+   "field": "Peace",
+   "laureates": [
+    "Ferdinand Buisson",
+    "Ludwig Quidde"
+   ],
+   "discovery": [
+    "Franco-German popular reconciliation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1927-physics",
+   "year": 1927,
+   "field": "Physics",
+   "laureates": [
+    "Arthur Compton",
+    "C. T. R. Wilson"
+   ],
+   "discovery": [
+    "Compton effect",
+    "Cloud chamber for tracking charged particles"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1927-physiology-or-medicine",
+   "year": 1927,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Julius Wagner-Jauregg"
+   ],
+   "discovery": [
+    "Malaria inoculation to treat dementia paralytica"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1928-chemistry",
+   "year": 1928,
+   "field": "Chemistry",
+   "laureates": [
+    "Adolf Windaus"
+   ],
+   "discovery": [
+    "Sterols and their connection with vitamins"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1928-literature",
+   "year": 1928,
+   "field": "Literature",
+   "laureates": [
+    "Sigrid Undset"
+   ],
+   "discovery": [
+    "Medieval trilogy Kristin Lavransdatter"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1928-physics",
+   "year": 1928,
+   "field": "Physics",
+   "laureates": [
+    "Owen Willans Richardson"
+   ],
+   "discovery": [
+    "Thermionic emission (Richardson's law)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1928-physiology-or-medicine",
+   "year": 1928,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Charles Nicolle"
+   ],
+   "discovery": [
+    "Work on typhus"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1929-chemistry",
+   "year": 1929,
+   "field": "Chemistry",
+   "laureates": [
+    "Arthur Harden",
+    "Hans von Euler-Chelpin"
+   ],
+   "discovery": [
+    "Fermentation of sugar and fermentative enzymes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1929-literature",
+   "year": 1929,
+   "field": "Literature",
+   "laureates": [
+    "Thomas Mann"
+   ],
+   "discovery": [
+    "Buddenbrooks and The Magic Mountain"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1929-peace",
+   "year": 1929,
+   "field": "Peace",
+   "laureates": [
+    "Frank B. Kellogg"
+   ],
+   "discovery": [
+    "Kellogg–Briand Pact outlawing war"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1929-physics",
+   "year": 1929,
+   "field": "Physics",
+   "laureates": [
+    "Louis de Broglie"
+   ],
+   "discovery": [
+    "Wave nature of electrons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1929-physiology-or-medicine",
+   "year": 1929,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Christiaan Eijkman",
+    "Frederick Hopkins"
+   ],
+   "discovery": [
+    "Antineuritic vitamin",
+    "Growth-stimulating vitamins"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1930-chemistry",
+   "year": 1930,
+   "field": "Chemistry",
+   "laureates": [
+    "Hans Fischer"
+   ],
+   "discovery": [
+    "Constitution of haemin and chlorophyll"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1930-literature",
+   "year": 1930,
+   "field": "Literature",
+   "laureates": [
+    "Sinclair Lewis"
+   ],
+   "discovery": [
+    "Novels Main Street and Babbitt"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1930-peace",
+   "year": 1930,
+   "field": "Peace",
+   "laureates": [
+    "Nathan Söderblom"
+   ],
+   "discovery": [
+    "Ecumenical Christian movement for peace"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1930-physics",
+   "year": 1930,
+   "field": "Physics",
+   "laureates": [
+    "C. V. Raman"
+   ],
+   "discovery": [
+    "Scattering of light (Raman effect)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1930-physiology-or-medicine",
+   "year": 1930,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Karl Landsteiner"
+   ],
+   "discovery": [
+    "Human blood groups"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1931-chemistry",
+   "year": 1931,
+   "field": "Chemistry",
+   "laureates": [
+    "Carl Bosch",
+    "Friedrich Bergius"
+   ],
+   "discovery": [
+    "High-pressure chemical methods"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1931-literature",
+   "year": 1931,
+   "field": "Literature",
+   "laureates": [
+    "Erik Axel Karlfeldt"
+   ],
+   "discovery": [
+    "Swedish poetry of Dalecarlian peasant life"
+   ],
+   "nominees": [],
+   "trivia": "Awarded posthumously: Karlfeldt had died earlier in 1931. He had declined the prize in 1918 because he was the Swedish Academy's permanent secretary.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1931-peace",
+   "year": 1931,
+   "field": "Peace",
+   "laureates": [
+    "Jane Addams",
+    "Nicholas Murray Butler"
+   ],
+   "discovery": [
+    "Women's International League for Peace and Freedom",
+    "Carnegie Endowment for International Peace"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1931-physiology-or-medicine",
+   "year": 1931,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Otto Warburg"
+   ],
+   "discovery": [
+    "Nature and mode of action of the respiratory enzyme"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1932-chemistry",
+   "year": 1932,
+   "field": "Chemistry",
+   "laureates": [
+    "Irving Langmuir"
+   ],
+   "discovery": [
+    "Surface chemistry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1932-literature",
+   "year": 1932,
+   "field": "Literature",
+   "laureates": [
+    "John Galsworthy"
+   ],
+   "discovery": [
+    "The Forsyte Saga"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1932-physics",
+   "year": 1932,
+   "field": "Physics",
+   "laureates": [
+    "Werner Heisenberg"
+   ],
+   "discovery": [
+    "Creation of quantum mechanics"
+   ],
+   "nominees": [],
+   "trivia": "The 1932 prize was reserved and awarded in 1933, at the same time as the 1933 prize to Schrödinger and Dirac.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1932-physiology-or-medicine",
+   "year": 1932,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Charles Sherrington",
+    "Edgar Adrian"
+   ],
+   "discovery": [
+    "Functions of neurons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1933-literature",
+   "year": 1933,
+   "field": "Literature",
+   "laureates": [
+    "Ivan Bunin"
+   ],
+   "discovery": [
+    "Russian émigré prose (The Gentleman from San Francisco)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1933-peace",
+   "year": 1933,
+   "field": "Peace",
+   "laureates": [
+    "Norman Angell"
+   ],
+   "discovery": [
+    "Book The Great Illusion"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1933-physics",
+   "year": 1933,
+   "field": "Physics",
+   "laureates": [
+    "Erwin Schrödinger",
+    "Paul Dirac"
+   ],
+   "discovery": [
+    "New productive forms of atomic theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1933-physiology-or-medicine",
+   "year": 1933,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Thomas Hunt Morgan"
+   ],
+   "discovery": [
+    "Role of chromosomes in heredity"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1934-chemistry",
+   "year": 1934,
+   "field": "Chemistry",
+   "laureates": [
+    "Harold C. Urey"
+   ],
+   "discovery": [
+    "Discovery of heavy hydrogen (deuterium)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1934-literature",
+   "year": 1934,
+   "field": "Literature",
+   "laureates": [
+    "Luigi Pirandello"
+   ],
+   "discovery": [
+    "Play Six Characters in Search of an Author"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1934-peace",
+   "year": 1934,
+   "field": "Peace",
+   "laureates": [
+    "Arthur Henderson"
+   ],
+   "discovery": [
+    "World Disarmament Conference"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1934-physiology-or-medicine",
+   "year": 1934,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "George H. Whipple",
+    "George R. Minot",
+    "William P. Murphy"
+   ],
+   "discovery": [
+    "Liver therapy for anaemia"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1935-chemistry",
+   "year": 1935,
+   "field": "Chemistry",
+   "laureates": [
+    "Frédéric Joliot",
+    "Irène Joliot-Curie"
+   ],
+   "discovery": [
+    "Synthesis of new radioactive elements"
+   ],
+   "nominees": [],
+   "trivia": "Irène Joliot-Curie was the daughter of Pierre and Marie Curie, making the Curies the family with the most Nobel Prizes.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1935-peace",
+   "year": 1935,
+   "field": "Peace",
+   "laureates": [
+    "Carl von Ossietzky"
+   ],
+   "discovery": [
+    "Exposing German rearmament"
+   ],
+   "nominees": [],
+   "trivia": "Carl von Ossietzky was held in a Nazi concentration camp. In response, Hitler forbade Germans from accepting Nobel Prizes.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1935-physics",
+   "year": 1935,
+   "field": "Physics",
+   "laureates": [
+    "James Chadwick"
+   ],
+   "discovery": [
+    "Discovery of the neutron"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1935-physiology-or-medicine",
+   "year": 1935,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Hans Spemann"
+   ],
+   "discovery": [
+    "Organizer effect in embryonic development"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1936-chemistry",
+   "year": 1936,
+   "field": "Chemistry",
+   "laureates": [
+    "Peter Debye"
+   ],
+   "discovery": [
+    "Dipole moments and diffraction of X-rays and electrons in gases"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1936-literature",
+   "year": 1936,
+   "field": "Literature",
+   "laureates": [
+    "Eugene O'Neill"
+   ],
+   "discovery": [
+    "Plays Long Day's Journey into Night and Mourning Becomes Electra"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1936-peace",
+   "year": 1936,
+   "field": "Peace",
+   "laureates": [
+    "Carlos Saavedra Lamas"
+   ],
+   "discovery": [
+    "Mediating the end of the Chaco War"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1936-physics",
+   "year": 1936,
+   "field": "Physics",
+   "laureates": [
+    "Victor Franz Hess",
+    "Carl David Anderson"
+   ],
+   "discovery": [
+    "Discovery of cosmic radiation",
+    "Discovery of the positron"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1936-physiology-or-medicine",
+   "year": 1936,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Henry Dale",
+    "Otto Loewi"
+   ],
+   "discovery": [
+    "Chemical transmission of nerve impulses"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1937-chemistry",
+   "year": 1937,
+   "field": "Chemistry",
+   "laureates": [
+    "Norman Haworth",
+    "Paul Karrer"
+   ],
+   "discovery": [
+    "Carbohydrates and vitamin C",
+    "Carotenoids, flavins and vitamins A and B2"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1937-literature",
+   "year": 1937,
+   "field": "Literature",
+   "laureates": [
+    "Roger Martin du Gard"
+   ],
+   "discovery": [
+    "Novel cycle The Thibaults"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1937-peace",
+   "year": 1937,
+   "field": "Peace",
+   "laureates": [
+    "Robert Cecil"
+   ],
+   "discovery": [
+    "League of Nations and International Peace Campaign"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1937-physics",
+   "year": 1937,
+   "field": "Physics",
+   "laureates": [
+    "Clinton Davisson",
+    "George Paget Thomson"
+   ],
+   "discovery": [
+    "Diffraction of electrons by crystals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1937-physiology-or-medicine",
+   "year": 1937,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Albert Szent-Györgyi"
+   ],
+   "discovery": [
+    "Biological combustion, vitamin C and fumaric acid catalysis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1938-chemistry",
+   "year": 1938,
+   "field": "Chemistry",
+   "laureates": [
+    "Richard Kuhn"
+   ],
+   "discovery": [
+    "Carotenoids and vitamins"
+   ],
+   "nominees": [],
+   "trivia": "Richard Kuhn was forced by the Nazi government to decline the prize. He received the diploma and medal after the war.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1938-literature",
+   "year": 1938,
+   "field": "Literature",
+   "laureates": [
+    "Pearl S. Buck"
+   ],
+   "discovery": [
+    "The Good Earth"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1938-peace",
+   "year": 1938,
+   "field": "Peace",
+   "laureates": [
+    "Nansen International Office for Refugees"
+   ],
+   "discovery": [
+    "Aid to refugees"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1938-physics",
+   "year": 1938,
+   "field": "Physics",
+   "laureates": [
+    "Enrico Fermi"
+   ],
+   "discovery": [
+    "New radioactive elements by neutron irradiation"
+   ],
+   "nominees": [],
+   "trivia": "Fermi used the trip to the ceremony in Stockholm to emigrate with his family to the United States.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1938-physiology-or-medicine",
+   "year": 1938,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Corneille Heymans"
+   ],
+   "discovery": [
+    "Sinus and aortic mechanisms in regulating respiration"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1939-chemistry",
+   "year": 1939,
+   "field": "Chemistry",
+   "laureates": [
+    "Adolf Butenandt",
+    "Leopold Ruzicka"
+   ],
+   "discovery": [
+    "Sex hormones",
+    "Polymethylenes and higher terpenes"
+   ],
+   "nominees": [],
+   "trivia": "Adolf Butenandt was forced by the Nazi government to decline the prize. He received the diploma and medal after the war.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1939-literature",
+   "year": 1939,
+   "field": "Literature",
+   "laureates": [
+    "Frans Eemil Sillanpää"
+   ],
+   "discovery": [
+    "Finnish novels of peasant life (Meek Heritage)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1939-physics",
+   "year": 1939,
+   "field": "Physics",
+   "laureates": [
+    "Ernest Lawrence"
+   ],
+   "discovery": [
+    "Invention of the cyclotron"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1939-physiology-or-medicine",
+   "year": 1939,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Gerhard Domagk"
+   ],
+   "discovery": [
+    "Antibacterial effects of prontosil"
+   ],
+   "nominees": [],
+   "trivia": "Gerhard Domagk was forced by the Nazi government to decline the prize. He received the diploma and medal in 1947.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1943-chemistry",
+   "year": 1943,
+   "field": "Chemistry",
+   "laureates": [
+    "George de Hevesy"
+   ],
+   "discovery": [
+    "Isotopes as tracers in chemical processes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1943-physics",
+   "year": 1943,
+   "field": "Physics",
+   "laureates": [
+    "Otto Stern"
+   ],
+   "discovery": [
+    "Molecular ray method and magnetic moment of the proton"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1943-physiology-or-medicine",
+   "year": 1943,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Henrik Dam",
+    "Edward A. Doisy"
+   ],
+   "discovery": [
+    "Discovery of vitamin K",
+    "Chemical nature of vitamin K"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1944-chemistry",
+   "year": 1944,
+   "field": "Chemistry",
+   "laureates": [
+    "Otto Hahn"
+   ],
+   "discovery": [
+    "Discovery of nuclear fission"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1944-literature",
+   "year": 1944,
+   "field": "Literature",
+   "laureates": [
+    "Johannes V. Jensen"
+   ],
+   "discovery": [
+    "Danish epic cycle The Long Journey"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1944-peace",
+   "year": 1944,
+   "field": "Peace",
+   "laureates": [
+    "International Committee of the Red Cross"
+   ],
+   "discovery": [
+    "Humanitarian work in World War II"
+   ],
+   "nominees": [],
+   "trivia": "The second of the International Committee of the Red Cross's three Peace Prizes.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1944-physics",
+   "year": 1944,
+   "field": "Physics",
+   "laureates": [
+    "Isidor Isaac Rabi"
+   ],
+   "discovery": [
+    "Resonance method for magnetic properties of nuclei"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1944-physiology-or-medicine",
+   "year": 1944,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Joseph Erlanger",
+    "Herbert Spencer Gasser"
+   ],
+   "discovery": [
+    "Highly differentiated functions of single nerve fibres"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1945-chemistry",
+   "year": 1945,
+   "field": "Chemistry",
+   "laureates": [
+    "Artturi Virtanen"
+   ],
+   "discovery": [
+    "Agricultural chemistry and fodder preservation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1945-literature",
+   "year": 1945,
+   "field": "Literature",
+   "laureates": [
+    "Gabriela Mistral"
+   ],
+   "discovery": [
+    "Chilean lyric poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1945-peace",
+   "year": 1945,
+   "field": "Peace",
+   "laureates": [
+    "Cordell Hull"
+   ],
+   "discovery": [
+    "Co-initiating the United Nations"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1945-physics",
+   "year": 1945,
+   "field": "Physics",
+   "laureates": [
+    "Wolfgang Pauli"
+   ],
+   "discovery": [
+    "Exclusion principle"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1945-physiology-or-medicine",
+   "year": 1945,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Alexander Fleming",
+    "Ernst Boris Chain",
+    "Howard Florey"
+   ],
+   "discovery": [
+    "Discovery of penicillin and its curative effect"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1946-chemistry",
+   "year": 1946,
+   "field": "Chemistry",
+   "laureates": [
+    "James B. Sumner",
+    "John H. Northrop",
+    "Wendell M. Stanley"
+   ],
+   "discovery": [
+    "Enzymes can be crystallized",
+    "Pure enzymes and virus proteins"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1946-literature",
+   "year": 1946,
+   "field": "Literature",
+   "laureates": [
+    "Hermann Hesse"
+   ],
+   "discovery": [
+    "Steppenwolf and The Glass Bead Game"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1946-peace",
+   "year": 1946,
+   "field": "Peace",
+   "laureates": [
+    "Emily Greene Balch",
+    "John Raleigh Mott"
+   ],
+   "discovery": [
+    "Women's International League for Peace and Freedom",
+    "World Student Christian Federation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1946-physics",
+   "year": 1946,
+   "field": "Physics",
+   "laureates": [
+    "Percy Williams Bridgman"
+   ],
+   "discovery": [
+    "Physics of very high pressures"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1946-physiology-or-medicine",
+   "year": 1946,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Hermann J. Muller"
+   ],
+   "discovery": [
+    "Mutations produced by X-ray irradiation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1947-chemistry",
+   "year": 1947,
+   "field": "Chemistry",
+   "laureates": [
+    "Robert Robinson"
+   ],
+   "discovery": [
+    "Plant alkaloids"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1947-literature",
+   "year": 1947,
+   "field": "Literature",
+   "laureates": [
+    "André Gide"
+   ],
+   "discovery": [
+    "The Counterfeiters"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1947-peace",
+   "year": 1947,
+   "field": "Peace",
+   "laureates": [
+    "Friends Service Council",
+    "American Friends Service Committee"
+   ],
+   "discovery": [
+    "Quaker relief work"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1947-physics",
+   "year": 1947,
+   "field": "Physics",
+   "laureates": [
+    "Edward Victor Appleton"
+   ],
+   "discovery": [
+    "Physics of the upper atmosphere (Appleton layer)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1947-physiology-or-medicine",
+   "year": 1947,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Carl Cori",
+    "Gerty Cori",
+    "Bernardo Houssay"
+   ],
+   "discovery": [
+    "Catalytic conversion of glycogen",
+    "Pituitary hormone in sugar metabolism"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1948-chemistry",
+   "year": 1948,
+   "field": "Chemistry",
+   "laureates": [
+    "Arne Tiselius"
+   ],
+   "discovery": [
+    "Electrophoresis and serum proteins"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1948-literature",
+   "year": 1948,
+   "field": "Literature",
+   "laureates": [
+    "T. S. Eliot"
+   ],
+   "discovery": [
+    "The Waste Land"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1948-physics",
+   "year": 1948,
+   "field": "Physics",
+   "laureates": [
+    "Patrick Blackett"
+   ],
+   "discovery": [
+    "Cloud chamber discoveries in nuclear physics and cosmic rays"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1948-physiology-or-medicine",
+   "year": 1948,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Paul Müller"
+   ],
+   "discovery": [
+    "DDT as a contact poison against arthropods"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1949-chemistry",
+   "year": 1949,
+   "field": "Chemistry",
+   "laureates": [
+    "William F. Giauque"
+   ],
+   "discovery": [
+    "Chemical thermodynamics at extremely low temperatures"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1949-literature",
+   "year": 1949,
+   "field": "Literature",
+   "laureates": [
+    "William Faulkner"
+   ],
+   "discovery": [
+    "The Sound and the Fury"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1949-peace",
+   "year": 1949,
+   "field": "Peace",
+   "laureates": [
+    "John Boyd Orr"
+   ],
+   "discovery": [
+    "Food and Agriculture Organization and world hunger"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1949-physics",
+   "year": 1949,
+   "field": "Physics",
+   "laureates": [
+    "Hideki Yukawa"
+   ],
+   "discovery": [
+    "Prediction of mesons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1949-physiology-or-medicine",
+   "year": 1949,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Walter Rudolf Hess",
+    "Egas Moniz"
+   ],
+   "discovery": [
+    "Functional organization of the interbrain",
+    "Leucotomy for certain psychoses"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1950-chemistry",
+   "year": 1950,
+   "field": "Chemistry",
+   "laureates": [
+    "Otto Diels",
+    "Kurt Alder"
+   ],
+   "discovery": [
+    "Diene synthesis (Diels–Alder reaction)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1950-literature",
+   "year": 1950,
+   "field": "Literature",
+   "laureates": [
+    "Bertrand Russell"
+   ],
+   "discovery": [
+    "Philosophical writings championing humanitarian ideals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1950-peace",
+   "year": 1950,
+   "field": "Peace",
+   "laureates": [
+    "Ralph Bunche"
+   ],
+   "discovery": [
+    "Mediation in Palestine"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1950-physics",
+   "year": 1950,
+   "field": "Physics",
+   "laureates": [
+    "Cecil Powell"
+   ],
+   "discovery": [
+    "Photographic method for nuclear processes and discovery of the pion"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1950-physiology-or-medicine",
+   "year": 1950,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Edward Calvin Kendall",
+    "Tadeus Reichstein",
+    "Philip Showalter Hench"
+   ],
+   "discovery": [
+    "Hormones of the adrenal cortex"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1951-chemistry",
+   "year": 1951,
+   "field": "Chemistry",
+   "laureates": [
+    "Edwin M. McMillan",
+    "Glenn T. Seaborg"
+   ],
+   "discovery": [
+    "Chemistry of the transuranium elements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1951-literature",
+   "year": 1951,
+   "field": "Literature",
+   "laureates": [
+    "Pär Lagerkvist"
+   ],
+   "discovery": [
+    "Barabbas"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1951-peace",
+   "year": 1951,
+   "field": "Peace",
+   "laureates": [
+    "Léon Jouhaux"
+   ],
+   "discovery": [
+    "Trade union movement"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1951-physics",
+   "year": 1951,
+   "field": "Physics",
+   "laureates": [
+    "John Cockcroft",
+    "Ernest Walton"
+   ],
+   "discovery": [
+    "Transmutation of nuclei by accelerated particles"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1951-physiology-or-medicine",
+   "year": 1951,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Max Theiler"
+   ],
+   "discovery": [
+    "Vaccine against yellow fever"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1952-chemistry",
+   "year": 1952,
+   "field": "Chemistry",
+   "laureates": [
+    "Archer J. P. Martin",
+    "Richard L. M. Synge"
+   ],
+   "discovery": [
+    "Partition chromatography"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1952-literature",
+   "year": 1952,
+   "field": "Literature",
+   "laureates": [
+    "François Mauriac"
+   ],
+   "discovery": [
+    "Thérèse Desqueyroux"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1952-peace",
+   "year": 1952,
+   "field": "Peace",
+   "laureates": [
+    "Albert Schweitzer"
+   ],
+   "discovery": [
+    "Reverence for Life and the Lambaréné hospital"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1952-physics",
+   "year": 1952,
+   "field": "Physics",
+   "laureates": [
+    "Felix Bloch",
+    "Edward Mills Purcell"
+   ],
+   "discovery": [
+    "Nuclear magnetic precision measurements (NMR)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1952-physiology-or-medicine",
+   "year": 1952,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Selman Waksman"
+   ],
+   "discovery": [
+    "Discovery of streptomycin"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1953-chemistry",
+   "year": 1953,
+   "field": "Chemistry",
+   "laureates": [
+    "Hermann Staudinger"
+   ],
+   "discovery": [
+    "Macromolecular chemistry (polymers)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1953-literature",
+   "year": 1953,
+   "field": "Literature",
+   "laureates": [
+    "Winston Churchill"
+   ],
+   "discovery": [
+    "Historical and biographical writings and oratory"
+   ],
+   "nominees": [],
+   "trivia": "Winston Churchill received the literature prize, not the Peace Prize.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1953-peace",
+   "year": 1953,
+   "field": "Peace",
+   "laureates": [
+    "George C. Marshall"
+   ],
+   "discovery": [
+    "Marshall Plan"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1953-physics",
+   "year": 1953,
+   "field": "Physics",
+   "laureates": [
+    "Frits Zernike"
+   ],
+   "discovery": [
+    "Phase contrast microscope"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1953-physiology-or-medicine",
+   "year": 1953,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Hans Krebs",
+    "Fritz Lipmann"
+   ],
+   "discovery": [
+    "Citric acid cycle",
+    "Co-enzyme A"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1954-chemistry",
+   "year": 1954,
+   "field": "Chemistry",
+   "laureates": [
+    "Linus Pauling"
+   ],
+   "discovery": [
+    "Nature of the chemical bond"
+   ],
+   "nominees": [],
+   "trivia": "Linus Pauling later won the 1962 Peace Prize, making him the only person with two unshared Nobel Prizes.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1954-literature",
+   "year": 1954,
+   "field": "Literature",
+   "laureates": [
+    "Ernest Hemingway"
+   ],
+   "discovery": [
+    "The Old Man and the Sea"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1954-peace",
+   "year": 1954,
+   "field": "Peace",
+   "laureates": [
+    "Office of the UN High Commissioner for Refugees"
+   ],
+   "discovery": [
+    "Protecting refugees after World War II"
+   ],
+   "nominees": [],
+   "trivia": "UNHCR won again in 1981.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1954-physics",
+   "year": 1954,
+   "field": "Physics",
+   "laureates": [
+    "Max Born",
+    "Walther Bothe"
+   ],
+   "discovery": [
+    "Statistical interpretation of the wavefunction",
+    "Coincidence method"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1954-physiology-or-medicine",
+   "year": 1954,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "John Enders",
+    "Thomas Weller",
+    "Frederick Robbins"
+   ],
+   "discovery": [
+    "Growing poliovirus in tissue culture"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1955-chemistry",
+   "year": 1955,
+   "field": "Chemistry",
+   "laureates": [
+    "Vincent du Vigneaud"
+   ],
+   "discovery": [
+    "First synthesis of a polypeptide hormone"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1955-literature",
+   "year": 1955,
+   "field": "Literature",
+   "laureates": [
+    "Halldór Laxness"
+   ],
+   "discovery": [
+    "Icelandic epic novel Independent People"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1955-physics",
+   "year": 1955,
+   "field": "Physics",
+   "laureates": [
+    "Willis Lamb",
+    "Polykarp Kusch"
+   ],
+   "discovery": [
+    "Fine structure of the hydrogen spectrum (Lamb shift)",
+    "Magnetic moment of the electron"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1955-physiology-or-medicine",
+   "year": 1955,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Hugo Theorell"
+   ],
+   "discovery": [
+    "Nature and mode of action of oxidation enzymes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1956-chemistry",
+   "year": 1956,
+   "field": "Chemistry",
+   "laureates": [
+    "Cyril Hinshelwood",
+    "Nikolay Semenov"
+   ],
+   "discovery": [
+    "Mechanism of chemical reactions (chain reactions)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1956-literature",
+   "year": 1956,
+   "field": "Literature",
+   "laureates": [
+    "Juan Ramón Jiménez"
+   ],
+   "discovery": [
+    "Spanish lyric poetry (Platero and I)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1956-physics",
+   "year": 1956,
+   "field": "Physics",
+   "laureates": [
+    "William Shockley",
+    "John Bardeen",
+    "Walter Brattain"
+   ],
+   "discovery": [
+    "Semiconductors and the transistor effect"
+   ],
+   "nominees": [],
+   "trivia": "John Bardeen won again in 1972 and is the only person with two Nobel Prizes in Physics.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1956-physiology-or-medicine",
+   "year": 1956,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "André Frédéric Cournand",
+    "Werner Forssmann",
+    "Dickinson W. Richards"
+   ],
+   "discovery": [
+    "Heart catheterization"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1957-chemistry",
+   "year": 1957,
+   "field": "Chemistry",
+   "laureates": [
+    "Alexander R. Todd"
+   ],
+   "discovery": [
+    "Nucleotides and nucleotide co-enzymes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1957-literature",
+   "year": 1957,
+   "field": "Literature",
+   "laureates": [
+    "Albert Camus"
+   ],
+   "discovery": [
+    "The Stranger and The Plague"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1957-peace",
+   "year": 1957,
+   "field": "Peace",
+   "laureates": [
+    "Lester Bowles Pearson"
+   ],
+   "discovery": [
+    "UN peacekeeping force in the Suez Crisis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1957-physics",
+   "year": 1957,
+   "field": "Physics",
+   "laureates": [
+    "Chen Ning Yang",
+    "Tsung-Dao Lee"
+   ],
+   "discovery": [
+    "Parity laws and violation of parity"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1957-physiology-or-medicine",
+   "year": 1957,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Daniel Bovet"
+   ],
+   "discovery": [
+    "Synthetic compounds blocking body substances (antihistamines, curare)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1958-chemistry",
+   "year": 1958,
+   "field": "Chemistry",
+   "laureates": [
+    "Frederick Sanger"
+   ],
+   "discovery": [
+    "Structure of proteins, especially insulin"
+   ],
+   "nominees": [],
+   "trivia": "Frederick Sanger won again in 1980, for sequencing DNA.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1958-literature",
+   "year": 1958,
+   "field": "Literature",
+   "laureates": [
+    "Boris Pasternak"
+   ],
+   "discovery": [
+    "Doctor Zhivago"
+   ],
+   "nominees": [],
+   "trivia": "Pasternak first accepted the prize, then declined it under pressure from the Soviet authorities.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1958-peace",
+   "year": 1958,
+   "field": "Peace",
+   "laureates": [
+    "Georges Pire"
+   ],
+   "discovery": [
+    "Aid to refugees in post-war Europe"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1958-physics",
+   "year": 1958,
+   "field": "Physics",
+   "laureates": [
+    "Pavel Cherenkov",
+    "Ilya Frank",
+    "Igor Tamm"
+   ],
+   "discovery": [
+    "Discovery and interpretation of Cherenkov radiation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1958-physiology-or-medicine",
+   "year": 1958,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "George Beadle",
+    "Edward Tatum",
+    "Joshua Lederberg"
+   ],
+   "discovery": [
+    "Genes regulate chemical events",
+    "Genetic recombination in bacteria"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1959-chemistry",
+   "year": 1959,
+   "field": "Chemistry",
+   "laureates": [
+    "Jaroslav Heyrovský"
+   ],
+   "discovery": [
+    "Polarographic methods of analysis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1959-literature",
+   "year": 1959,
+   "field": "Literature",
+   "laureates": [
+    "Salvatore Quasimodo"
+   ],
+   "discovery": [
+    "Italian hermetic poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1959-peace",
+   "year": 1959,
+   "field": "Peace",
+   "laureates": [
+    "Philip Noel-Baker"
+   ],
+   "discovery": [
+    "Campaigning for disarmament"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1959-physics",
+   "year": 1959,
+   "field": "Physics",
+   "laureates": [
+    "Emilio Segrè",
+    "Owen Chamberlain"
+   ],
+   "discovery": [
+    "Discovery of the antiproton"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1959-physiology-or-medicine",
+   "year": 1959,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Severo Ochoa",
+    "Arthur Kornberg"
+   ],
+   "discovery": [
+    "Biological synthesis of RNA and DNA"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1960-chemistry",
+   "year": 1960,
+   "field": "Chemistry",
+   "laureates": [
+    "Willard F. Libby"
+   ],
+   "discovery": [
+    "Radiocarbon dating"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1960-literature",
+   "year": 1960,
+   "field": "Literature",
+   "laureates": [
+    "Saint-John Perse"
+   ],
+   "discovery": [
+    "Visionary poetry (Anabasis)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1960-peace",
+   "year": 1960,
+   "field": "Peace",
+   "laureates": [
+    "Albert Lutuli"
+   ],
+   "discovery": [
+    "Non-violent struggle against apartheid"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1960-physics",
+   "year": 1960,
+   "field": "Physics",
+   "laureates": [
+    "Donald A. Glaser"
+   ],
+   "discovery": [
+    "Invention of the bubble chamber"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1960-physiology-or-medicine",
+   "year": 1960,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Frank Macfarlane Burnet",
+    "Peter Medawar"
+   ],
+   "discovery": [
+    "Acquired immunological tolerance"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1961-chemistry",
+   "year": 1961,
+   "field": "Chemistry",
+   "laureates": [
+    "Melvin Calvin"
+   ],
+   "discovery": [
+    "Carbon dioxide assimilation in plants (Calvin cycle)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1961-literature",
+   "year": 1961,
+   "field": "Literature",
+   "laureates": [
+    "Ivo Andrić"
+   ],
+   "discovery": [
+    "The Bridge on the Drina"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1961-peace",
+   "year": 1961,
+   "field": "Peace",
+   "laureates": [
+    "Dag Hammarskjöld"
+   ],
+   "discovery": [
+    "UN Secretary-General's peace work in the Congo"
+   ],
+   "nominees": [],
+   "trivia": "Awarded posthumously: Hammarskjöld died in a plane crash in September 1961.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1961-physics",
+   "year": 1961,
+   "field": "Physics",
+   "laureates": [
+    "Robert Hofstadter",
+    "Rudolf Mössbauer"
+   ],
+   "discovery": [
+    "Electron scattering and the structure of nucleons",
+    "Recoilless resonance absorption of gamma rays"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1961-physiology-or-medicine",
+   "year": 1961,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Georg von Békésy"
+   ],
+   "discovery": [
+    "Physical mechanism of stimulation in the cochlea"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1962-chemistry",
+   "year": 1962,
+   "field": "Chemistry",
+   "laureates": [
+    "Max F. Perutz",
+    "John C. Kendrew"
+   ],
+   "discovery": [
+    "Structures of globular proteins"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1962-literature",
+   "year": 1962,
+   "field": "Literature",
+   "laureates": [
+    "John Steinbeck"
+   ],
+   "discovery": [
+    "The Grapes of Wrath"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1962-peace",
+   "year": 1962,
+   "field": "Peace",
+   "laureates": [
+    "Linus Pauling"
+   ],
+   "discovery": [
+    "Campaign against nuclear weapons testing"
+   ],
+   "nominees": [],
+   "trivia": "Linus Pauling's second unshared Nobel Prize, after chemistry in 1954.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1962-physics",
+   "year": 1962,
+   "field": "Physics",
+   "laureates": [
+    "Lev Landau"
+   ],
+   "discovery": [
+    "Theory of condensed matter, especially liquid helium"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1962-physiology-or-medicine",
+   "year": 1962,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Francis Crick",
+    "James Watson",
+    "Maurice Wilkins"
+   ],
+   "discovery": [
+    "Molecular structure of DNA"
+   ],
+   "nominees": [],
+   "trivia": "Rosalind Franklin, whose X-ray images were key to the discovery, had died in 1958. Nobel Prizes are not awarded posthumously.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1963-chemistry",
+   "year": 1963,
+   "field": "Chemistry",
+   "laureates": [
+    "Karl Ziegler",
+    "Giulio Natta"
+   ],
+   "discovery": [
+    "Chemistry and technology of high polymers"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1963-literature",
+   "year": 1963,
+   "field": "Literature",
+   "laureates": [
+    "Giorgos Seferis"
+   ],
+   "discovery": [
+    "Greek lyric poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1963-peace",
+   "year": 1963,
+   "field": "Peace",
+   "laureates": [
+    "International Committee of the Red Cross",
+    "League of Red Cross Societies"
+   ],
+   "discovery": [
+    "Red Cross centenary humanitarian work"
+   ],
+   "nominees": [],
+   "trivia": "The third of the International Committee of the Red Cross's three Peace Prizes.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1963-physics",
+   "year": 1963,
+   "field": "Physics",
+   "laureates": [
+    "Eugene Wigner",
+    "Maria Goeppert Mayer",
+    "J. Hans D. Jensen"
+   ],
+   "discovery": [
+    "Symmetry principles in nuclear physics",
+    "Nuclear shell structure"
+   ],
+   "nominees": [],
+   "trivia": "Maria Goeppert Mayer was the second woman to receive the physics prize, 60 years after Marie Curie.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1963-physiology-or-medicine",
+   "year": 1963,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "John Eccles",
+    "Alan Hodgkin",
+    "Andrew Huxley"
+   ],
+   "discovery": [
+    "Ionic mechanisms of nerve cell membranes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1964-chemistry",
+   "year": 1964,
+   "field": "Chemistry",
+   "laureates": [
+    "Dorothy Crowfoot Hodgkin"
+   ],
+   "discovery": [
+    "X-ray structures of important biochemicals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1964-literature",
+   "year": 1964,
+   "field": "Literature",
+   "laureates": [
+    "Jean-Paul Sartre"
+   ],
+   "discovery": [
+    "Existentialist works (Nausea)",
+    "declined the prize"
+   ],
+   "nominees": [],
+   "trivia": "Jean-Paul Sartre declined the prize. He refused all official honours.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1964-peace",
+   "year": 1964,
+   "field": "Peace",
+   "laureates": [
+    "Martin Luther King Jr."
+   ],
+   "discovery": [
+    "Non-violent civil rights movement"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1964-physics",
+   "year": 1964,
+   "field": "Physics",
+   "laureates": [
+    "Charles H. Townes",
+    "Nicolay Basov",
+    "Aleksandr Prokhorov"
+   ],
+   "discovery": [
+    "Quantum electronics leading to the maser and laser"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1964-physiology-or-medicine",
+   "year": 1964,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Konrad Bloch",
+    "Feodor Lynen"
+   ],
+   "discovery": [
+    "Cholesterol and fatty acid metabolism"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1965-chemistry",
+   "year": 1965,
+   "field": "Chemistry",
+   "laureates": [
+    "Robert Burns Woodward"
+   ],
+   "discovery": [
+    "Art of organic synthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1965-literature",
+   "year": 1965,
+   "field": "Literature",
+   "laureates": [
+    "Mikhail Sholokhov"
+   ],
+   "discovery": [
+    "And Quiet Flows the Don"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1965-peace",
+   "year": 1965,
+   "field": "Peace",
+   "laureates": [
+    "UNICEF"
+   ],
+   "discovery": [
+    "Aid to children"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1965-physics",
+   "year": 1965,
+   "field": "Physics",
+   "laureates": [
+    "Sin-Itiro Tomonaga",
+    "Julian Schwinger",
+    "Richard P. Feynman"
+   ],
+   "discovery": [
+    "Quantum electrodynamics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1965-physiology-or-medicine",
+   "year": 1965,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "François Jacob",
+    "André Lwoff",
+    "Jacques Monod"
+   ],
+   "discovery": [
+    "Genetic control of enzyme and virus synthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1966-chemistry",
+   "year": 1966,
+   "field": "Chemistry",
+   "laureates": [
+    "Robert S. Mulliken"
+   ],
+   "discovery": [
+    "Molecular orbital method for chemical bonds"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1966-literature",
+   "year": 1966,
+   "field": "Literature",
+   "laureates": [
+    "Shmuel Yosef Agnon",
+    "Nelly Sachs"
+   ],
+   "discovery": [
+    "Hebrew narratives of Jewish life",
+    "German-Jewish lyric poetry of the Holocaust"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1966-physics",
+   "year": 1966,
+   "field": "Physics",
+   "laureates": [
+    "Alfred Kastler"
+   ],
+   "discovery": [
+    "Optical pumping"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1966-physiology-or-medicine",
+   "year": 1966,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Peyton Rous",
+    "Charles Brenton Huggins"
+   ],
+   "discovery": [
+    "Tumour-inducing viruses",
+    "Hormonal treatment of prostate cancer"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1967-chemistry",
+   "year": 1967,
+   "field": "Chemistry",
+   "laureates": [
+    "Manfred Eigen",
+    "Ronald G. W. Norrish",
+    "George Porter"
+   ],
+   "discovery": [
+    "Extremely fast chemical reactions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1967-literature",
+   "year": 1967,
+   "field": "Literature",
+   "laureates": [
+    "Miguel Ángel Asturias"
+   ],
+   "discovery": [
+    "Novel Men of Maize"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1967-physics",
+   "year": 1967,
+   "field": "Physics",
+   "laureates": [
+    "Hans Bethe"
+   ],
+   "discovery": [
+    "Energy production in stars"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1967-physiology-or-medicine",
+   "year": 1967,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Ragnar Granit",
+    "Haldan Keffer Hartline",
+    "George Wald"
+   ],
+   "discovery": [
+    "Physiological and chemical visual processes in the eye"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1968-chemistry",
+   "year": 1968,
+   "field": "Chemistry",
+   "laureates": [
+    "Lars Onsager"
+   ],
+   "discovery": [
+    "Reciprocal relations in irreversible thermodynamics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1968-literature",
+   "year": 1968,
+   "field": "Literature",
+   "laureates": [
+    "Yasunari Kawabata"
+   ],
+   "discovery": [
+    "Snow Country"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1968-peace",
+   "year": 1968,
+   "field": "Peace",
+   "laureates": [
+    "René Cassin"
+   ],
+   "discovery": [
+    "Universal Declaration of Human Rights"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1968-physics",
+   "year": 1968,
+   "field": "Physics",
+   "laureates": [
+    "Luis Alvarez"
+   ],
+   "discovery": [
+    "Resonance states with the hydrogen bubble chamber"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1968-physiology-or-medicine",
+   "year": 1968,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Robert W. Holley",
+    "Har Gobind Khorana",
+    "Marshall W. Nirenberg"
+   ],
+   "discovery": [
+    "Interpretation of the genetic code"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1969-chemistry",
+   "year": 1969,
+   "field": "Chemistry",
+   "laureates": [
+    "Derek Barton",
+    "Odd Hassel"
+   ],
+   "discovery": [
+    "Concept of conformation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1969-economic-sciences",
+   "year": 1969,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Ragnar Frisch",
+    "Jan Tinbergen"
+   ],
+   "discovery": [
+    "Dynamic models for economic analysis (econometrics)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1969-literature",
+   "year": 1969,
+   "field": "Literature",
+   "laureates": [
+    "Samuel Beckett"
+   ],
+   "discovery": [
+    "Waiting for Godot"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1969-peace",
+   "year": 1969,
+   "field": "Peace",
+   "laureates": [
+    "International Labour Organization"
+   ],
+   "discovery": [
+    "Social justice and workers' rights"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1969-physics",
+   "year": 1969,
+   "field": "Physics",
+   "laureates": [
+    "Murray Gell-Mann"
+   ],
+   "discovery": [
+    "Classification of elementary particles (quarks)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1969-physiology-or-medicine",
+   "year": 1969,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Max Delbrück",
+    "Alfred D. Hershey",
+    "Salvador E. Luria"
+   ],
+   "discovery": [
+    "Replication mechanism and genetic structure of viruses"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1970-chemistry",
+   "year": 1970,
+   "field": "Chemistry",
+   "laureates": [
+    "Luis F. Leloir"
+   ],
+   "discovery": [
+    "Sugar nucleotides and carbohydrate biosynthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1970-economic-sciences",
+   "year": 1970,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Paul Samuelson"
+   ],
+   "discovery": [
+    "Raising the level of analysis in economic theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1970-literature",
+   "year": 1970,
+   "field": "Literature",
+   "laureates": [
+    "Aleksandr Solzhenitsyn"
+   ],
+   "discovery": [
+    "One Day in the Life of Ivan Denisovich"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1970-peace",
+   "year": 1970,
+   "field": "Peace",
+   "laureates": [
+    "Norman Borlaug"
+   ],
+   "discovery": [
+    "Green Revolution in agriculture"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1970-physics",
+   "year": 1970,
+   "field": "Physics",
+   "laureates": [
+    "Hannes Alfvén",
+    "Louis Néel"
+   ],
+   "discovery": [
+    "Magnetohydrodynamics",
+    "Antiferromagnetism and ferrimagnetism"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1970-physiology-or-medicine",
+   "year": 1970,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Bernard Katz",
+    "Ulf von Euler",
+    "Julius Axelrod"
+   ],
+   "discovery": [
+    "Humoral transmitters in nerve terminals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1971-chemistry",
+   "year": 1971,
+   "field": "Chemistry",
+   "laureates": [
+    "Gerhard Herzberg"
+   ],
+   "discovery": [
+    "Electronic structure and geometry of free radicals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1971-economic-sciences",
+   "year": 1971,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Simon Kuznets"
+   ],
+   "discovery": [
+    "Empirical measurement of economic growth"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1971-literature",
+   "year": 1971,
+   "field": "Literature",
+   "laureates": [
+    "Pablo Neruda"
+   ],
+   "discovery": [
+    "Twenty Love Poems and a Song of Despair"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1971-peace",
+   "year": 1971,
+   "field": "Peace",
+   "laureates": [
+    "Willy Brandt"
+   ],
+   "discovery": [
+    "Ostpolitik with Eastern Europe"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1971-physics",
+   "year": 1971,
+   "field": "Physics",
+   "laureates": [
+    "Dennis Gabor"
+   ],
+   "discovery": [
+    "Invention of holography"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1971-physiology-or-medicine",
+   "year": 1971,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Earl W. Sutherland Jr."
+   ],
+   "discovery": [
+    "Mechanisms of action of hormones (cyclic AMP)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1972-chemistry",
+   "year": 1972,
+   "field": "Chemistry",
+   "laureates": [
+    "Christian Anfinsen",
+    "Stanford Moore",
+    "William H. Stein"
+   ],
+   "discovery": [
+    "Work on ribonuclease",
+    "Active centre of ribonuclease"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1972-economic-sciences",
+   "year": 1972,
+   "field": "Economic Sciences",
+   "laureates": [
+    "John Hicks",
+    "Kenneth Arrow"
+   ],
+   "discovery": [
+    "General equilibrium and welfare theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1972-literature",
+   "year": 1972,
+   "field": "Literature",
+   "laureates": [
+    "Heinrich Böll"
+   ],
+   "discovery": [
+    "Group Portrait with Lady"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1972-physics",
+   "year": 1972,
+   "field": "Physics",
+   "laureates": [
+    "John Bardeen",
+    "Leon N. Cooper",
+    "Robert Schrieffer"
+   ],
+   "discovery": [
+    "BCS theory of superconductivity"
+   ],
+   "nominees": [],
+   "trivia": "John Bardeen's second physics prize, after the transistor in 1956.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1972-physiology-or-medicine",
+   "year": 1972,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Gerald M. Edelman",
+    "Rodney R. Porter"
+   ],
+   "discovery": [
+    "Chemical structure of antibodies"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1973-chemistry",
+   "year": 1973,
+   "field": "Chemistry",
+   "laureates": [
+    "Ernst Otto Fischer",
+    "Geoffrey Wilkinson"
+   ],
+   "discovery": [
+    "Sandwich compounds (organometallic chemistry)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1973-economic-sciences",
+   "year": 1973,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Wassily Leontief"
+   ],
+   "discovery": [
+    "Input–output method"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1973-literature",
+   "year": 1973,
+   "field": "Literature",
+   "laureates": [
+    "Patrick White"
+   ],
+   "discovery": [
+    "Australian epic novel Voss"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1973-peace",
+   "year": 1973,
+   "field": "Peace",
+   "laureates": [
+    "Henry Kissinger",
+    "Lê Đức Thọ"
+   ],
+   "discovery": [
+    "Paris Peace Accords for Vietnam"
+   ],
+   "nominees": [],
+   "trivia": "Lê Đức Thọ declined the prize, saying peace had not yet been achieved in Vietnam.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1973-physics",
+   "year": 1973,
+   "field": "Physics",
+   "laureates": [
+    "Leo Esaki",
+    "Ivar Giaever",
+    "Brian D. Josephson"
+   ],
+   "discovery": [
+    "Tunnelling in semiconductors and superconductors",
+    "Josephson effects"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1973-physiology-or-medicine",
+   "year": 1973,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Karl von Frisch",
+    "Konrad Lorenz",
+    "Nikolaas Tinbergen"
+   ],
+   "discovery": [
+    "Individual and social behaviour patterns (ethology)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1974-chemistry",
+   "year": 1974,
+   "field": "Chemistry",
+   "laureates": [
+    "Paul J. Flory"
+   ],
+   "discovery": [
+    "Physical chemistry of macromolecules"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1974-economic-sciences",
+   "year": 1974,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Gunnar Myrdal",
+    "Friedrich Hayek"
+   ],
+   "discovery": [
+    "Theory of money and economic fluctuations"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1974-literature",
+   "year": 1974,
+   "field": "Literature",
+   "laureates": [
+    "Eyvind Johnson",
+    "Harry Martinson"
+   ],
+   "discovery": [
+    "Swedish narrative art",
+    "Cosmic epic poem Aniara"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1974-peace",
+   "year": 1974,
+   "field": "Peace",
+   "laureates": [
+    "Seán MacBride",
+    "Eisaku Satō"
+   ],
+   "discovery": [
+    "Human rights and Amnesty International",
+    "Japan joining the nuclear non-proliferation treaty"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1974-physics",
+   "year": 1974,
+   "field": "Physics",
+   "laureates": [
+    "Martin Ryle",
+    "Antony Hewish"
+   ],
+   "discovery": [
+    "Radio astrophysics: aperture synthesis",
+    "Discovery of pulsars"
+   ],
+   "nominees": [],
+   "trivia": "The prize for pulsars left out Jocelyn Bell Burnell, the student who first spotted them. The omission is still debated.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1974-physiology-or-medicine",
+   "year": 1974,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Albert Claude",
+    "Christian de Duve",
+    "George E. Palade"
+   ],
+   "discovery": [
+    "Structural and functional organization of the cell"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1975-chemistry",
+   "year": 1975,
+   "field": "Chemistry",
+   "laureates": [
+    "John Cornforth",
+    "Vladimir Prelog"
+   ],
+   "discovery": [
+    "Stereochemistry of enzyme reactions",
+    "Stereochemistry of organic molecules"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1975-economic-sciences",
+   "year": 1975,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Leonid Kantorovich",
+    "Tjalling Koopmans"
+   ],
+   "discovery": [
+    "Optimum allocation of resources"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1975-literature",
+   "year": 1975,
+   "field": "Literature",
+   "laureates": [
+    "Eugenio Montale"
+   ],
+   "discovery": [
+    "Italian poetry (Cuttlefish Bones)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1975-peace",
+   "year": 1975,
+   "field": "Peace",
+   "laureates": [
+    "Andrei Sakharov"
+   ],
+   "discovery": [
+    "Struggle for human rights in the Soviet Union"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1975-physics",
+   "year": 1975,
+   "field": "Physics",
+   "laureates": [
+    "Aage N. Bohr",
+    "Ben R. Mottelson",
+    "James Rainwater"
+   ],
+   "discovery": [
+    "Collective motion and particle motion in atomic nuclei"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1975-physiology-or-medicine",
+   "year": 1975,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "David Baltimore",
+    "Renato Dulbecco",
+    "Howard Martin Temin"
+   ],
+   "discovery": [
+    "Tumour viruses and reverse transcriptase"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1976-chemistry",
+   "year": 1976,
+   "field": "Chemistry",
+   "laureates": [
+    "William Lipscomb"
+   ],
+   "discovery": [
+    "Structure of boranes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1976-economic-sciences",
+   "year": 1976,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Milton Friedman"
+   ],
+   "discovery": [
+    "Consumption analysis, monetary history and theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1976-literature",
+   "year": 1976,
+   "field": "Literature",
+   "laureates": [
+    "Saul Bellow"
+   ],
+   "discovery": [
+    "Herzog and Humboldt's Gift"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1976-peace",
+   "year": 1976,
+   "field": "Peace",
+   "laureates": [
+    "Betty Williams",
+    "Mairead Corrigan"
+   ],
+   "discovery": [
+    "Peace People movement in Northern Ireland"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1976-physics",
+   "year": 1976,
+   "field": "Physics",
+   "laureates": [
+    "Burton Richter",
+    "Samuel C. C. Ting"
+   ],
+   "discovery": [
+    "Discovery of the J/psi particle"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1976-physiology-or-medicine",
+   "year": 1976,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Baruch S. Blumberg",
+    "D. Carleton Gajdusek"
+   ],
+   "discovery": [
+    "Origin and spread of infectious diseases (hepatitis B, kuru)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1977-chemistry",
+   "year": 1977,
+   "field": "Chemistry",
+   "laureates": [
+    "Ilya Prigogine"
+   ],
+   "discovery": [
+    "Non-equilibrium thermodynamics and dissipative structures"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1977-economic-sciences",
+   "year": 1977,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Bertil Ohlin",
+    "James Meade"
+   ],
+   "discovery": [
+    "International trade and capital movements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1977-literature",
+   "year": 1977,
+   "field": "Literature",
+   "laureates": [
+    "Vicente Aleixandre"
+   ],
+   "discovery": [
+    "Spanish surrealist poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1977-peace",
+   "year": 1977,
+   "field": "Peace",
+   "laureates": [
+    "Amnesty International"
+   ],
+   "discovery": [
+    "Campaigning against torture"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1977-physics",
+   "year": 1977,
+   "field": "Physics",
+   "laureates": [
+    "Philip W. Anderson",
+    "Nevill F. Mott",
+    "John H. van Vleck"
+   ],
+   "discovery": [
+    "Electronic structure of magnetic and disordered systems"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1977-physiology-or-medicine",
+   "year": 1977,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Roger Guillemin",
+    "Andrew V. Schally",
+    "Rosalyn Yalow"
+   ],
+   "discovery": [
+    "Peptide hormones of the brain",
+    "Radioimmunoassay"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1978-chemistry",
+   "year": 1978,
+   "field": "Chemistry",
+   "laureates": [
+    "Peter D. Mitchell"
+   ],
+   "discovery": [
+    "Biological energy transfer (chemiosmotic theory)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1978-economic-sciences",
+   "year": 1978,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Herbert A. Simon"
+   ],
+   "discovery": [
+    "Decision-making in economic organizations (bounded rationality)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1978-literature",
+   "year": 1978,
+   "field": "Literature",
+   "laureates": [
+    "Isaac Bashevis Singer"
+   ],
+   "discovery": [
+    "Yiddish storytelling"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1978-peace",
+   "year": 1978,
+   "field": "Peace",
+   "laureates": [
+    "Anwar Sadat",
+    "Menachem Begin"
+   ],
+   "discovery": [
+    "Camp David Accords"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1978-physics",
+   "year": 1978,
+   "field": "Physics",
+   "laureates": [
+    "Pyotr Kapitsa",
+    "Arno Penzias",
+    "Robert Woodrow Wilson"
+   ],
+   "discovery": [
+    "Low-temperature physics",
+    "Discovery of the cosmic microwave background"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1978-physiology-or-medicine",
+   "year": 1978,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Werner Arber",
+    "Daniel Nathans",
+    "Hamilton O. Smith"
+   ],
+   "discovery": [
+    "Restriction enzymes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1979-chemistry",
+   "year": 1979,
+   "field": "Chemistry",
+   "laureates": [
+    "Herbert C. Brown",
+    "Georg Wittig"
+   ],
+   "discovery": [
+    "Boron and phosphorus compounds in organic synthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1979-economic-sciences",
+   "year": 1979,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Theodore Schultz",
+    "Arthur Lewis"
+   ],
+   "discovery": [
+    "Economic development in developing countries"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1979-literature",
+   "year": 1979,
+   "field": "Literature",
+   "laureates": [
+    "Odysseas Elytis"
+   ],
+   "discovery": [
+    "Greek poem Axion Esti"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1979-peace",
+   "year": 1979,
+   "field": "Peace",
+   "laureates": [
+    "Mother Teresa"
+   ],
+   "discovery": [
+    "Work for the poor in Calcutta"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1979-physics",
+   "year": 1979,
+   "field": "Physics",
+   "laureates": [
+    "Sheldon Glashow",
+    "Abdus Salam",
+    "Steven Weinberg"
+   ],
+   "discovery": [
+    "Unified theory of weak and electromagnetic interactions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1979-physiology-or-medicine",
+   "year": 1979,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Allan M. Cormack",
+    "Godfrey N. Hounsfield"
+   ],
+   "discovery": [
+    "Computer-assisted tomography (CT)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1980-chemistry",
+   "year": 1980,
+   "field": "Chemistry",
+   "laureates": [
+    "Paul Berg",
+    "Walter Gilbert",
+    "Frederick Sanger"
+   ],
+   "discovery": [
+    "Recombinant DNA biochemistry",
+    "Base sequences in nucleic acids"
+   ],
+   "nominees": [],
+   "trivia": "Frederick Sanger's second chemistry prize, after insulin in 1958.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1980-economic-sciences",
+   "year": 1980,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Lawrence Klein"
+   ],
+   "discovery": [
+    "Econometric models of the business cycle"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1980-literature",
+   "year": 1980,
+   "field": "Literature",
+   "laureates": [
+    "Czesław Miłosz"
+   ],
+   "discovery": [
+    "Polish poetry of exile (The Captive Mind)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1980-peace",
+   "year": 1980,
+   "field": "Peace",
+   "laureates": [
+    "Adolfo Pérez Esquivel"
+   ],
+   "discovery": [
+    "Human rights in Argentina"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1980-physics",
+   "year": 1980,
+   "field": "Physics",
+   "laureates": [
+    "James Cronin",
+    "Val Fitch"
+   ],
+   "discovery": [
+    "CP violation in neutral kaon decay"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1980-physiology-or-medicine",
+   "year": 1980,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Baruj Benacerraf",
+    "Jean Dausset",
+    "George D. Snell"
+   ],
+   "discovery": [
+    "Genetic control of immune reactions (histocompatibility)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1981-chemistry",
+   "year": 1981,
+   "field": "Chemistry",
+   "laureates": [
+    "Kenichi Fukui",
+    "Roald Hoffmann"
+   ],
+   "discovery": [
+    "Theories of the course of chemical reactions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1981-economic-sciences",
+   "year": 1981,
+   "field": "Economic Sciences",
+   "laureates": [
+    "James Tobin"
+   ],
+   "discovery": [
+    "Financial markets and portfolio selection"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1981-literature",
+   "year": 1981,
+   "field": "Literature",
+   "laureates": [
+    "Elias Canetti"
+   ],
+   "discovery": [
+    "Novel Auto-da-Fé"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1981-peace",
+   "year": 1981,
+   "field": "Peace",
+   "laureates": [
+    "Office of the UN High Commissioner for Refugees"
+   ],
+   "discovery": [
+    "Assistance to refugees worldwide"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1981-physics",
+   "year": 1981,
+   "field": "Physics",
+   "laureates": [
+    "Nicolaas Bloembergen",
+    "Arthur L. Schawlow",
+    "Kai M. Siegbahn"
+   ],
+   "discovery": [
+    "Laser spectroscopy",
+    "High-resolution electron spectroscopy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1981-physiology-or-medicine",
+   "year": 1981,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Roger W. Sperry",
+    "David H. Hubel",
+    "Torsten N. Wiesel"
+   ],
+   "discovery": [
+    "Functional specialization of the brain hemispheres",
+    "Information processing in the visual system"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1982-chemistry",
+   "year": 1982,
+   "field": "Chemistry",
+   "laureates": [
+    "Aaron Klug"
+   ],
+   "discovery": [
+    "Crystallographic electron microscopy of nucleic acid–protein complexes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1982-economic-sciences",
+   "year": 1982,
+   "field": "Economic Sciences",
+   "laureates": [
+    "George Stigler"
+   ],
+   "discovery": [
+    "Industrial structures and public regulation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1982-literature",
+   "year": 1982,
+   "field": "Literature",
+   "laureates": [
+    "Gabriel García Márquez"
+   ],
+   "discovery": [
+    "One Hundred Years of Solitude"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1982-peace",
+   "year": 1982,
+   "field": "Peace",
+   "laureates": [
+    "Alva Myrdal",
+    "Alfonso García Robles"
+   ],
+   "discovery": [
+    "Disarmament negotiations at the UN"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1982-physics",
+   "year": 1982,
+   "field": "Physics",
+   "laureates": [
+    "Kenneth G. Wilson"
+   ],
+   "discovery": [
+    "Critical phenomena and phase transitions (renormalization group)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1982-physiology-or-medicine",
+   "year": 1982,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Sune K. Bergström",
+    "Bengt I. Samuelsson",
+    "John R. Vane"
+   ],
+   "discovery": [
+    "Prostaglandins"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1983-chemistry",
+   "year": 1983,
+   "field": "Chemistry",
+   "laureates": [
+    "Henry Taube"
+   ],
+   "discovery": [
+    "Electron transfer reactions in metal complexes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1983-economic-sciences",
+   "year": 1983,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Gérard Debreu"
+   ],
+   "discovery": [
+    "Rigorous general equilibrium theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1983-literature",
+   "year": 1983,
+   "field": "Literature",
+   "laureates": [
+    "William Golding"
+   ],
+   "discovery": [
+    "Lord of the Flies"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1983-peace",
+   "year": 1983,
+   "field": "Peace",
+   "laureates": [
+    "Lech Wałęsa"
+   ],
+   "discovery": [
+    "Solidarity trade union in Poland"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1983-physics",
+   "year": 1983,
+   "field": "Physics",
+   "laureates": [
+    "Subrahmanyan Chandrasekhar",
+    "William A. Fowler"
+   ],
+   "discovery": [
+    "Structure and evolution of stars",
+    "Nuclear reactions forming the chemical elements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1983-physiology-or-medicine",
+   "year": 1983,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Barbara McClintock"
+   ],
+   "discovery": [
+    "Mobile genetic elements"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1984-chemistry",
+   "year": 1984,
+   "field": "Chemistry",
+   "laureates": [
+    "Robert Bruce Merrifield"
+   ],
+   "discovery": [
+    "Solid-phase chemical synthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1984-economic-sciences",
+   "year": 1984,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Richard Stone"
+   ],
+   "discovery": [
+    "Systems of national accounts"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1984-literature",
+   "year": 1984,
+   "field": "Literature",
+   "laureates": [
+    "Jaroslav Seifert"
+   ],
+   "discovery": [
+    "Czech poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1984-peace",
+   "year": 1984,
+   "field": "Peace",
+   "laureates": [
+    "Desmond Tutu"
+   ],
+   "discovery": [
+    "Non-violent opposition to apartheid"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1984-physics",
+   "year": 1984,
+   "field": "Physics",
+   "laureates": [
+    "Carlo Rubbia",
+    "Simon van der Meer"
+   ],
+   "discovery": [
+    "Discovery of the W and Z bosons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1984-physiology-or-medicine",
+   "year": 1984,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Niels K. Jerne",
+    "Georges J. F. Köhler",
+    "César Milstein"
+   ],
+   "discovery": [
+    "Immune system theories",
+    "Monoclonal antibodies"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1985-chemistry",
+   "year": 1985,
+   "field": "Chemistry",
+   "laureates": [
+    "Herbert A. Hauptman",
+    "Jerome Karle"
+   ],
+   "discovery": [
+    "Direct methods for determining crystal structures"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1985-economic-sciences",
+   "year": 1985,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Franco Modigliani"
+   ],
+   "discovery": [
+    "Analyses of saving and financial markets (life-cycle hypothesis)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1985-literature",
+   "year": 1985,
+   "field": "Literature",
+   "laureates": [
+    "Claude Simon"
+   ],
+   "discovery": [
+    "French nouveau roman (The Flanders Road)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1985-peace",
+   "year": 1985,
+   "field": "Peace",
+   "laureates": [
+    "International Physicians for the Prevention of Nuclear War"
+   ],
+   "discovery": [
+    "Informing about the consequences of nuclear war"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1985-physics",
+   "year": 1985,
+   "field": "Physics",
+   "laureates": [
+    "Klaus von Klitzing"
+   ],
+   "discovery": [
+    "Quantized Hall effect"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1985-physiology-or-medicine",
+   "year": 1985,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Michael S. Brown",
+    "Joseph L. Goldstein"
+   ],
+   "discovery": [
+    "Regulation of cholesterol metabolism"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1986-chemistry",
+   "year": 1986,
+   "field": "Chemistry",
+   "laureates": [
+    "Dudley R. Herschbach",
+    "Yuan T. Lee",
+    "John C. Polanyi"
+   ],
+   "discovery": [
+    "Dynamics of elementary chemical processes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1986-economic-sciences",
+   "year": 1986,
+   "field": "Economic Sciences",
+   "laureates": [
+    "James M. Buchanan"
+   ],
+   "discovery": [
+    "Public choice theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1986-literature",
+   "year": 1986,
+   "field": "Literature",
+   "laureates": [
+    "Wole Soyinka"
+   ],
+   "discovery": [
+    "Nigerian drama (Death and the King's Horseman)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1986-peace",
+   "year": 1986,
+   "field": "Peace",
+   "laureates": [
+    "Elie Wiesel"
+   ],
+   "discovery": [
+    "Holocaust memory and the book Night"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1986-physics",
+   "year": 1986,
+   "field": "Physics",
+   "laureates": [
+    "Ernst Ruska",
+    "Gerd Binnig",
+    "Heinrich Rohrer"
+   ],
+   "discovery": [
+    "Electron microscope",
+    "Scanning tunnelling microscope"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1986-physiology-or-medicine",
+   "year": 1986,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Stanley Cohen",
+    "Rita Levi-Montalcini"
+   ],
+   "discovery": [
+    "Growth factors"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1987-chemistry",
+   "year": 1987,
+   "field": "Chemistry",
+   "laureates": [
+    "Donald J. Cram",
+    "Jean-Marie Lehn",
+    "Charles J. Pedersen"
+   ],
+   "discovery": [
+    "Molecules with highly selective interactions (host–guest chemistry)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1987-economic-sciences",
+   "year": 1987,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert Solow"
+   ],
+   "discovery": [
+    "Theory of economic growth"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1987-literature",
+   "year": 1987,
+   "field": "Literature",
+   "laureates": [
+    "Joseph Brodsky"
+   ],
+   "discovery": [
+    "Russian-American poetry and essays"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1987-peace",
+   "year": 1987,
+   "field": "Peace",
+   "laureates": [
+    "Óscar Arias"
+   ],
+   "discovery": [
+    "Central American peace plan"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1987-physics",
+   "year": 1987,
+   "field": "Physics",
+   "laureates": [
+    "J. Georg Bednorz",
+    "K. Alexander Müller"
+   ],
+   "discovery": [
+    "Superconductivity in ceramic materials"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1987-physiology-or-medicine",
+   "year": 1987,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Susumu Tonegawa"
+   ],
+   "discovery": [
+    "Genetic principle generating antibody diversity"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1988-chemistry",
+   "year": 1988,
+   "field": "Chemistry",
+   "laureates": [
+    "Johann Deisenhofer",
+    "Robert Huber",
+    "Hartmut Michel"
+   ],
+   "discovery": [
+    "3D structure of a photosynthetic reaction centre"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1988-economic-sciences",
+   "year": 1988,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Maurice Allais"
+   ],
+   "discovery": [
+    "Theory of markets and efficient use of resources"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1988-literature",
+   "year": 1988,
+   "field": "Literature",
+   "laureates": [
+    "Naguib Mahfouz"
+   ],
+   "discovery": [
+    "The Cairo Trilogy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1988-peace",
+   "year": 1988,
+   "field": "Peace",
+   "laureates": [
+    "United Nations Peacekeeping Forces"
+   ],
+   "discovery": [
+    "Peacekeeping operations"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1988-physics",
+   "year": 1988,
+   "field": "Physics",
+   "laureates": [
+    "Leon M. Lederman",
+    "Melvin Schwartz",
+    "Jack Steinberger"
+   ],
+   "discovery": [
+    "Neutrino beam method and the muon neutrino"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1988-physiology-or-medicine",
+   "year": 1988,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "James W. Black",
+    "Gertrude B. Elion",
+    "George H. Hitchings"
+   ],
+   "discovery": [
+    "Important principles for drug treatment"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1989-chemistry",
+   "year": 1989,
+   "field": "Chemistry",
+   "laureates": [
+    "Sidney Altman",
+    "Thomas R. Cech"
+   ],
+   "discovery": [
+    "Catalytic properties of RNA"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1989-economic-sciences",
+   "year": 1989,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Trygve Haavelmo"
+   ],
+   "discovery": [
+    "Probability foundations of econometrics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1989-literature",
+   "year": 1989,
+   "field": "Literature",
+   "laureates": [
+    "Camilo José Cela"
+   ],
+   "discovery": [
+    "The Family of Pascual Duarte"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1989-peace",
+   "year": 1989,
+   "field": "Peace",
+   "laureates": [
+    "The 14th Dalai Lama"
+   ],
+   "discovery": [
+    "Non-violent struggle for Tibet"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1989-physics",
+   "year": 1989,
+   "field": "Physics",
+   "laureates": [
+    "Norman F. Ramsey",
+    "Hans G. Dehmelt",
+    "Wolfgang Paul"
+   ],
+   "discovery": [
+    "Separated oscillatory fields (atomic clocks)",
+    "Ion trap technique"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1989-physiology-or-medicine",
+   "year": 1989,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "J. Michael Bishop",
+    "Harold E. Varmus"
+   ],
+   "discovery": [
+    "Cellular origin of retroviral oncogenes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1990-chemistry",
+   "year": 1990,
+   "field": "Chemistry",
+   "laureates": [
+    "Elias James Corey"
+   ],
+   "discovery": [
+    "Theory and methodology of organic synthesis (retrosynthesis)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1990-economic-sciences",
+   "year": 1990,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Harry Markowitz",
+    "Merton Miller",
+    "William F. Sharpe"
+   ],
+   "discovery": [
+    "Theory of financial economics (portfolio theory, CAPM)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1990-literature",
+   "year": 1990,
+   "field": "Literature",
+   "laureates": [
+    "Octavio Paz"
+   ],
+   "discovery": [
+    "The Labyrinth of Solitude"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1990-peace",
+   "year": 1990,
+   "field": "Peace",
+   "laureates": [
+    "Mikhail Gorbachev"
+   ],
+   "discovery": [
+    "Ending the Cold War"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1990-physics",
+   "year": 1990,
+   "field": "Physics",
+   "laureates": [
+    "Jerome I. Friedman",
+    "Henry W. Kendall",
+    "Richard E. Taylor"
+   ],
+   "discovery": [
+    "Deep inelastic scattering revealing quarks"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1990-physiology-or-medicine",
+   "year": 1990,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Joseph E. Murray",
+    "E. Donnall Thomas"
+   ],
+   "discovery": [
+    "Organ and cell transplantation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1991-chemistry",
+   "year": 1991,
+   "field": "Chemistry",
+   "laureates": [
+    "Richard R. Ernst"
+   ],
+   "discovery": [
+    "High-resolution NMR spectroscopy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1991-economic-sciences",
+   "year": 1991,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Ronald Coase"
+   ],
+   "discovery": [
+    "Transaction costs and property rights"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1991-literature",
+   "year": 1991,
+   "field": "Literature",
+   "laureates": [
+    "Nadine Gordimer"
+   ],
+   "discovery": [
+    "South African novels against apartheid (Burger's Daughter)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1991-peace",
+   "year": 1991,
+   "field": "Peace",
+   "laureates": [
+    "Aung San Suu Kyi"
+   ],
+   "discovery": [
+    "Non-violent struggle for democracy in Burma"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1991-physics",
+   "year": 1991,
+   "field": "Physics",
+   "laureates": [
+    "Pierre-Gilles de Gennes"
+   ],
+   "discovery": [
+    "Order phenomena in liquid crystals and polymers"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1991-physiology-or-medicine",
+   "year": 1991,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Erwin Neher",
+    "Bert Sakmann"
+   ],
+   "discovery": [
+    "Single ion channels in cells (patch clamp)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1992-chemistry",
+   "year": 1992,
+   "field": "Chemistry",
+   "laureates": [
+    "Rudolph A. Marcus"
+   ],
+   "discovery": [
+    "Theory of electron transfer reactions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1992-economic-sciences",
+   "year": 1992,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Gary Becker"
+   ],
+   "discovery": [
+    "Economic analysis of human behaviour"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1992-literature",
+   "year": 1992,
+   "field": "Literature",
+   "laureates": [
+    "Derek Walcott"
+   ],
+   "discovery": [
+    "Caribbean epic poem Omeros"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1992-peace",
+   "year": 1992,
+   "field": "Peace",
+   "laureates": [
+    "Rigoberta Menchú"
+   ],
+   "discovery": [
+    "Rights of indigenous peoples in Guatemala"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1992-physics",
+   "year": 1992,
+   "field": "Physics",
+   "laureates": [
+    "Georges Charpak"
+   ],
+   "discovery": [
+    "Multiwire proportional chamber particle detector"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1992-physiology-or-medicine",
+   "year": 1992,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Edmond H. Fischer",
+    "Edwin G. Krebs"
+   ],
+   "discovery": [
+    "Reversible protein phosphorylation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1993-chemistry",
+   "year": 1993,
+   "field": "Chemistry",
+   "laureates": [
+    "Kary B. Mullis",
+    "Michael Smith"
+   ],
+   "discovery": [
+    "Polymerase chain reaction (PCR)",
+    "Site-directed mutagenesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1993-economic-sciences",
+   "year": 1993,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert Fogel",
+    "Douglass North"
+   ],
+   "discovery": [
+    "New economic history (cliometrics)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1993-literature",
+   "year": 1993,
+   "field": "Literature",
+   "laureates": [
+    "Toni Morrison"
+   ],
+   "discovery": [
+    "Beloved"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1993-peace",
+   "year": 1993,
+   "field": "Peace",
+   "laureates": [
+    "Nelson Mandela",
+    "F. W. de Klerk"
+   ],
+   "discovery": [
+    "Peaceful end of apartheid"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1993-physics",
+   "year": 1993,
+   "field": "Physics",
+   "laureates": [
+    "Russell A. Hulse",
+    "Joseph H. Taylor Jr."
+   ],
+   "discovery": [
+    "Discovery of a binary pulsar"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1993-physiology-or-medicine",
+   "year": 1993,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Richard J. Roberts",
+    "Phillip A. Sharp"
+   ],
+   "discovery": [
+    "Split genes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1994-chemistry",
+   "year": 1994,
+   "field": "Chemistry",
+   "laureates": [
+    "George A. Olah"
+   ],
+   "discovery": [
+    "Carbocation chemistry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1994-economic-sciences",
+   "year": 1994,
+   "field": "Economic Sciences",
+   "laureates": [
+    "John Harsanyi",
+    "John Nash",
+    "Reinhard Selten"
+   ],
+   "discovery": [
+    "Equilibria in non-cooperative game theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1994-literature",
+   "year": 1994,
+   "field": "Literature",
+   "laureates": [
+    "Kenzaburō Ōe"
+   ],
+   "discovery": [
+    "A Personal Matter"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1994-peace",
+   "year": 1994,
+   "field": "Peace",
+   "laureates": [
+    "Yasser Arafat",
+    "Shimon Peres",
+    "Yitzhak Rabin"
+   ],
+   "discovery": [
+    "Oslo Accords"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1994-physics",
+   "year": 1994,
+   "field": "Physics",
+   "laureates": [
+    "Bertram N. Brockhouse",
+    "Clifford G. Shull"
+   ],
+   "discovery": [
+    "Neutron spectroscopy",
+    "Neutron diffraction"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1994-physiology-or-medicine",
+   "year": 1994,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Alfred G. Gilman",
+    "Martin Rodbell"
+   ],
+   "discovery": [
+    "G-proteins and signal transduction"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1995-chemistry",
+   "year": 1995,
+   "field": "Chemistry",
+   "laureates": [
+    "Paul J. Crutzen",
+    "Mario J. Molina",
+    "F. Sherwood Rowland"
+   ],
+   "discovery": [
+    "Atmospheric chemistry and the ozone layer"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1995-economic-sciences",
+   "year": 1995,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert Lucas Jr."
+   ],
+   "discovery": [
+    "Rational expectations hypothesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1995-literature",
+   "year": 1995,
+   "field": "Literature",
+   "laureates": [
+    "Seamus Heaney"
+   ],
+   "discovery": [
+    "Irish poetry (Death of a Naturalist)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1995-peace",
+   "year": 1995,
+   "field": "Peace",
+   "laureates": [
+    "Joseph Rotblat",
+    "Pugwash Conferences"
+   ],
+   "discovery": [
+    "Reducing the role of nuclear arms"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1995-physics",
+   "year": 1995,
+   "field": "Physics",
+   "laureates": [
+    "Martin L. Perl",
+    "Frederick Reines"
+   ],
+   "discovery": [
+    "Discovery of the tau lepton",
+    "Detection of the neutrino"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1995-physiology-or-medicine",
+   "year": 1995,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Edward B. Lewis",
+    "Christiane Nüsslein-Volhard",
+    "Eric F. Wieschaus"
+   ],
+   "discovery": [
+    "Genetic control of early embryonic development"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1996-chemistry",
+   "year": 1996,
+   "field": "Chemistry",
+   "laureates": [
+    "Robert F. Curl Jr.",
+    "Harold Kroto",
+    "Richard E. Smalley"
+   ],
+   "discovery": [
+    "Discovery of fullerenes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1996-economic-sciences",
+   "year": 1996,
+   "field": "Economic Sciences",
+   "laureates": [
+    "James Mirrlees",
+    "William Vickrey"
+   ],
+   "discovery": [
+    "Economic incentives under asymmetric information"
+   ],
+   "nominees": [],
+   "trivia": "William Vickrey died three days after the announcement.",
+   "figures": []
+  },
+  {
+   "id": "nobel-1996-literature",
+   "year": 1996,
+   "field": "Literature",
+   "laureates": [
+    "Wisława Szymborska"
+   ],
+   "discovery": [
+    "Polish ironic poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1996-peace",
+   "year": 1996,
+   "field": "Peace",
+   "laureates": [
+    "Carlos Filipe Ximenes Belo",
+    "José Ramos-Horta"
+   ],
+   "discovery": [
+    "Peaceful solution in East Timor"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1996-physics",
+   "year": 1996,
+   "field": "Physics",
+   "laureates": [
+    "David M. Lee",
+    "Douglas D. Osheroff",
+    "Robert C. Richardson"
+   ],
+   "discovery": [
+    "Superfluidity in helium-3"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1996-physiology-or-medicine",
+   "year": 1996,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Peter C. Doherty",
+    "Rolf M. Zinkernagel"
+   ],
+   "discovery": [
+    "Specificity of cell-mediated immune defence"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1997-chemistry",
+   "year": 1997,
+   "field": "Chemistry",
+   "laureates": [
+    "Paul D. Boyer",
+    "John E. Walker",
+    "Jens C. Skou"
+   ],
+   "discovery": [
+    "Enzymatic mechanism of ATP synthesis",
+    "Discovery of the sodium–potassium pump"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1997-economic-sciences",
+   "year": 1997,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert C. Merton",
+    "Myron Scholes"
+   ],
+   "discovery": [
+    "Method for valuing derivatives (Black–Scholes)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1997-literature",
+   "year": 1997,
+   "field": "Literature",
+   "laureates": [
+    "Dario Fo"
+   ],
+   "discovery": [
+    "Accidental Death of an Anarchist"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1997-peace",
+   "year": 1997,
+   "field": "Peace",
+   "laureates": [
+    "International Campaign to Ban Landmines",
+    "Jody Williams"
+   ],
+   "discovery": [
+    "Banning anti-personnel mines"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1997-physics",
+   "year": 1997,
+   "field": "Physics",
+   "laureates": [
+    "Steven Chu",
+    "Claude Cohen-Tannoudji",
+    "William D. Phillips"
+   ],
+   "discovery": [
+    "Cooling and trapping atoms with laser light"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1997-physiology-or-medicine",
+   "year": 1997,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Stanley B. Prusiner"
+   ],
+   "discovery": [
+    "Discovery of prions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1998-chemistry",
+   "year": 1998,
+   "field": "Chemistry",
+   "laureates": [
+    "Walter Kohn",
+    "John Pople"
+   ],
+   "discovery": [
+    "Density functional theory",
+    "Computational methods in quantum chemistry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1998-economic-sciences",
+   "year": 1998,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Amartya Sen"
+   ],
+   "discovery": [
+    "Welfare economics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1998-literature",
+   "year": 1998,
+   "field": "Literature",
+   "laureates": [
+    "José Saramago"
+   ],
+   "discovery": [
+    "Blindness"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1998-peace",
+   "year": 1998,
+   "field": "Peace",
+   "laureates": [
+    "John Hume",
+    "David Trimble"
+   ],
+   "discovery": [
+    "Good Friday Agreement in Northern Ireland"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1998-physics",
+   "year": 1998,
+   "field": "Physics",
+   "laureates": [
+    "Robert B. Laughlin",
+    "Horst L. Störmer",
+    "Daniel C. Tsui"
+   ],
+   "discovery": [
+    "Fractional quantum Hall effect"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1998-physiology-or-medicine",
+   "year": 1998,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Robert F. Furchgott",
+    "Louis J. Ignarro",
+    "Ferid Murad"
+   ],
+   "discovery": [
+    "Nitric oxide as a signalling molecule in the cardiovascular system"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1999-chemistry",
+   "year": 1999,
+   "field": "Chemistry",
+   "laureates": [
+    "Ahmed Zewail"
+   ],
+   "discovery": [
+    "Femtochemistry: transition states with femtosecond spectroscopy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1999-economic-sciences",
+   "year": 1999,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert Mundell"
+   ],
+   "discovery": [
+    "Monetary and fiscal policy and optimum currency areas"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1999-literature",
+   "year": 1999,
+   "field": "Literature",
+   "laureates": [
+    "Günter Grass"
+   ],
+   "discovery": [
+    "The Tin Drum"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1999-peace",
+   "year": 1999,
+   "field": "Peace",
+   "laureates": [
+    "Médecins Sans Frontières"
+   ],
+   "discovery": [
+    "Pioneering humanitarian medical aid"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1999-physics",
+   "year": 1999,
+   "field": "Physics",
+   "laureates": [
+    "Gerardus 't Hooft",
+    "Martinus J. G. Veltman"
+   ],
+   "discovery": [
+    "Quantum structure of electroweak interactions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-1999-physiology-or-medicine",
+   "year": 1999,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Günter Blobel"
+   ],
+   "discovery": [
+    "Proteins carry signals for their transport within the cell"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2000-chemistry",
+   "year": 2000,
+   "field": "Chemistry",
+   "laureates": [
+    "Alan J. Heeger",
+    "Alan MacDiarmid",
+    "Hideki Shirakawa"
+   ],
+   "discovery": [
+    "Conductive polymers"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2000-economic-sciences",
+   "year": 2000,
+   "field": "Economic Sciences",
+   "laureates": [
+    "James Heckman",
+    "Daniel McFadden"
+   ],
+   "discovery": [
+    "Methods for analysing selective samples and discrete choice"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2000-literature",
+   "year": 2000,
+   "field": "Literature",
+   "laureates": [
+    "Gao Xingjian"
+   ],
+   "discovery": [
+    "Soul Mountain"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2000-peace",
+   "year": 2000,
+   "field": "Peace",
+   "laureates": [
+    "Kim Dae-jung"
+   ],
+   "discovery": [
+    "Sunshine Policy towards North Korea"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2000-physics",
+   "year": 2000,
+   "field": "Physics",
+   "laureates": [
+    "Zhores Alferov",
+    "Herbert Kroemer",
+    "Jack Kilby"
+   ],
+   "discovery": [
+    "Semiconductor heterostructures",
+    "Invention of the integrated circuit"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2000-physiology-or-medicine",
+   "year": 2000,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Arvid Carlsson",
+    "Paul Greengard",
+    "Eric R. Kandel"
+   ],
+   "discovery": [
+    "Signal transduction in the nervous system"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2001-chemistry",
+   "year": 2001,
+   "field": "Chemistry",
+   "laureates": [
+    "William S. Knowles",
+    "Ryoji Noyori",
+    "K. Barry Sharpless"
+   ],
+   "discovery": [
+    "Chirally catalysed hydrogenation",
+    "Chirally catalysed oxidation"
+   ],
+   "nominees": [],
+   "trivia": "Barry Sharpless won again in 2022, for click chemistry.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2001-economic-sciences",
+   "year": 2001,
+   "field": "Economic Sciences",
+   "laureates": [
+    "George Akerlof",
+    "Michael Spence",
+    "Joseph Stiglitz"
+   ],
+   "discovery": [
+    "Markets with asymmetric information"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2001-literature",
+   "year": 2001,
+   "field": "Literature",
+   "laureates": [
+    "V. S. Naipaul"
+   ],
+   "discovery": [
+    "A House for Mr Biswas"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2001-peace",
+   "year": 2001,
+   "field": "Peace",
+   "laureates": [
+    "United Nations",
+    "Kofi Annan"
+   ],
+   "discovery": [
+    "A better organized and more peaceful world"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2001-physics",
+   "year": 2001,
+   "field": "Physics",
+   "laureates": [
+    "Eric A. Cornell",
+    "Wolfgang Ketterle",
+    "Carl E. Wieman"
+   ],
+   "discovery": [
+    "Bose–Einstein condensation in dilute atomic gases"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2001-physiology-or-medicine",
+   "year": 2001,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Leland H. Hartwell",
+    "Tim Hunt",
+    "Paul Nurse"
+   ],
+   "discovery": [
+    "Key regulators of the cell cycle"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2002-chemistry",
+   "year": 2002,
+   "field": "Chemistry",
+   "laureates": [
+    "John B. Fenn",
+    "Koichi Tanaka",
+    "Kurt Wüthrich"
+   ],
+   "discovery": [
+    "Mass spectrometry of biological macromolecules",
+    "NMR structures of biological macromolecules"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2002-economic-sciences",
+   "year": 2002,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Daniel Kahneman",
+    "Vernon L. Smith"
+   ],
+   "discovery": [
+    "Psychology in economics (prospect theory)",
+    "Laboratory experiments in economics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2002-literature",
+   "year": 2002,
+   "field": "Literature",
+   "laureates": [
+    "Imre Kertész"
+   ],
+   "discovery": [
+    "Fatelessness"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2002-peace",
+   "year": 2002,
+   "field": "Peace",
+   "laureates": [
+    "Jimmy Carter"
+   ],
+   "discovery": [
+    "Decades of peace mediation (Carter Center)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2002-physics",
+   "year": 2002,
+   "field": "Physics",
+   "laureates": [
+    "Raymond Davis Jr.",
+    "Masatoshi Koshiba",
+    "Riccardo Giacconi"
+   ],
+   "discovery": [
+    "Detection of cosmic neutrinos",
+    "Cosmic X-ray sources"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2002-physiology-or-medicine",
+   "year": 2002,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Sydney Brenner",
+    "H. Robert Horvitz",
+    "John E. Sulston"
+   ],
+   "discovery": [
+    "Genetic regulation of organ development and programmed cell death"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2003-chemistry",
+   "year": 2003,
+   "field": "Chemistry",
+   "laureates": [
+    "Peter Agre",
+    "Roderick MacKinnon"
+   ],
+   "discovery": [
+    "Discovery of water channels (aquaporins)",
+    "Structure of ion channels"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2003-economic-sciences",
+   "year": 2003,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert F. Engle",
+    "Clive Granger"
+   ],
+   "discovery": [
+    "Time-varying volatility (ARCH)",
+    "Common trends (cointegration)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2003-literature",
+   "year": 2003,
+   "field": "Literature",
+   "laureates": [
+    "J. M. Coetzee"
+   ],
+   "discovery": [
+    "Disgrace"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2003-peace",
+   "year": 2003,
+   "field": "Peace",
+   "laureates": [
+    "Shirin Ebadi"
+   ],
+   "discovery": [
+    "Rights of women and children in Iran"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2003-physics",
+   "year": 2003,
+   "field": "Physics",
+   "laureates": [
+    "Alexei Abrikosov",
+    "Vitaly Ginzburg",
+    "Anthony J. Leggett"
+   ],
+   "discovery": [
+    "Theory of superconductors and superfluids"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2003-physiology-or-medicine",
+   "year": 2003,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Paul C. Lauterbur",
+    "Peter Mansfield"
+   ],
+   "discovery": [
+    "Magnetic resonance imaging (MRI)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2004-chemistry",
+   "year": 2004,
+   "field": "Chemistry",
+   "laureates": [
+    "Aaron Ciechanover",
+    "Avram Hershko",
+    "Irwin Rose"
+   ],
+   "discovery": [
+    "Ubiquitin-mediated protein degradation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2004-economic-sciences",
+   "year": 2004,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Finn E. Kydland",
+    "Edward C. Prescott"
+   ],
+   "discovery": [
+    "Time consistency of policy and business cycles"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2004-literature",
+   "year": 2004,
+   "field": "Literature",
+   "laureates": [
+    "Elfriede Jelinek"
+   ],
+   "discovery": [
+    "The Piano Teacher"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2004-peace",
+   "year": 2004,
+   "field": "Peace",
+   "laureates": [
+    "Wangari Maathai"
+   ],
+   "discovery": [
+    "Green Belt Movement and sustainable development"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2004-physics",
+   "year": 2004,
+   "field": "Physics",
+   "laureates": [
+    "David J. Gross",
+    "H. David Politzer",
+    "Frank Wilczek"
+   ],
+   "discovery": [
+    "Asymptotic freedom in the strong interaction"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2004-physiology-or-medicine",
+   "year": 2004,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Richard Axel",
+    "Linda B. Buck"
+   ],
+   "discovery": [
+    "Odorant receptors and the olfactory system"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2005-chemistry",
+   "year": 2005,
+   "field": "Chemistry",
+   "laureates": [
+    "Yves Chauvin",
+    "Robert H. Grubbs",
+    "Richard R. Schrock"
+   ],
+   "discovery": [
+    "Metathesis method in organic synthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2005-economic-sciences",
+   "year": 2005,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert Aumann",
+    "Thomas Schelling"
+   ],
+   "discovery": [
+    "Conflict and cooperation through game theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2005-literature",
+   "year": 2005,
+   "field": "Literature",
+   "laureates": [
+    "Harold Pinter"
+   ],
+   "discovery": [
+    "The Birthday Party and The Homecoming"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2005-peace",
+   "year": 2005,
+   "field": "Peace",
+   "laureates": [
+    "International Atomic Energy Agency",
+    "Mohamed ElBaradei"
+   ],
+   "discovery": [
+    "Preventing military use of nuclear energy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2005-physics",
+   "year": 2005,
+   "field": "Physics",
+   "laureates": [
+    "Roy J. Glauber",
+    "John L. Hall",
+    "Theodor W. Hänsch"
+   ],
+   "discovery": [
+    "Quantum theory of optical coherence",
+    "Laser precision spectroscopy and the frequency comb"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2005-physiology-or-medicine",
+   "year": 2005,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Barry J. Marshall",
+    "J. Robin Warren"
+   ],
+   "discovery": [
+    "Helicobacter pylori and peptic ulcer disease"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2006-chemistry",
+   "year": 2006,
+   "field": "Chemistry",
+   "laureates": [
+    "Roger D. Kornberg"
+   ],
+   "discovery": [
+    "Molecular basis of eukaryotic transcription"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2006-economic-sciences",
+   "year": 2006,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Edmund Phelps"
+   ],
+   "discovery": [
+    "Intertemporal trade-offs in macroeconomic policy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2006-literature",
+   "year": 2006,
+   "field": "Literature",
+   "laureates": [
+    "Orhan Pamuk"
+   ],
+   "discovery": [
+    "My Name Is Red and Snow"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2006-peace",
+   "year": 2006,
+   "field": "Peace",
+   "laureates": [
+    "Muhammad Yunus",
+    "Grameen Bank"
+   ],
+   "discovery": [
+    "Microcredit for the poor"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2006-physics",
+   "year": 2006,
+   "field": "Physics",
+   "laureates": [
+    "John C. Mather",
+    "George F. Smoot"
+   ],
+   "discovery": [
+    "Blackbody form and anisotropy of the cosmic microwave background"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2006-physiology-or-medicine",
+   "year": 2006,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Andrew Z. Fire",
+    "Craig C. Mello"
+   ],
+   "discovery": [
+    "RNA interference"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2007-chemistry",
+   "year": 2007,
+   "field": "Chemistry",
+   "laureates": [
+    "Gerhard Ertl"
+   ],
+   "discovery": [
+    "Chemical processes on solid surfaces"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2007-economic-sciences",
+   "year": 2007,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Leonid Hurwicz",
+    "Eric Maskin",
+    "Roger Myerson"
+   ],
+   "discovery": [
+    "Mechanism design theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2007-literature",
+   "year": 2007,
+   "field": "Literature",
+   "laureates": [
+    "Doris Lessing"
+   ],
+   "discovery": [
+    "The Golden Notebook"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2007-peace",
+   "year": 2007,
+   "field": "Peace",
+   "laureates": [
+    "Intergovernmental Panel on Climate Change",
+    "Al Gore"
+   ],
+   "discovery": [
+    "Knowledge about man-made climate change"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2007-physics",
+   "year": 2007,
+   "field": "Physics",
+   "laureates": [
+    "Albert Fert",
+    "Peter Grünberg"
+   ],
+   "discovery": [
+    "Giant magnetoresistance"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2007-physiology-or-medicine",
+   "year": 2007,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Mario R. Capecchi",
+    "Martin J. Evans",
+    "Oliver Smithies"
+   ],
+   "discovery": [
+    "Gene modifications in mice using embryonic stem cells"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2008-chemistry",
+   "year": 2008,
+   "field": "Chemistry",
+   "laureates": [
+    "Osamu Shimomura",
+    "Martin Chalfie",
+    "Roger Y. Tsien"
+   ],
+   "discovery": [
+    "Green fluorescent protein (GFP)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2008-economic-sciences",
+   "year": 2008,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Paul Krugman"
+   ],
+   "discovery": [
+    "Trade patterns and location of economic activity"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2008-literature",
+   "year": 2008,
+   "field": "Literature",
+   "laureates": [
+    "J. M. G. Le Clézio"
+   ],
+   "discovery": [
+    "Desert"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2008-peace",
+   "year": 2008,
+   "field": "Peace",
+   "laureates": [
+    "Martti Ahtisaari"
+   ],
+   "discovery": [
+    "Resolving international conflicts (Namibia, Aceh, Kosovo)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2008-physics",
+   "year": 2008,
+   "field": "Physics",
+   "laureates": [
+    "Yoichiro Nambu",
+    "Makoto Kobayashi",
+    "Toshihide Maskawa"
+   ],
+   "discovery": [
+    "Spontaneous broken symmetry in subatomic physics",
+    "Origin of broken symmetry predicting three quark families"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2008-physiology-or-medicine",
+   "year": 2008,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Harald zur Hausen",
+    "Françoise Barré-Sinoussi",
+    "Luc Montagnier"
+   ],
+   "discovery": [
+    "Human papilloma viruses causing cervical cancer",
+    "Discovery of HIV"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2009-chemistry",
+   "year": 2009,
+   "field": "Chemistry",
+   "laureates": [
+    "Venkatraman Ramakrishnan",
+    "Thomas A. Steitz",
+    "Ada E. Yonath"
+   ],
+   "discovery": [
+    "Structure and function of the ribosome"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2009-economic-sciences",
+   "year": 2009,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Elinor Ostrom",
+    "Oliver E. Williamson"
+   ],
+   "discovery": [
+    "Economic governance of the commons",
+    "Boundaries of the firm"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2009-literature",
+   "year": 2009,
+   "field": "Literature",
+   "laureates": [
+    "Herta Müller"
+   ],
+   "discovery": [
+    "The Hunger Angel"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2009-peace",
+   "year": 2009,
+   "field": "Peace",
+   "laureates": [
+    "Barack Obama"
+   ],
+   "discovery": [
+    "Strengthening international diplomacy"
+   ],
+   "nominees": [],
+   "trivia": "Barack Obama was awarded the prize less than nine months into his presidency.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2009-physics",
+   "year": 2009,
+   "field": "Physics",
+   "laureates": [
+    "Charles K. Kao",
+    "Willard S. Boyle",
+    "George E. Smith"
+   ],
+   "discovery": [
+    "Light transmission in optical fibres",
+    "Invention of the CCD sensor"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2009-physiology-or-medicine",
+   "year": 2009,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Elizabeth H. Blackburn",
+    "Carol W. Greider",
+    "Jack W. Szostak"
+   ],
+   "discovery": [
+    "Telomeres and the enzyme telomerase"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2010-chemistry",
+   "year": 2010,
+   "field": "Chemistry",
+   "laureates": [
+    "Richard F. Heck",
+    "Ei-ichi Negishi",
+    "Akira Suzuki"
+   ],
+   "discovery": [
+    "Palladium-catalysed cross couplings"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2010-economic-sciences",
+   "year": 2010,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Peter A. Diamond",
+    "Dale T. Mortensen",
+    "Christopher A. Pissarides"
+   ],
+   "discovery": [
+    "Markets with search frictions"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2010-literature",
+   "year": 2010,
+   "field": "Literature",
+   "laureates": [
+    "Mario Vargas Llosa"
+   ],
+   "discovery": [
+    "The Feast of the Goat"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2010-peace",
+   "year": 2010,
+   "field": "Peace",
+   "laureates": [
+    "Liu Xiaobo"
+   ],
+   "discovery": [
+    "Non-violent struggle for human rights in China"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2010-physics",
+   "year": 2010,
+   "field": "Physics",
+   "laureates": [
+    "Andre Geim",
+    "Konstantin Novoselov"
+   ],
+   "discovery": [
+    "Experiments on graphene"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2010-physiology-or-medicine",
+   "year": 2010,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Robert G. Edwards"
+   ],
+   "discovery": [
+    "In vitro fertilization"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2011-chemistry",
+   "year": 2011,
+   "field": "Chemistry",
+   "laureates": [
+    "Dan Shechtman"
+   ],
+   "discovery": [
+    "Discovery of quasicrystals"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2011-economic-sciences",
+   "year": 2011,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "discovery": [
+    "Cause and effect in the macroeconomy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2011-literature",
+   "year": 2011,
+   "field": "Literature",
+   "laureates": [
+    "Tomas Tranströmer"
+   ],
+   "discovery": [
+    "Swedish condensed imagist poetry"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2011-peace",
+   "year": 2011,
+   "field": "Peace",
+   "laureates": [
+    "Ellen Johnson Sirleaf",
+    "Leymah Gbowee",
+    "Tawakkol Karman"
+   ],
+   "discovery": [
+    "Women's safety and rights in peace-building"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2011-physics",
+   "year": 2011,
+   "field": "Physics",
+   "laureates": [
+    "Saul Perlmutter",
+    "Brian P. Schmidt",
+    "Adam G. Riess"
+   ],
+   "discovery": [
+    "Accelerating expansion of the universe from distant supernovae"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2011-physiology-or-medicine",
+   "year": 2011,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Bruce A. Beutler",
+    "Jules A. Hoffmann",
+    "Ralph M. Steinman"
+   ],
+   "discovery": [
+    "Activation of innate immunity",
+    "Dendritic cells in adaptive immunity"
+   ],
+   "nominees": [],
+   "trivia": "Ralph Steinman had died three days before the announcement, which the committee did not know. The prize was allowed to stand.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2012-chemistry",
+   "year": 2012,
+   "field": "Chemistry",
+   "laureates": [
+    "Robert J. Lefkowitz",
+    "Brian K. Kobilka"
+   ],
+   "discovery": [
+    "G-protein-coupled receptors"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2012-economic-sciences",
+   "year": 2012,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Alvin E. Roth",
+    "Lloyd S. Shapley"
+   ],
+   "discovery": [
+    "Stable allocations and market design"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2012-literature",
+   "year": 2012,
+   "field": "Literature",
+   "laureates": [
+    "Mo Yan"
+   ],
+   "discovery": [
+    "Red Sorghum"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2012-peace",
+   "year": 2012,
+   "field": "Peace",
+   "laureates": [
+    "European Union"
+   ],
+   "discovery": [
+    "Peace, democracy and human rights in Europe"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2012-physics",
+   "year": 2012,
+   "field": "Physics",
+   "laureates": [
+    "Serge Haroche",
+    "David J. Wineland"
+   ],
+   "discovery": [
+    "Measuring and manipulating individual quantum systems"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2012-physiology-or-medicine",
+   "year": 2012,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "John B. Gurdon",
+    "Shinya Yamanaka"
+   ],
+   "discovery": [
+    "Reprogramming mature cells to become pluripotent"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2013-chemistry",
+   "year": 2013,
+   "field": "Chemistry",
+   "laureates": [
+    "Martin Karplus",
+    "Michael Levitt",
+    "Arieh Warshel"
+   ],
+   "discovery": [
+    "Multiscale models for complex chemical systems"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2013-economic-sciences",
+   "year": 2013,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Eugene F. Fama",
+    "Lars Peter Hansen",
+    "Robert J. Shiller"
+   ],
+   "discovery": [
+    "Empirical analysis of asset prices"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2013-literature",
+   "year": 2013,
+   "field": "Literature",
+   "laureates": [
+    "Alice Munro"
+   ],
+   "discovery": [
+    "Master of the contemporary short story"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2013-peace",
+   "year": 2013,
+   "field": "Peace",
+   "laureates": [
+    "Organisation for the Prohibition of Chemical Weapons"
+   ],
+   "discovery": [
+    "Eliminating chemical weapons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2013-physics",
+   "year": 2013,
+   "field": "Physics",
+   "laureates": [
+    "François Englert",
+    "Peter Higgs"
+   ],
+   "discovery": [
+    "Mechanism giving mass to particles (Higgs boson)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2013-physiology-or-medicine",
+   "year": 2013,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "James E. Rothman",
+    "Randy W. Schekman",
+    "Thomas C. Südhof"
+   ],
+   "discovery": [
+    "Vesicle traffic in cells"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2014-chemistry",
+   "year": 2014,
+   "field": "Chemistry",
+   "laureates": [
+    "Eric Betzig",
+    "Stefan W. Hell",
+    "William E. Moerner"
+   ],
+   "discovery": [
+    "Super-resolved fluorescence microscopy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2014-economic-sciences",
+   "year": 2014,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Jean Tirole"
+   ],
+   "discovery": [
+    "Market power and regulation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2014-literature",
+   "year": 2014,
+   "field": "Literature",
+   "laureates": [
+    "Patrick Modiano"
+   ],
+   "discovery": [
+    "Memory and the Occupation (Missing Person)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2014-peace",
+   "year": 2014,
+   "field": "Peace",
+   "laureates": [
+    "Kailash Satyarthi",
+    "Malala Yousafzai"
+   ],
+   "discovery": [
+    "Struggle against child labour and for education"
+   ],
+   "nominees": [],
+   "trivia": "Malala Yousafzai was 17, the youngest Nobel laureate ever.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2014-physics",
+   "year": 2014,
+   "field": "Physics",
+   "laureates": [
+    "Isamu Akasaki",
+    "Hiroshi Amano",
+    "Shuji Nakamura"
+   ],
+   "discovery": [
+    "Efficient blue light-emitting diodes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2014-physiology-or-medicine",
+   "year": 2014,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "John O'Keefe",
+    "May-Britt Moser",
+    "Edvard I. Moser"
+   ],
+   "discovery": [
+    "Cells forming the brain's positioning system"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2015-chemistry",
+   "year": 2015,
+   "field": "Chemistry",
+   "laureates": [
+    "Tomas Lindahl",
+    "Paul Modrich",
+    "Aziz Sancar"
+   ],
+   "discovery": [
+    "Mechanisms of DNA repair"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2015-economic-sciences",
+   "year": 2015,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Angus Deaton"
+   ],
+   "discovery": [
+    "Consumption, poverty and welfare"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2015-literature",
+   "year": 2015,
+   "field": "Literature",
+   "laureates": [
+    "Svetlana Alexievich"
+   ],
+   "discovery": [
+    "Polyphonic oral histories (Voices from Chernobyl)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2015-peace",
+   "year": 2015,
+   "field": "Peace",
+   "laureates": [
+    "Tunisian National Dialogue Quartet"
+   ],
+   "discovery": [
+    "Pluralistic democracy after the Jasmine Revolution"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2015-physics",
+   "year": 2015,
+   "field": "Physics",
+   "laureates": [
+    "Takaaki Kajita",
+    "Arthur B. McDonald"
+   ],
+   "discovery": [
+    "Neutrino oscillations showing neutrinos have mass"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2015-physiology-or-medicine",
+   "year": 2015,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "William C. Campbell",
+    "Satoshi Ōmura",
+    "Tu Youyou"
+   ],
+   "discovery": [
+    "Therapy against roundworm parasites (avermectin)",
+    "Novel therapy against malaria (artemisinin)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2016-chemistry",
+   "year": 2016,
+   "field": "Chemistry",
+   "laureates": [
+    "Jean-Pierre Sauvage",
+    "Fraser Stoddart",
+    "Ben Feringa"
+   ],
+   "discovery": [
+    "Design and synthesis of molecular machines"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2016-economic-sciences",
+   "year": 2016,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Oliver Hart",
+    "Bengt Holmström"
+   ],
+   "discovery": [
+    "Contract theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2016-literature",
+   "year": 2016,
+   "field": "Literature",
+   "laureates": [
+    "Bob Dylan"
+   ],
+   "discovery": [
+    "New poetic expressions in American song"
+   ],
+   "nominees": [],
+   "trivia": "Bob Dylan was the first musician to receive the literature prize. He did not attend the ceremony.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2016-peace",
+   "year": 2016,
+   "field": "Peace",
+   "laureates": [
+    "Juan Manuel Santos"
+   ],
+   "discovery": [
+    "Ending Colombia's civil war"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2016-physics",
+   "year": 2016,
+   "field": "Physics",
+   "laureates": [
+    "David J. Thouless",
+    "F. Duncan M. Haldane",
+    "J. Michael Kosterlitz"
+   ],
+   "discovery": [
+    "Topological phase transitions and phases of matter"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2016-physiology-or-medicine",
+   "year": 2016,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Yoshinori Ohsumi"
+   ],
+   "discovery": [
+    "Mechanisms of autophagy"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2017-chemistry",
+   "year": 2017,
+   "field": "Chemistry",
+   "laureates": [
+    "Jacques Dubochet",
+    "Joachim Frank",
+    "Richard Henderson"
+   ],
+   "discovery": [
+    "Cryo-electron microscopy of biomolecules"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2017-economic-sciences",
+   "year": 2017,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Richard H. Thaler"
+   ],
+   "discovery": [
+    "Behavioural economics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2017-literature",
+   "year": 2017,
+   "field": "Literature",
+   "laureates": [
+    "Kazuo Ishiguro"
+   ],
+   "discovery": [
+    "The Remains of the Day"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2017-peace",
+   "year": 2017,
+   "field": "Peace",
+   "laureates": [
+    "International Campaign to Abolish Nuclear Weapons"
+   ],
+   "discovery": [
+    "Treaty prohibiting nuclear weapons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2017-physics",
+   "year": 2017,
+   "field": "Physics",
+   "laureates": [
+    "Rainer Weiss",
+    "Barry C. Barish",
+    "Kip S. Thorne"
+   ],
+   "discovery": [
+    "LIGO detector and observation of gravitational waves"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2017-physiology-or-medicine",
+   "year": 2017,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Jeffrey C. Hall",
+    "Michael Rosbash",
+    "Michael W. Young"
+   ],
+   "discovery": [
+    "Molecular mechanisms controlling the circadian rhythm"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2018-chemistry",
+   "year": 2018,
+   "field": "Chemistry",
+   "laureates": [
+    "Frances H. Arnold",
+    "George P. Smith",
+    "Gregory P. Winter"
+   ],
+   "discovery": [
+    "Directed evolution of enzymes",
+    "Phage display of peptides and antibodies"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2018-economic-sciences",
+   "year": 2018,
+   "field": "Economic Sciences",
+   "laureates": [
+    "William D. Nordhaus",
+    "Paul M. Romer"
+   ],
+   "discovery": [
+    "Climate change in macroeconomics",
+    "Technological innovation in growth theory"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2018-literature",
+   "year": 2018,
+   "field": "Literature",
+   "laureates": [
+    "Olga Tokarczuk"
+   ],
+   "discovery": [
+    "Flights and The Books of Jacob"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2018-peace",
+   "year": 2018,
+   "field": "Peace",
+   "laureates": [
+    "Denis Mukwege",
+    "Nadia Murad"
+   ],
+   "discovery": [
+    "Ending sexual violence as a weapon of war"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2018-physics",
+   "year": 2018,
+   "field": "Physics",
+   "laureates": [
+    "Arthur Ashkin",
+    "Gérard Mourou",
+    "Donna Strickland"
+   ],
+   "discovery": [
+    "Optical tweezers",
+    "High-intensity ultra-short laser pulses"
+   ],
+   "nominees": [],
+   "trivia": "Donna Strickland was the third woman to receive the physics prize.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2018-physiology-or-medicine",
+   "year": 2018,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "James P. Allison",
+    "Tasuku Honjo"
+   ],
+   "discovery": [
+    "Cancer therapy by inhibiting negative immune regulation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2019-chemistry",
+   "year": 2019,
+   "field": "Chemistry",
+   "laureates": [
+    "John B. Goodenough",
+    "M. Stanley Whittingham",
+    "Akira Yoshino"
+   ],
+   "discovery": [
+    "Lithium-ion batteries"
+   ],
+   "nominees": [],
+   "trivia": "John B. Goodenough was 97, the oldest Nobel laureate ever.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2019-economic-sciences",
+   "year": 2019,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Abhijit Banerjee",
+    "Esther Duflo",
+    "Michael Kremer"
+   ],
+   "discovery": [
+    "Experimental approach to alleviating global poverty"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2019-literature",
+   "year": 2019,
+   "field": "Literature",
+   "laureates": [
+    "Peter Handke"
+   ],
+   "discovery": [
+    "The Goalie's Anxiety at the Penalty Kick"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2019-peace",
+   "year": 2019,
+   "field": "Peace",
+   "laureates": [
+    "Abiy Ahmed"
+   ],
+   "discovery": [
+    "Peace with Eritrea"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2019-physics",
+   "year": 2019,
+   "field": "Physics",
+   "laureates": [
+    "James Peebles",
+    "Michel Mayor",
+    "Didier Queloz"
+   ],
+   "discovery": [
+    "Theoretical discoveries in physical cosmology",
+    "First exoplanet orbiting a Sun-like star"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2019-physiology-or-medicine",
+   "year": 2019,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "William Kaelin Jr.",
+    "Peter J. Ratcliffe",
+    "Gregg L. Semenza"
+   ],
+   "discovery": [
+    "How cells sense and adapt to oxygen availability"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2020-chemistry",
+   "year": 2020,
+   "field": "Chemistry",
+   "laureates": [
+    "Emmanuelle Charpentier",
+    "Jennifer Doudna"
+   ],
+   "discovery": [
+    "CRISPR/Cas9 genome editing"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2020-economic-sciences",
+   "year": 2020,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Paul R. Milgrom",
+    "Robert B. Wilson"
+   ],
+   "discovery": [
+    "Auction theory and new auction formats"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2020-literature",
+   "year": 2020,
+   "field": "Literature",
+   "laureates": [
+    "Louise Glück"
+   ],
+   "discovery": [
+    "American lyric poetry (The Wild Iris)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2020-peace",
+   "year": 2020,
+   "field": "Peace",
+   "laureates": [
+    "World Food Programme"
+   ],
+   "discovery": [
+    "Combating hunger in conflict areas"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2020-physics",
+   "year": 2020,
+   "field": "Physics",
+   "laureates": [
+    "Roger Penrose",
+    "Reinhard Genzel",
+    "Andrea Ghez"
+   ],
+   "discovery": [
+    "Black hole formation predicted by general relativity",
+    "Supermassive compact object at the Milky Way centre"
+   ],
+   "nominees": [],
+   "trivia": "Andrea Ghez was the fourth woman to receive the physics prize.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2020-physiology-or-medicine",
+   "year": 2020,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Harvey J. Alter",
+    "Michael Houghton",
+    "Charles M. Rice"
+   ],
+   "discovery": [
+    "Discovery of hepatitis C virus"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2021-chemistry",
+   "year": 2021,
+   "field": "Chemistry",
+   "laureates": [
+    "Benjamin List",
+    "David MacMillan"
+   ],
+   "discovery": [
+    "Asymmetric organocatalysis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2021-economic-sciences",
+   "year": 2021,
+   "field": "Economic Sciences",
+   "laureates": [
+    "David Card",
+    "Joshua D. Angrist",
+    "Guido W. Imbens"
+   ],
+   "discovery": [
+    "Empirical labour economics",
+    "Causal analysis with natural experiments"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2021-literature",
+   "year": 2021,
+   "field": "Literature",
+   "laureates": [
+    "Abdulrazak Gurnah"
+   ],
+   "discovery": [
+    "Novels of colonialism and refugees (Paradise)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2021-peace",
+   "year": 2021,
+   "field": "Peace",
+   "laureates": [
+    "Maria Ressa",
+    "Dmitry Muratov"
+   ],
+   "discovery": [
+    "Safeguarding freedom of expression"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2021-physics",
+   "year": 2021,
+   "field": "Physics",
+   "laureates": [
+    "Syukuro Manabe",
+    "Klaus Hasselmann",
+    "Giorgio Parisi"
+   ],
+   "discovery": [
+    "Physical modelling of Earth's climate and global warming",
+    "Disorder and fluctuations in complex physical systems"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2021-physiology-or-medicine",
+   "year": 2021,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "David Julius",
+    "Ardem Patapoutian"
+   ],
+   "discovery": [
+    "Receptors for temperature and touch"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2022-chemistry",
+   "year": 2022,
+   "field": "Chemistry",
+   "laureates": [
+    "Carolyn Bertozzi",
+    "Morten Meldal",
+    "K. Barry Sharpless"
+   ],
+   "discovery": [
+    "Click chemistry and bioorthogonal chemistry"
+   ],
+   "nominees": [],
+   "trivia": "Barry Sharpless's second chemistry prize, after 2001.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2022-economic-sciences",
+   "year": 2022,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Ben Bernanke",
+    "Douglas Diamond",
+    "Philip H. Dybvig"
+   ],
+   "discovery": [
+    "Banks and financial crises"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2022-literature",
+   "year": 2022,
+   "field": "Literature",
+   "laureates": [
+    "Annie Ernaux"
+   ],
+   "discovery": [
+    "Autobiographical works (The Years)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2022-peace",
+   "year": 2022,
+   "field": "Peace",
+   "laureates": [
+    "Ales Bialiatski",
+    "Memorial",
+    "Center for Civil Liberties"
+   ],
+   "discovery": [
+    "Human rights in Belarus, Russia and Ukraine"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2022-physics",
+   "year": 2022,
+   "field": "Physics",
+   "laureates": [
+    "Alain Aspect",
+    "John F. Clauser",
+    "Anton Zeilinger"
+   ],
+   "discovery": [
+    "Experiments with entangled photons and Bell inequality violation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2022-physiology-or-medicine",
+   "year": 2022,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Svante Pääbo"
+   ],
+   "discovery": [
+    "Genomes of extinct hominins and human evolution"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2023-chemistry",
+   "year": 2023,
+   "field": "Chemistry",
+   "laureates": [
+    "Moungi Bawendi",
+    "Louis Brus",
+    "Alexei Ekimov"
+   ],
+   "discovery": [
+    "Discovery and synthesis of quantum dots"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2023-economic-sciences",
+   "year": 2023,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Claudia Goldin"
+   ],
+   "discovery": [
+    "Women's labour market outcomes"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2023-literature",
+   "year": 2023,
+   "field": "Literature",
+   "laureates": [
+    "Jon Fosse"
+   ],
+   "discovery": [
+    "Norwegian plays and the Septology"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2023-peace",
+   "year": 2023,
+   "field": "Peace",
+   "laureates": [
+    "Narges Mohammadi"
+   ],
+   "discovery": [
+    "Fight against oppression of women in Iran"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2023-physics",
+   "year": 2023,
+   "field": "Physics",
+   "laureates": [
+    "Pierre Agostini",
+    "Ferenc Krausz",
+    "Anne L'Huillier"
+   ],
+   "discovery": [
+    "Attosecond light pulses for electron dynamics"
+   ],
+   "nominees": [],
+   "trivia": "Anne L'Huillier was the fifth woman to receive the physics prize.",
+   "figures": []
+  },
+  {
+   "id": "nobel-2023-physiology-or-medicine",
+   "year": 2023,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Katalin Karikó",
+    "Drew Weissman"
+   ],
+   "discovery": [
+    "Nucleoside modifications enabling mRNA vaccines"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2024-chemistry",
+   "year": 2024,
+   "field": "Chemistry",
+   "laureates": [
+    "David Baker",
+    "Demis Hassabis",
+    "John Jumper"
+   ],
+   "discovery": [
+    "Computational protein design",
+    "Protein structure prediction (AlphaFold)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2024-economic-sciences",
+   "year": 2024,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Daron Acemoglu",
+    "Simon Johnson",
+    "James A. Robinson"
+   ],
+   "discovery": [
+    "How institutions form and affect prosperity"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2024-literature",
+   "year": 2024,
+   "field": "Literature",
+   "laureates": [
+    "Han Kang"
+   ],
+   "discovery": [
+    "The Vegetarian"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2024-peace",
+   "year": 2024,
+   "field": "Peace",
+   "laureates": [
+    "Nihon Hidankyo"
+   ],
+   "discovery": [
+    "Atomic bomb survivors' campaign against nuclear weapons"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2024-physics",
+   "year": 2024,
+   "field": "Physics",
+   "laureates": [
+    "John J. Hopfield",
+    "Geoffrey Hinton"
+   ],
+   "discovery": [
+    "Foundations of machine learning with artificial neural networks"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2024-physiology-or-medicine",
+   "year": 2024,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Victor Ambros",
+    "Gary Ruvkun"
+   ],
+   "discovery": [
+    "Discovery of microRNA"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2025-chemistry",
+   "year": 2025,
+   "field": "Chemistry",
+   "laureates": [
+    "Susumu Kitagawa",
+    "Richard Robson",
+    "Omar M. Yaghi"
+   ],
+   "discovery": [
+    "Metal–organic frameworks"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2025-economic-sciences",
+   "year": 2025,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Joel Mokyr",
+    "Philippe Aghion",
+    "Peter Howitt"
+   ],
+   "discovery": [
+    "Innovation-driven economic growth"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2025-literature",
+   "year": 2025,
+   "field": "Literature",
+   "laureates": [
+    "László Krasznahorkai"
+   ],
+   "discovery": [
+    "Satantango"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2025-peace",
+   "year": 2025,
+   "field": "Peace",
+   "laureates": [
+    "María Corina Machado"
+   ],
+   "discovery": [
+    "Democratic rights in Venezuela"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2025-physics",
+   "year": 2025,
+   "field": "Physics",
+   "laureates": [
+    "John Clarke",
+    "Michel H. Devoret",
+    "John M. Martinis"
+   ],
+   "discovery": [
+    "Macroscopic quantum tunnelling and energy quantisation in an electric circuit"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2025-physiology-or-medicine",
+   "year": 2025,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Mary E. Brunkow",
+    "Fred Ramsdell",
+    "Shimon Sakaguchi"
+   ],
+   "discovery": [
+    "Peripheral immune tolerance (regulatory T cells)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2026-chemistry",
+   "year": 2026,
+   "field": "Chemistry",
+   "laureates": [
+    "Henri B. Kagan",
+    "Kenso Soai"
+   ],
+   "discovery": [
+    "Non-linear effects and autocatalysis in asymmetric synthesis"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2026-economic-sciences",
+   "year": 2026,
+   "field": "Economic Sciences",
+   "laureates": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "discovery": [
+    "Microeconomic foundations of macroeconomic stabilisation"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2026-literature",
+   "year": 2026,
+   "field": "Literature",
+   "laureates": [
+    "Anne Carson"
+   ],
+   "discovery": [
+    "Poetry in dialogue with the classics (Autobiography of Red)"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2026-peace",
+   "year": 2026,
+   "field": "Peace",
+   "laureates": [
+    "Navi Pillay"
+   ],
+   "discovery": [
+    "Peace and international law"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2026-physics",
+   "year": 2026,
+   "field": "Physics",
+   "laureates": [
+    "Francis Halzen"
+   ],
+   "discovery": [
+    "IceCube observatory and high-energy astrophysical neutrinos"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  },
+  {
+   "id": "nobel-2026-physiology-or-medicine",
+   "year": 2026,
+   "field": "Physiology or Medicine",
+   "laureates": [
+    "Karl Deisseroth",
+    "Peter Hegemann",
+    "Georg Nagel"
+   ],
+   "discovery": [
+    "Light-gated ion channels and optogenetics"
+   ],
+   "nominees": [],
+   "trivia": "",
+   "figures": []
+  }
  ]
 }
