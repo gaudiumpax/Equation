@@ -30803,6 +30803,1548 @@
    "text": "First image of a black hole's shadow"
   },
   {
+   "id": "tl-076",
+   "type": "event",
+   "year": -350,
+   "text": "Aristotle's Physics describes motion and natural places"
+  },
+  {
+   "id": "tl-077",
+   "type": "event",
+   "year": -300,
+   "text": "Euclid's Optics treats light as straight rays"
+  },
+  {
+   "id": "tl-078",
+   "type": "event",
+   "year": -270,
+   "text": "Aristarchus proposes that the Earth orbits the Sun"
+  },
+  {
+   "id": "tl-079",
+   "type": "event",
+   "year": -250,
+   "text": "Archimedes discovers the principle of buoyancy"
+  },
+  {
+   "id": "tl-080",
+   "type": "event",
+   "year": -240,
+   "text": "Eratosthenes measures the circumference of the Earth"
+  },
+  {
+   "id": "tl-081",
+   "type": "event",
+   "year": -130,
+   "text": "Hipparchus discovers the precession of the equinoxes"
+  },
+  {
+   "id": "tl-082",
+   "type": "event",
+   "year": 150,
+   "text": "Ptolemy's Almagest sets out the geocentric model"
+  },
+  {
+   "id": "tl-083",
+   "type": "event",
+   "year": 1021,
+   "text": "Ibn al-Haytham completes his Book of Optics"
+  },
+  {
+   "id": "tl-084",
+   "type": "event",
+   "year": 1088,
+   "text": "Shen Kuo describes the magnetic compass"
+  },
+  {
+   "id": "tl-085",
+   "type": "event",
+   "year": 1269,
+   "text": "Peregrinus describes the poles of a magnet"
+  },
+  {
+   "id": "tl-086",
+   "type": "event",
+   "year": 1543,
+   "text": "Copernicus publishes De revolutionibus"
+  },
+  {
+   "id": "tl-087",
+   "type": "event",
+   "year": 1572,
+   "text": "Tycho Brahe observes a new star (a supernova)"
+  },
+  {
+   "id": "tl-088",
+   "type": "event",
+   "year": 1586,
+   "text": "Stevin shows that heavy and light bodies fall together"
+  },
+  {
+   "id": "tl-089",
+   "type": "event",
+   "year": 1600,
+   "text": "Gilbert's De Magnete: the Earth is a giant magnet"
+  },
+  {
+   "id": "tl-090",
+   "type": "event",
+   "year": 1608,
+   "text": "Lippershey applies for a patent on the telescope"
+  },
+  {
+   "id": "tl-091",
+   "type": "event",
+   "year": 1609,
+   "text": "Galileo builds his first telescope"
+  },
+  {
+   "id": "tl-092",
+   "type": "event",
+   "year": 1619,
+   "text": "Kepler's third law of planetary motion"
+  },
+  {
+   "id": "tl-093",
+   "type": "event",
+   "year": 1621,
+   "text": "Snell's law of refraction"
+  },
+  {
+   "id": "tl-094",
+   "type": "event",
+   "year": 1637,
+   "text": "Descartes publishes La Dioptrique"
+  },
+  {
+   "id": "tl-095",
+   "type": "event",
+   "year": 1638,
+   "text": "Galileo's Two New Sciences"
+  },
+  {
+   "id": "tl-096",
+   "type": "event",
+   "year": 1648,
+   "text": "Pascal's Puy de Dôme experiment: air pressure falls with height"
+  },
+  {
+   "id": "tl-097",
+   "type": "event",
+   "year": 1654,
+   "text": "Guericke's Magdeburg hemispheres show the force of a vacuum"
+  },
+  {
+   "id": "tl-098",
+   "type": "event",
+   "year": 1657,
+   "text": "Huygens patents the pendulum clock"
+  },
+  {
+   "id": "tl-099",
+   "type": "event",
+   "year": 1660,
+   "text": "Boyle's air pump experiments"
+  },
+  {
+   "id": "tl-100",
+   "type": "event",
+   "year": 1665,
+   "text": "Grimaldi describes the diffraction of light"
+  },
+  {
+   "id": "tl-101",
+   "type": "event",
+   "year": 1665,
+   "text": "Hooke publishes Micrographia"
+  },
+  {
+   "id": "tl-102",
+   "type": "event",
+   "year": 1666,
+   "text": "Newton splits white light with a prism"
+  },
+  {
+   "id": "tl-103",
+   "type": "event",
+   "year": 1668,
+   "text": "Newton builds the first reflecting telescope"
+  },
+  {
+   "id": "tl-104",
+   "type": "event",
+   "year": 1669,
+   "text": "Bartholin discovers double refraction in calcite"
+  },
+  {
+   "id": "tl-105",
+   "type": "event",
+   "year": 1673,
+   "text": "Huygens's Horologium Oscillatorium on pendulums and centrifugal force"
+  },
+  {
+   "id": "tl-106",
+   "type": "event",
+   "year": 1678,
+   "text": "Hooke publishes his law of elasticity"
+  },
+  {
+   "id": "tl-107",
+   "type": "event",
+   "year": 1704,
+   "text": "Newton publishes Opticks"
+  },
+  {
+   "id": "tl-108",
+   "type": "event",
+   "year": 1714,
+   "text": "Fahrenheit makes the mercury thermometer"
+  },
+  {
+   "id": "tl-109",
+   "type": "event",
+   "year": 1729,
+   "text": "Gray shows that electricity can be conducted"
+  },
+  {
+   "id": "tl-110",
+   "type": "event",
+   "year": 1733,
+   "text": "Du Fay identifies two kinds of electric charge"
+  },
+  {
+   "id": "tl-111",
+   "type": "event",
+   "year": 1742,
+   "text": "Celsius proposes his temperature scale"
+  },
+  {
+   "id": "tl-112",
+   "type": "event",
+   "year": 1744,
+   "text": "Maupertuis states the principle of least action"
+  },
+  {
+   "id": "tl-113",
+   "type": "event",
+   "year": 1745,
+   "text": "Invention of the Leyden jar"
+  },
+  {
+   "id": "tl-114",
+   "type": "event",
+   "year": 1755,
+   "text": "Kant proposes the nebular hypothesis"
+  },
+  {
+   "id": "tl-115",
+   "type": "event",
+   "year": 1758,
+   "text": "Halley's comet returns as predicted"
+  },
+  {
+   "id": "tl-116",
+   "type": "event",
+   "year": 1761,
+   "text": "Black discovers latent heat"
+  },
+  {
+   "id": "tl-117",
+   "type": "event",
+   "year": 1774,
+   "text": "Maskelyne's Schiehallion experiment weighs the Earth"
+  },
+  {
+   "id": "tl-118",
+   "type": "event",
+   "year": 1781,
+   "text": "Herschel discovers Uranus"
+  },
+  {
+   "id": "tl-119",
+   "type": "event",
+   "year": 1783,
+   "text": "Michell proposes dark stars that trap light"
+  },
+  {
+   "id": "tl-120",
+   "type": "event",
+   "year": 1787,
+   "text": "Charles's law of gas expansion"
+  },
+  {
+   "id": "tl-121",
+   "type": "event",
+   "year": 1788,
+   "text": "Lagrange publishes Mécanique analytique"
+  },
+  {
+   "id": "tl-122",
+   "type": "event",
+   "year": 1791,
+   "text": "Galvani reports animal electricity"
+  },
+  {
+   "id": "tl-123",
+   "type": "event",
+   "year": 1798,
+   "text": "Rumford shows heat comes from motion, not caloric"
+  },
+  {
+   "id": "tl-124",
+   "type": "event",
+   "year": 1800,
+   "text": "Herschel discovers infrared radiation"
+  },
+  {
+   "id": "tl-125",
+   "type": "event",
+   "year": 1801,
+   "text": "Ritter discovers ultraviolet radiation"
+  },
+  {
+   "id": "tl-126",
+   "type": "event",
+   "year": 1803,
+   "text": "Dalton's atomic theory"
+  },
+  {
+   "id": "tl-127",
+   "type": "event",
+   "year": 1808,
+   "text": "Malus discovers polarization of light by reflection"
+  },
+  {
+   "id": "tl-128",
+   "type": "event",
+   "year": 1811,
+   "text": "Avogadro's hypothesis on gas molecules"
+  },
+  {
+   "id": "tl-129",
+   "type": "event",
+   "year": 1818,
+   "text": "Fresnel's prize-winning theory of diffraction"
+  },
+  {
+   "id": "tl-130",
+   "type": "event",
+   "year": 1819,
+   "text": "Dulong–Petit law of heat capacities"
+  },
+  {
+   "id": "tl-131",
+   "type": "event",
+   "year": 1820,
+   "text": "Ampère's law of force between currents"
+  },
+  {
+   "id": "tl-132",
+   "type": "event",
+   "year": 1820,
+   "text": "Biot–Savart law"
+  },
+  {
+   "id": "tl-133",
+   "type": "event",
+   "year": 1821,
+   "text": "Faraday's electromagnetic rotation, the first electric motor"
+  },
+  {
+   "id": "tl-134",
+   "type": "event",
+   "year": 1821,
+   "text": "Seebeck discovers the thermoelectric effect"
+  },
+  {
+   "id": "tl-135",
+   "type": "event",
+   "year": 1822,
+   "text": "Fourier's Analytical Theory of Heat"
+  },
+  {
+   "id": "tl-136",
+   "type": "event",
+   "year": 1825,
+   "text": "Sturgeon builds the first electromagnet"
+  },
+  {
+   "id": "tl-137",
+   "type": "event",
+   "year": 1827,
+   "text": "Brown observes the jittering motion of pollen particles"
+  },
+  {
+   "id": "tl-138",
+   "type": "event",
+   "year": 1832,
+   "text": "Henry discovers self-inductance"
+  },
+  {
+   "id": "tl-139",
+   "type": "event",
+   "year": 1833,
+   "text": "Faraday's laws of electrolysis"
+  },
+  {
+   "id": "tl-140",
+   "type": "event",
+   "year": 1834,
+   "text": "Lenz's law of induced currents"
+  },
+  {
+   "id": "tl-141",
+   "type": "event",
+   "year": 1834,
+   "text": "Peltier effect"
+  },
+  {
+   "id": "tl-142",
+   "type": "event",
+   "year": 1834,
+   "text": "Hamilton reformulates mechanics"
+  },
+  {
+   "id": "tl-143",
+   "type": "event",
+   "year": 1835,
+   "text": "Coriolis describes the Coriolis effect"
+  },
+  {
+   "id": "tl-144",
+   "type": "event",
+   "year": 1838,
+   "text": "Bessel measures the first stellar parallax"
+  },
+  {
+   "id": "tl-145",
+   "type": "event",
+   "year": 1839,
+   "text": "Becquerel discovers the photovoltaic effect"
+  },
+  {
+   "id": "tl-146",
+   "type": "event",
+   "year": 1841,
+   "text": "Joule's law of electrical heating"
+  },
+  {
+   "id": "tl-147",
+   "type": "event",
+   "year": 1842,
+   "text": "Mayer states the conservation of energy"
+  },
+  {
+   "id": "tl-148",
+   "type": "event",
+   "year": 1843,
+   "text": "Joule measures the mechanical equivalent of heat"
+  },
+  {
+   "id": "tl-149",
+   "type": "event",
+   "year": 1845,
+   "text": "Faraday effect: magnetism rotates polarized light"
+  },
+  {
+   "id": "tl-150",
+   "type": "event",
+   "year": 1846,
+   "text": "Neptune found where Le Verrier predicted"
+  },
+  {
+   "id": "tl-151",
+   "type": "event",
+   "year": 1847,
+   "text": "Helmholtz's essay on the conservation of force"
+  },
+  {
+   "id": "tl-152",
+   "type": "event",
+   "year": 1848,
+   "text": "Kelvin proposes an absolute temperature scale"
+  },
+  {
+   "id": "tl-153",
+   "type": "event",
+   "year": 1849,
+   "text": "Fizeau measures the speed of light on Earth"
+  },
+  {
+   "id": "tl-154",
+   "type": "event",
+   "year": 1850,
+   "text": "Foucault shows light travels slower in water than in air"
+  },
+  {
+   "id": "tl-155",
+   "type": "event",
+   "year": 1851,
+   "text": "Stokes' law of drag on a sphere"
+  },
+  {
+   "id": "tl-156",
+   "type": "event",
+   "year": 1852,
+   "text": "Joule–Thomson effect"
+  },
+  {
+   "id": "tl-157",
+   "type": "event",
+   "year": 1857,
+   "text": "Clausius's kinetic theory of gases"
+  },
+  {
+   "id": "tl-158",
+   "type": "event",
+   "year": 1860,
+   "text": "Maxwell's distribution of molecular speeds"
+  },
+  {
+   "id": "tl-159",
+   "type": "event",
+   "year": 1860,
+   "text": "Kirchhoff introduces the idea of a blackbody"
+  },
+  {
+   "id": "tl-160",
+   "type": "event",
+   "year": 1865,
+   "text": "Clausius coins the word entropy"
+  },
+  {
+   "id": "tl-161",
+   "type": "event",
+   "year": 1867,
+   "text": "Maxwell's demon thought experiment"
+  },
+  {
+   "id": "tl-162",
+   "type": "event",
+   "year": 1868,
+   "text": "Helium discovered in the solar spectrum"
+  },
+  {
+   "id": "tl-163",
+   "type": "event",
+   "year": 1869,
+   "text": "Hittorf studies cathode rays"
+  },
+  {
+   "id": "tl-164",
+   "type": "event",
+   "year": 1873,
+   "text": "Maxwell's Treatise on Electricity and Magnetism"
+  },
+  {
+   "id": "tl-165",
+   "type": "event",
+   "year": 1873,
+   "text": "Van der Waals equation of state"
+  },
+  {
+   "id": "tl-166",
+   "type": "event",
+   "year": 1874,
+   "text": "Stoney estimates the charge of the electron"
+  },
+  {
+   "id": "tl-167",
+   "type": "event",
+   "year": 1876,
+   "text": "Bell patents the telephone"
+  },
+  {
+   "id": "tl-168",
+   "type": "event",
+   "year": 1879,
+   "text": "Stefan's law of radiation"
+  },
+  {
+   "id": "tl-169",
+   "type": "event",
+   "year": 1879,
+   "text": "Hall effect"
+  },
+  {
+   "id": "tl-170",
+   "type": "event",
+   "year": 1880,
+   "text": "Pierre and Jacques Curie discover piezoelectricity"
+  },
+  {
+   "id": "tl-171",
+   "type": "event",
+   "year": 1881,
+   "text": "Michelson's first interferometer experiment"
+  },
+  {
+   "id": "tl-172",
+   "type": "event",
+   "year": 1883,
+   "text": "Edison effect: thermionic emission"
+  },
+  {
+   "id": "tl-173",
+   "type": "event",
+   "year": 1884,
+   "text": "Boltzmann derives the Stefan–Boltzmann law"
+  },
+  {
+   "id": "tl-174",
+   "type": "event",
+   "year": 1884,
+   "text": "Poynting vector for energy flow"
+  },
+  {
+   "id": "tl-175",
+   "type": "event",
+   "year": 1885,
+   "text": "Balmer's formula for hydrogen lines"
+  },
+  {
+   "id": "tl-176",
+   "type": "event",
+   "year": 1886,
+   "text": "Goldstein discovers canal rays"
+  },
+  {
+   "id": "tl-177",
+   "type": "event",
+   "year": 1887,
+   "text": "Hertz observes the photoelectric effect"
+  },
+  {
+   "id": "tl-178",
+   "type": "event",
+   "year": 1888,
+   "text": "Hertz demonstrates electromagnetic waves"
+  },
+  {
+   "id": "tl-179",
+   "type": "event",
+   "year": 1888,
+   "text": "Rydberg formula"
+  },
+  {
+   "id": "tl-180",
+   "type": "event",
+   "year": 1889,
+   "text": "FitzGerald proposes length contraction"
+  },
+  {
+   "id": "tl-181",
+   "type": "event",
+   "year": 1893,
+   "text": "Wien's displacement law"
+  },
+  {
+   "id": "tl-182",
+   "type": "event",
+   "year": 1894,
+   "text": "Rayleigh and Ramsay discover argon"
+  },
+  {
+   "id": "tl-183",
+   "type": "event",
+   "year": 1895,
+   "text": "Lorentz force law"
+  },
+  {
+   "id": "tl-184",
+   "type": "event",
+   "year": 1896,
+   "text": "Zeeman effect"
+  },
+  {
+   "id": "tl-185",
+   "type": "event",
+   "year": 1898,
+   "text": "Marie and Pierre Curie discover polonium and radium"
+  },
+  {
+   "id": "tl-186",
+   "type": "event",
+   "year": 1899,
+   "text": "Rutherford identifies alpha and beta rays"
+  },
+  {
+   "id": "tl-187",
+   "type": "event",
+   "year": 1900,
+   "text": "Villard discovers gamma rays"
+  },
+  {
+   "id": "tl-188",
+   "type": "event",
+   "year": 1900,
+   "text": "Drude model of electrical conduction in metals"
+  },
+  {
+   "id": "tl-189",
+   "type": "event",
+   "year": 1901,
+   "text": "Marconi sends radio signals across the Atlantic"
+  },
+  {
+   "id": "tl-190",
+   "type": "event",
+   "year": 1902,
+   "text": "Lenard finds electron energy depends on light frequency"
+  },
+  {
+   "id": "tl-191",
+   "type": "event",
+   "year": 1902,
+   "text": "Rutherford and Soddy explain radioactive transmutation"
+  },
+  {
+   "id": "tl-192",
+   "type": "event",
+   "year": 1902,
+   "text": "Kennelly and Heaviside propose an ionized upper layer"
+  },
+  {
+   "id": "tl-193",
+   "type": "event",
+   "year": 1904,
+   "text": "Thomson's plum pudding model of the atom"
+  },
+  {
+   "id": "tl-194",
+   "type": "event",
+   "year": 1904,
+   "text": "Lorentz transformations"
+  },
+  {
+   "id": "tl-195",
+   "type": "event",
+   "year": 1904,
+   "text": "Prandtl's boundary layer theory"
+  },
+  {
+   "id": "tl-196",
+   "type": "event",
+   "year": 1905,
+   "text": "Einstein explains Brownian motion"
+  },
+  {
+   "id": "tl-197",
+   "type": "event",
+   "year": 1905,
+   "text": "Einstein's E = mc²"
+  },
+  {
+   "id": "tl-198",
+   "type": "event",
+   "year": 1906,
+   "text": "Nernst heat theorem (third law of thermodynamics)"
+  },
+  {
+   "id": "tl-199",
+   "type": "event",
+   "year": 1907,
+   "text": "Einstein's equivalence principle"
+  },
+  {
+   "id": "tl-200",
+   "type": "event",
+   "year": 1908,
+   "text": "Kamerlingh Onnes liquefies helium"
+  },
+  {
+   "id": "tl-201",
+   "type": "event",
+   "year": 1908,
+   "text": "Minkowski introduces spacetime"
+  },
+  {
+   "id": "tl-202",
+   "type": "event",
+   "year": 1908,
+   "text": "Geiger and Rutherford build a particle counter"
+  },
+  {
+   "id": "tl-203",
+   "type": "event",
+   "year": 1909,
+   "text": "Millikan's oil drop experiment begins"
+  },
+  {
+   "id": "tl-204",
+   "type": "event",
+   "year": 1909,
+   "text": "Geiger–Marsden gold foil experiment"
+  },
+  {
+   "id": "tl-205",
+   "type": "event",
+   "year": 1911,
+   "text": "Wilson's cloud chamber shows particle tracks"
+  },
+  {
+   "id": "tl-206",
+   "type": "event",
+   "year": 1911,
+   "text": "Kamerlingh Onnes discovers superconductivity"
+  },
+  {
+   "id": "tl-207",
+   "type": "event",
+   "year": 1912,
+   "text": "Von Laue's X-ray diffraction by crystals"
+  },
+  {
+   "id": "tl-208",
+   "type": "event",
+   "year": 1912,
+   "text": "Leavitt's period–luminosity relation for Cepheids"
+  },
+  {
+   "id": "tl-209",
+   "type": "event",
+   "year": 1913,
+   "text": "Bragg's law of X-ray reflection"
+  },
+  {
+   "id": "tl-210",
+   "type": "event",
+   "year": 1913,
+   "text": "Moseley's law and atomic numbers"
+  },
+  {
+   "id": "tl-211",
+   "type": "event",
+   "year": 1913,
+   "text": "Stark effect"
+  },
+  {
+   "id": "tl-212",
+   "type": "event",
+   "year": 1913,
+   "text": "Thomson finds two isotopes of neon"
+  },
+  {
+   "id": "tl-213",
+   "type": "event",
+   "year": 1914,
+   "text": "Franck–Hertz experiment"
+  },
+  {
+   "id": "tl-214",
+   "type": "event",
+   "year": 1914,
+   "text": "Chadwick shows the beta spectrum is continuous"
+  },
+  {
+   "id": "tl-215",
+   "type": "event",
+   "year": 1916,
+   "text": "Schwarzschild's black hole solution"
+  },
+  {
+   "id": "tl-216",
+   "type": "event",
+   "year": 1916,
+   "text": "Einstein predicts gravitational waves"
+  },
+  {
+   "id": "tl-217",
+   "type": "event",
+   "year": 1917,
+   "text": "Einstein introduces stimulated emission"
+  },
+  {
+   "id": "tl-218",
+   "type": "event",
+   "year": 1917,
+   "text": "Einstein adds the cosmological constant"
+  },
+  {
+   "id": "tl-219",
+   "type": "event",
+   "year": 1918,
+   "text": "Noether's theorem links symmetries and conservation laws"
+  },
+  {
+   "id": "tl-220",
+   "type": "event",
+   "year": 1919,
+   "text": "Rutherford splits the nucleus and finds the proton"
+  },
+  {
+   "id": "tl-221",
+   "type": "event",
+   "year": 1919,
+   "text": "Aston builds the mass spectrograph"
+  },
+  {
+   "id": "tl-222",
+   "type": "event",
+   "year": 1920,
+   "text": "Shapley–Curtis debate on the size of the universe"
+  },
+  {
+   "id": "tl-223",
+   "type": "event",
+   "year": 1920,
+   "text": "Eddington proposes that stars shine by fusion"
+  },
+  {
+   "id": "tl-224",
+   "type": "event",
+   "year": 1922,
+   "text": "Friedmann's equations for an expanding universe"
+  },
+  {
+   "id": "tl-225",
+   "type": "event",
+   "year": 1924,
+   "text": "Bose–Einstein statistics"
+  },
+  {
+   "id": "tl-226",
+   "type": "event",
+   "year": 1924,
+   "text": "Hubble shows Andromeda is a distant galaxy"
+  },
+  {
+   "id": "tl-227",
+   "type": "event",
+   "year": 1925,
+   "text": "Uhlenbeck and Goudsmit propose electron spin"
+  },
+  {
+   "id": "tl-228",
+   "type": "event",
+   "year": 1925,
+   "text": "Heisenberg's matrix mechanics"
+  },
+  {
+   "id": "tl-229",
+   "type": "event",
+   "year": 1925,
+   "text": "Payne shows stars are mostly hydrogen"
+  },
+  {
+   "id": "tl-230",
+   "type": "event",
+   "year": 1926,
+   "text": "Born's probability interpretation of the wavefunction"
+  },
+  {
+   "id": "tl-231",
+   "type": "event",
+   "year": 1926,
+   "text": "Fermi–Dirac statistics"
+  },
+  {
+   "id": "tl-232",
+   "type": "event",
+   "year": 1926,
+   "text": "Goddard launches the first liquid-fuel rocket"
+  },
+  {
+   "id": "tl-233",
+   "type": "event",
+   "year": 1927,
+   "text": "Davisson–Germer experiment: electrons diffract"
+  },
+  {
+   "id": "tl-234",
+   "type": "event",
+   "year": 1927,
+   "text": "Lemaître proposes an expanding universe"
+  },
+  {
+   "id": "tl-235",
+   "type": "event",
+   "year": 1928,
+   "text": "Gamow explains alpha decay by tunnelling"
+  },
+  {
+   "id": "tl-236",
+   "type": "event",
+   "year": 1928,
+   "text": "Raman effect"
+  },
+  {
+   "id": "tl-237",
+   "type": "event",
+   "year": 1929,
+   "text": "Van de Graaff builds his electrostatic generator"
+  },
+  {
+   "id": "tl-238",
+   "type": "event",
+   "year": 1930,
+   "text": "Chandrasekhar limit for white dwarfs"
+  },
+  {
+   "id": "tl-239",
+   "type": "event",
+   "year": 1930,
+   "text": "Tombaugh discovers Pluto"
+  },
+  {
+   "id": "tl-240",
+   "type": "event",
+   "year": 1931,
+   "text": "Dirac predicts antimatter"
+  },
+  {
+   "id": "tl-241",
+   "type": "event",
+   "year": 1931,
+   "text": "Lawrence's first working cyclotron"
+  },
+  {
+   "id": "tl-242",
+   "type": "event",
+   "year": 1931,
+   "text": "Ruska builds the first electron microscope"
+  },
+  {
+   "id": "tl-243",
+   "type": "event",
+   "year": 1932,
+   "text": "Anderson discovers the positron"
+  },
+  {
+   "id": "tl-244",
+   "type": "event",
+   "year": 1932,
+   "text": "Cockcroft and Walton split the atom with an accelerator"
+  },
+  {
+   "id": "tl-245",
+   "type": "event",
+   "year": 1932,
+   "text": "Jansky detects radio waves from the Milky Way"
+  },
+  {
+   "id": "tl-246",
+   "type": "event",
+   "year": 1933,
+   "text": "Meissner effect: superconductors expel magnetic fields"
+  },
+  {
+   "id": "tl-247",
+   "type": "event",
+   "year": 1934,
+   "text": "Fermi's theory of beta decay"
+  },
+  {
+   "id": "tl-248",
+   "type": "event",
+   "year": 1934,
+   "text": "Joliot-Curies create artificial radioactivity"
+  },
+  {
+   "id": "tl-249",
+   "type": "event",
+   "year": 1934,
+   "text": "Baade and Zwicky propose neutron stars"
+  },
+  {
+   "id": "tl-250",
+   "type": "event",
+   "year": 1935,
+   "text": "Yukawa predicts the meson"
+  },
+  {
+   "id": "tl-251",
+   "type": "event",
+   "year": 1935,
+   "text": "Einstein–Podolsky–Rosen paradox"
+  },
+  {
+   "id": "tl-252",
+   "type": "event",
+   "year": 1935,
+   "text": "Schrödinger's cat thought experiment"
+  },
+  {
+   "id": "tl-253",
+   "type": "event",
+   "year": 1937,
+   "text": "Majorana proposes particles that are their own antiparticles"
+  },
+  {
+   "id": "tl-254",
+   "type": "event",
+   "year": 1939,
+   "text": "Meitner and Frisch explain nuclear fission"
+  },
+  {
+   "id": "tl-255",
+   "type": "event",
+   "year": 1939,
+   "text": "Bethe explains how the Sun burns hydrogen"
+  },
+  {
+   "id": "tl-256",
+   "type": "event",
+   "year": 1939,
+   "text": "Oppenheimer and Snyder describe gravitational collapse"
+  },
+  {
+   "id": "tl-257",
+   "type": "event",
+   "year": 1940,
+   "text": "Frisch–Peierls memorandum on the atomic bomb"
+  },
+  {
+   "id": "tl-258",
+   "type": "event",
+   "year": 1940,
+   "text": "McMillan and Abelson discover neptunium"
+  },
+  {
+   "id": "tl-259",
+   "type": "event",
+   "year": 1945,
+   "text": "Trinity, the first nuclear explosion"
+  },
+  {
+   "id": "tl-260",
+   "type": "event",
+   "year": 1946,
+   "text": "Bloch and Purcell discover nuclear magnetic resonance"
+  },
+  {
+   "id": "tl-261",
+   "type": "event",
+   "year": 1947,
+   "text": "Lamb shift in hydrogen"
+  },
+  {
+   "id": "tl-262",
+   "type": "event",
+   "year": 1947,
+   "text": "Discovery of the pion"
+  },
+  {
+   "id": "tl-263",
+   "type": "event",
+   "year": 1947,
+   "text": "Rochester and Butler discover strange particles (kaons)"
+  },
+  {
+   "id": "tl-264",
+   "type": "event",
+   "year": 1948,
+   "text": "Feynman, Schwinger and Tomonaga complete quantum electrodynamics"
+  },
+  {
+   "id": "tl-265",
+   "type": "event",
+   "year": 1948,
+   "text": "Casimir predicts the Casimir effect"
+  },
+  {
+   "id": "tl-266",
+   "type": "event",
+   "year": 1948,
+   "text": "Shannon's mathematical theory of information"
+  },
+  {
+   "id": "tl-267",
+   "type": "event",
+   "year": 1949,
+   "text": "Nuclear shell model of Goeppert Mayer and Jensen"
+  },
+  {
+   "id": "tl-268",
+   "type": "event",
+   "year": 1949,
+   "text": "Fermi's mechanism for accelerating cosmic rays"
+  },
+  {
+   "id": "tl-269",
+   "type": "event",
+   "year": 1950,
+   "text": "Oort proposes a distant cloud of comets"
+  },
+  {
+   "id": "tl-270",
+   "type": "event",
+   "year": 1951,
+   "text": "Detection of the 21 cm hydrogen line"
+  },
+  {
+   "id": "tl-271",
+   "type": "event",
+   "year": 1952,
+   "text": "Ivy Mike, the first hydrogen bomb"
+  },
+  {
+   "id": "tl-272",
+   "type": "event",
+   "year": 1954,
+   "text": "Yang–Mills gauge theory"
+  },
+  {
+   "id": "tl-273",
+   "type": "event",
+   "year": 1954,
+   "text": "CERN is founded"
+  },
+  {
+   "id": "tl-274",
+   "type": "event",
+   "year": 1954,
+   "text": "Townes builds the first maser"
+  },
+  {
+   "id": "tl-275",
+   "type": "event",
+   "year": 1956,
+   "text": "Lee and Yang propose parity violation"
+  },
+  {
+   "id": "tl-276",
+   "type": "event",
+   "year": 1956,
+   "text": "Discovery of the antineutron"
+  },
+  {
+   "id": "tl-277",
+   "type": "event",
+   "year": 1957,
+   "text": "Wu experiment shows parity violation"
+  },
+  {
+   "id": "tl-278",
+   "type": "event",
+   "year": 1957,
+   "text": "Sputnik 1, the first artificial satellite"
+  },
+  {
+   "id": "tl-279",
+   "type": "event",
+   "year": 1957,
+   "text": "B²FH paper on the origin of the elements in stars"
+  },
+  {
+   "id": "tl-280",
+   "type": "event",
+   "year": 1957,
+   "text": "Everett's many-worlds interpretation"
+  },
+  {
+   "id": "tl-281",
+   "type": "event",
+   "year": 1958,
+   "text": "Discovery of the Van Allen radiation belts"
+  },
+  {
+   "id": "tl-282",
+   "type": "event",
+   "year": 1959,
+   "text": "Aharonov–Bohm effect"
+  },
+  {
+   "id": "tl-283",
+   "type": "event",
+   "year": 1959,
+   "text": "Feynman's talk There's Plenty of Room at the Bottom"
+  },
+  {
+   "id": "tl-284",
+   "type": "event",
+   "year": 1959,
+   "text": "Pound–Rebka experiment measures gravitational redshift"
+  },
+  {
+   "id": "tl-285",
+   "type": "event",
+   "year": 1961,
+   "text": "Glashow's model of electroweak unification"
+  },
+  {
+   "id": "tl-286",
+   "type": "event",
+   "year": 1961,
+   "text": "Gell-Mann's Eightfold Way"
+  },
+  {
+   "id": "tl-287",
+   "type": "event",
+   "year": 1962,
+   "text": "Discovery of the muon neutrino"
+  },
+  {
+   "id": "tl-288",
+   "type": "event",
+   "year": 1962,
+   "text": "Scorpius X-1, the first cosmic X-ray source"
+  },
+  {
+   "id": "tl-289",
+   "type": "event",
+   "year": 1963,
+   "text": "Schmidt identifies the first quasar"
+  },
+  {
+   "id": "tl-290",
+   "type": "event",
+   "year": 1963,
+   "text": "Cabibbo angle for quark mixing"
+  },
+  {
+   "id": "tl-291",
+   "type": "event",
+   "year": 1964,
+   "text": "Higgs, Englert and Brout propose the Higgs mechanism"
+  },
+  {
+   "id": "tl-292",
+   "type": "event",
+   "year": 1964,
+   "text": "Discovery of CP violation in kaons"
+  },
+  {
+   "id": "tl-293",
+   "type": "event",
+   "year": 1964,
+   "text": "Bell's theorem"
+  },
+  {
+   "id": "tl-294",
+   "type": "event",
+   "year": 1967,
+   "text": "Weinberg's electroweak theory"
+  },
+  {
+   "id": "tl-295",
+   "type": "event",
+   "year": 1969,
+   "text": "First humans land on the Moon"
+  },
+  {
+   "id": "tl-296",
+   "type": "event",
+   "year": 1970,
+   "text": "GIM mechanism predicts the charm quark"
+  },
+  {
+   "id": "tl-297",
+   "type": "event",
+   "year": 1971,
+   "text": "'t Hooft proves electroweak theory is renormalizable"
+  },
+  {
+   "id": "tl-298",
+   "type": "event",
+   "year": 1972,
+   "text": "Cygnus X-1 identified as a black hole"
+  },
+  {
+   "id": "tl-299",
+   "type": "event",
+   "year": 1973,
+   "text": "Asymptotic freedom discovered"
+  },
+  {
+   "id": "tl-300",
+   "type": "event",
+   "year": 1973,
+   "text": "Weak neutral currents seen at Gargamelle"
+  },
+  {
+   "id": "tl-301",
+   "type": "event",
+   "year": 1973,
+   "text": "Kosterlitz–Thouless transition"
+  },
+  {
+   "id": "tl-302",
+   "type": "event",
+   "year": 1974,
+   "text": "Hawking predicts black holes radiate"
+  },
+  {
+   "id": "tl-303",
+   "type": "event",
+   "year": 1974,
+   "text": "Hulse and Taylor discover a binary pulsar"
+  },
+  {
+   "id": "tl-304",
+   "type": "event",
+   "year": 1977,
+   "text": "Discovery of the bottom quark"
+  },
+  {
+   "id": "tl-305",
+   "type": "event",
+   "year": 1977,
+   "text": "Launch of the Voyager probes"
+  },
+  {
+   "id": "tl-306",
+   "type": "event",
+   "year": 1978,
+   "text": "Rubin's rotation curves point to dark matter"
+  },
+  {
+   "id": "tl-307",
+   "type": "event",
+   "year": 1979,
+   "text": "First gravitational lens, the Twin Quasar"
+  },
+  {
+   "id": "tl-308",
+   "type": "event",
+   "year": 1980,
+   "text": "Guth proposes cosmic inflation"
+  },
+  {
+   "id": "tl-309",
+   "type": "event",
+   "year": 1982,
+   "text": "Aspect's experiments on Bell's inequalities"
+  },
+  {
+   "id": "tl-310",
+   "type": "event",
+   "year": 1984,
+   "text": "Anomaly cancellation in superstring theory"
+  },
+  {
+   "id": "tl-311",
+   "type": "event",
+   "year": 1987,
+   "text": "Neutrinos detected from supernova 1987A"
+  },
+  {
+   "id": "tl-312",
+   "type": "event",
+   "year": 1989,
+   "text": "Launch of the COBE satellite"
+  },
+  {
+   "id": "tl-313",
+   "type": "event",
+   "year": 1990,
+   "text": "Launch of the Hubble Space Telescope"
+  },
+  {
+   "id": "tl-314",
+   "type": "event",
+   "year": 1991,
+   "text": "Discovery of carbon nanotubes"
+  },
+  {
+   "id": "tl-315",
+   "type": "event",
+   "year": 1992,
+   "text": "COBE detects ripples in the cosmic microwave background"
+  },
+  {
+   "id": "tl-316",
+   "type": "event",
+   "year": 1992,
+   "text": "First exoplanets, orbiting a pulsar"
+  },
+  {
+   "id": "tl-317",
+   "type": "event",
+   "year": 1995,
+   "text": "Discovery of the top quark"
+  },
+  {
+   "id": "tl-318",
+   "type": "event",
+   "year": 1995,
+   "text": "First exoplanet around a Sun-like star, 51 Pegasi b"
+  },
+  {
+   "id": "tl-319",
+   "type": "event",
+   "year": 1997,
+   "text": "First demonstration of quantum teleportation"
+  },
+  {
+   "id": "tl-320",
+   "type": "event",
+   "year": 1998,
+   "text": "Super-Kamiokande discovers neutrino oscillations"
+  },
+  {
+   "id": "tl-321",
+   "type": "event",
+   "year": 2000,
+   "text": "First direct observation of the tau neutrino"
+  },
+  {
+   "id": "tl-322",
+   "type": "event",
+   "year": 2001,
+   "text": "SNO solves the solar neutrino problem"
+  },
+  {
+   "id": "tl-323",
+   "type": "event",
+   "year": 2003,
+   "text": "WMAP maps the cosmic microwave background"
+  },
+  {
+   "id": "tl-324",
+   "type": "event",
+   "year": 2006,
+   "text": "Pluto reclassified as a dwarf planet"
+  },
+  {
+   "id": "tl-325",
+   "type": "event",
+   "year": 2008,
+   "text": "First beam in the Large Hadron Collider"
+  },
+  {
+   "id": "tl-326",
+   "type": "event",
+   "year": 2013,
+   "text": "IceCube detects high-energy cosmic neutrinos"
+  },
+  {
+   "id": "tl-327",
+   "type": "event",
+   "year": 2017,
+   "text": "Gravitational waves and light from merging neutron stars"
+  },
+  {
+   "id": "tl-328",
+   "type": "event",
+   "year": 2019,
+   "text": "SI units redefined on fundamental constants"
+  },
+  {
+   "id": "tl-329",
+   "type": "event",
+   "year": 2021,
+   "text": "Fermilab measures the muon's magnetic moment"
+  },
+  {
+   "id": "tl-330",
+   "type": "event",
+   "year": 2022,
+   "text": "First images from the James Webb Space Telescope"
+  },
+  {
+   "id": "tl-331",
+   "type": "event",
+   "year": 2022,
+   "text": "Fusion ignition achieved at the National Ignition Facility"
+  },
+  {
+   "id": "tl-332",
+   "type": "event",
+   "year": 2023,
+   "text": "Pulsar timing arrays find a gravitational wave background"
+  },
+  {
    "id": "u-001",
    "type": "unit",
    "quantity": "force",
