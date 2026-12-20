@@ -272,6 +272,20 @@ button.nb.nbl{border:0;cursor:pointer;text-decoration:underline;text-underline-o
 .wel-chalk{display:block;background:#2f4a3a;color:#eef3ea;font-size:clamp(17px,2.4vw,24px);line-height:2;border-bottom:12px solid #8a6a45;min-height:0}
 @media(max-width:640px){.wel{grid-template-columns:minmax(0,1fr)}.wel>.ph{max-width:200px}}
 </style>
+<style>
+/* ---------- physics questions ---------- */
+.pq-tabs{margin:14px 0 8px}.pq-tabs button small{opacity:.7;font-weight:500}
+.pq-search input{width:100%;height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);margin-bottom:6px}
+.pq-rows{display:grid;gap:6px}
+.pq-row{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:4px 14px;align-items:center;width:100%;border:0;border-radius:10px;background:var(--side);padding:9px 14px;text-align:left;min-height:48px}
+.pq-row:hover{background:light-dark(#eadff0,#33193e)}.pq-row b{font-weight:600}.pq-v{color:var(--soft);font-size:15px;text-align:right}
+.pq-event{grid-template-columns:80px minmax(0,1fr)}.pq-event b{font:600 20px/1 'STIX Two Text',Georgia,serif}
+.pq-equation{grid-template-columns:minmax(0,1fr) auto}.pq-row .katex{font-size:1.1em}
+#pdlg{width:min(560px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);overflow-y:auto}#pdlg h2{font-size:28px;margin-bottom:14px}
+#pdlg form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#pdlg label{display:grid;gap:4px;font-weight:600;align-content:start}#pdlg form>:is(.w,.row,.cp){grid-column:1/-1}
+#pdlg :is(input,textarea,select){font-weight:400;width:100%;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}#pdlg textarea{min-height:76px;resize:vertical}#pdlg small{font-weight:400;font-size:14px;color:var(--soft)}
+@media(max-width:640px){.pq-row{grid-template-columns:minmax(0,1fr)}.pq-v{text-align:left}.pq-event{grid-template-columns:64px minmax(0,1fr)}}
+</style>
 <div id="app">
 <aside aria-label="Records"><p id="count"><span id="n" role="status">Loading your records…</span><button id="clear" hidden>Clear filters</button></p><ul id="list"></ul>
 <div id="backup" class="row"><button id="exp">Export backup</button><button id="imp">Import backup</button><input type="file" id="file" accept=".json,application/json" hidden><span style="color:var(--soft)">Saved only in this browser on this computer. Export a backup often.</span></div></aside>
@@ -281,8 +295,8 @@ button.nb.nbl{border:0;cursor:pointer;text-decoration:underline;text-underline-o
 <dialog id="idlg" aria-labelledby="ih"><h2 id="ih">Import backup</h2><p id="iwhat"></p>
 <fieldset class="seg imode"><legend>How to import</legend>
 <label><input type="radio" name="i-m" id="i-add" value="add"><span><b>Add to my library</b><small>Keeps everything you have. Items that are also in the file are updated to the file’s version.</small></span></label>
-<label><input type="radio" name="i-m" id="i-eq" value="eq"><span><b>Replace my equations</b><small>Your equation records become exactly those in the file. Your constants, scientists and Nobel Prizes stay, and any in the file are added.</small></span></label>
-<label><input type="radio" name="i-m" id="i-all" value="all"><span><b>Replace my whole library</b><small>Records, constants, scientists and Nobel Prizes all become exactly those in the file.</small></span></label>
+<label><input type="radio" name="i-m" id="i-eq" value="eq"><span><b>Replace my equations</b><small>Your equation records become exactly those in the file. Your constants, scientists, Nobel Prizes and physics questions stay, and any in the file are added.</small></span></label>
+<label><input type="radio" name="i-m" id="i-all" value="all"><span><b>Replace my whole library</b><small>Records, constants, scientists, Nobel Prizes and physics questions all become exactly those in the file.</small></span></label>
 </fieldset><p id="iwarn" role="status"></p><div class="row"><button class="b" id="ino">Cancel</button><button class="b go" id="iyes">Import</button></div></dialog>
 <dialog id="dlg"><p id="dlgt"></p><div class="row"><button class="b" id="dno">Cancel</button><button class="b go" id="dyes"></button></div></dialog>
 <datalist id="dl-ctopic"></datalist>
@@ -325,7 +339,7 @@ window.RO=true;
 let give;const ready=new Promise(y=>give=y);const imgs=new Map;
 const isImg=d=>typeof d==='string'&&/^data:image\/(png|jpeg|gif|webp|svg\+xml);base64,/.test(d);
 function take(j){
-  const a=Array.isArray(j)?{records:j}:j&&typeof j==='object'?j:{},out={records:[],constants:[],scientists:[],nobel:[]};
+  const a=Array.isArray(j)?{records:j}:j&&typeof j==='object'?j:{},out={records:[],constants:[],scientists:[],nobel:[],physics:[]};
   for(const k in out)(Array.isArray(a[k])?a[k]:[]).forEach((x,i)=>{if(!x||typeof x!=='object')return;
     const id=/^[\w-]{1,100}$/.test(x.id||'')?x.id:k+'-'+i;
     if((k==='records'||k==='nobel')&&Array.isArray(x.figures))x.figures.forEach(f=>{if(f&&isImg(f.data))imgs.set(f.id,f.data)});
@@ -489,7 +503,7 @@ function modes(box,done){for(const b of box.querySelectorAll('button')){b.setAtt
 function list(){
   const a=shown(),f=S.q.trim()||S.fl.length;
   $('n').textContent=!loaded?'Loading the records…':f?`${a.length} of ${recs.length} records`:recs.length===1?'1 record':`${recs.length} records`;
-  $('clear').hidden=!f;$('rand').disabled=!a.length;$('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length;
+  $('clear').hidden=!f;$('rand').disabled=!a.length;$('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length&&!phys.length;
   $('list').replaceChildren(...a.map(r=>{
     const b=el('b');mixed(b,r.name);
     const btn=el('button',{onclick:()=>open(r.id)},b,el('small',{textContent:r.labels.join(' · ')}));
@@ -1022,6 +1036,7 @@ function ndeal(day=null,dkind='nobel'){
 function nobel(v){
   v.classList.add('ngw');
   if(NV==='hub')return ghub(v);
+  if(NV==='pdata')return pdView(v);
   if(NV==='tl'&&PG)return tlView(v);if(NV==='hl'&&PG)return hlView(v);if(NV==='un'&&PG)return unView(v);
   if(NV!=='nobel'){NV='hub';return ghub(v)}
   if(NGset||!NG)return nsetup(v);
@@ -1319,7 +1334,8 @@ function chalk(){const b=el('div',{className:'wel wel-chalk','aria-hidden':'true
   return b}
 
 /* ---------- Physics games: timeline, higher or lower, units and dimensions ---------- */
-const PHY={"tl":[[1609,"Kepler publishes his first two laws of planetary motion"],[1610,"Galileo observes the moons of Jupiter"],[1643,"Torricelli invents the mercury barometer"],[1662,"Boyle's law for gases"],[1676,"Rømer makes the first estimate of the speed of light"],[1687,"Newton publishes the Principia"],[1690,"Huygens publishes his wave theory of light"],[1752,"Franklin's kite experiment on lightning"],[1785,"Coulomb's law of electric force"],[1798,"Cavendish measures the density of the Earth (G)"],[1800,"Volta builds the first battery"],[1801,"Young's double-slit experiment with light"],[1814,"Fraunhofer maps dark lines in the solar spectrum"],[1820,"Ørsted finds that a current deflects a compass"],[1824,"Carnot's theory of heat engines"],[1827,"Ohm's law"],[1831,"Faraday discovers electromagnetic induction"],[1842,"Doppler proposes the Doppler effect"],[1850,"Clausius states the second law of thermodynamics"],[1851,"Foucault's pendulum shows the Earth rotates"],[1859,"Kirchhoff and Bunsen found spectroscopy"],[1865,"Maxwell's dynamical theory of the electromagnetic field"],[1877,"Boltzmann's statistical definition of entropy"],[1887,"Michelson–Morley experiment"],[1895,"Röntgen discovers X-rays"],[1896,"Becquerel discovers radioactivity"],[1897,"Thomson discovers the electron"],[1900,"Planck's quantum hypothesis"],[1905,"Einstein's special relativity"],[1911,"Rutherford's model of the atomic nucleus"],[1912,"Hess discovers cosmic rays"],[1913,"Bohr model of the atom"],[1915,"Einstein's general relativity"],[1919,"Eclipse expedition confirms light bending by the Sun"],[1922,"Stern–Gerlach experiment"],[1923,"Compton scattering of X-rays"],[1924,"de Broglie proposes matter waves"],[1925,"Pauli exclusion principle"],[1926,"Schrödinger equation"],[1927,"Heisenberg's uncertainty principle"],[1928,"Dirac equation for the electron"],[1929,"Hubble's law of the expanding universe"],[1930,"Pauli proposes the neutrino"],[1932,"Chadwick discovers the neutron"],[1933,"Zwicky infers dark matter in the Coma Cluster"],[1934,"Cherenkov radiation observed"],[1936,"Discovery of the muon"],[1937,"Superfluidity of liquid helium-4"],[1938,"Discovery of nuclear fission"],[1942,"First nuclear reactor, Chicago Pile-1"],[1947,"Invention of the transistor"],[1948,"Alpher–Bethe–Gamow theory of Big Bang nucleosynthesis"],[1952,"Glaser invents the bubble chamber"],[1955,"Discovery of the antiproton"],[1956,"First detection of the neutrino (Cowan–Reines)"],[1957,"BCS theory of superconductivity"],[1958,"Mössbauer effect"],[1960,"First working laser"],[1964,"Quark model proposed"],[1965,"Discovery of the cosmic microwave background"],[1967,"Discovery of pulsars"],[1968,"Deep inelastic scattering reveals quarks"],[1974,"Discovery of the J/psi particle"],[1975,"Discovery of the tau lepton"],[1979,"Discovery of the gluon at DESY"],[1980,"Discovery of the quantum Hall effect"],[1981,"Invention of the scanning tunnelling microscope"],[1983,"Discovery of the W and Z bosons"],[1986,"High-temperature superconductivity in cuprates"],[1995,"First Bose–Einstein condensate in a gas"],[1998,"Discovery of the accelerating expansion of the universe"],[2004,"Graphene isolated"],[2012,"Discovery of the Higgs boson"],[2015,"First direct detection of gravitational waves"],[2019,"First image of a black hole's shadow"]],"q":[["mass","Electron",9.109e-31],["mass","Muon",1.884e-28],["mass","Proton",1.673e-27],["mass","W boson",1.433e-25],["mass","Higgs boson",2.23e-25],["mass","Uranium-238 atom",3.953e-25],["mass","E. coli bacterium",1e-15],["mass","Planck mass",2.176e-08],["mass","An adult human",70.0],["mass","Blue whale",150000.0],["mass","The Moon",7.35e+22],["mass","The Earth",5.97e+24],["mass","Jupiter",1.9e+27],["mass","The Sun",1.989e+30],["mass","Sagittarius A* black hole",8.5e+36],["mass","Ordinary matter in the observable universe",1.5e+53],["length","Planck length",1.616e-35],["length","Proton radius",8.41e-16],["length","Classical electron radius",2.818e-15],["length","Bohr radius",5.29e-11],["length","Wavelength of green light",5.5e-07],["length","Width of a human hair",7e-05],["length","Height of Mount Everest",8849.0],["length","LHC circumference",26659.0],["length","Radius of the Earth",6371000.0],["length","Earth–Moon distance",384400000.0],["length","Radius of the Sun",695700000.0],["length","Astronomical unit",149600000000.0],["length","One light-year",9461000000000000.0],["length","One parsec",3.086e+16],["length","Distance to Proxima Centauri",4.02e+16],["length","Diameter of the Milky Way",9.5e+20],["length","Distance to the Andromeda galaxy",2.4e+22],["length","Radius of the observable universe",4.4e+26],["time","Planck time",5.39e-44],["time","Tau lepton lifetime",2.9e-13],["time","Period of the caesium-133 clock transition",1.088e-10],["time","Muon lifetime",2.197e-06],["time","Light travel time from the Sun to the Earth",499.0],["time","Free neutron lifetime",879.0],["time","One day",86400.0],["time","One year",31560000.0],["time","A human lifetime (80 years)",2500000000.0],["time","Half-life of carbon-14",181000000000.0],["time","Half-life of uranium-238",1.41e+17],["time","Age of the Earth",1.43e+17],["time","Age of the universe",4.35e+17],["energy","One electronvolt",1.602e-19],["energy","Ionization energy of hydrogen",2.18e-18],["energy","Rest energy of an electron",8.19e-14],["energy","Rest energy of a proton",1.503e-10],["energy","A 13.6 TeV proton collision at the LHC",2.18e-06],["energy","Most energetic cosmic ray seen (Oh-My-God particle)",51.0],["energy","One kilocalorie",4184.0],["energy","One kilowatt-hour",3600000.0],["energy","One tonne of TNT",4184000000.0],["energy","Hiroshima bomb",63000000000000.0],["energy","Tsar Bomba",2.1e+17],["energy","World energy use in one year",6e+20],["energy","Chicxulub asteroid impact",4e+23],["energy","Energy the Sun emits each second",3.828e+26],["energy","A core-collapse supernova",1e+44],["temperature","Coldest temperature reached in a lab",3.8e-11],["temperature","Cosmic microwave background",2.725],["temperature","Boiling point of liquid helium",4.22],["temperature","Boiling point of liquid nitrogen",77.4],["temperature","Critical temperature of YBCO superconductor",93.0],["temperature","Sublimation of dry ice",194.7],["temperature","Triple point of water",273.16],["temperature","Human body",310.0],["temperature","Boiling water at sea level",373.15],["temperature","Surface of Venus",737.0],["temperature","Melting point of tungsten",3695.0],["temperature","Surface of the Sun",5772.0],["temperature","Core of the Sun",15700000.0],["temperature","Quark–gluon plasma at the LHC",5500000000000.0],["speed","Continental drift",9.5e-10],["speed","Electron drift in a copper wire",0.0001],["speed","A garden snail",0.001],["speed","Walking human",1.4],["speed","Sound in air",343.0],["speed","Earth's rotation at the equator",465.0],["speed","Sound in steel",5960.0],["speed","International Space Station",7660.0],["speed","Escape velocity from the Earth",11200.0],["speed","Earth orbiting the Sun",29800.0],["speed","Sun orbiting the galactic centre",230000.0],["speed","Electron in the hydrogen ground state (Bohr model)",2190000.0],["speed","Light in vacuum",299800000.0]],"u":[["force","newton (N)","kg·m·s⁻²"],["energy","joule (J)","kg·m²·s⁻²"],["power","watt (W)","kg·m²·s⁻³"],["pressure","pascal (Pa)","kg·m⁻¹·s⁻²"],["electric charge","coulomb (C)","A·s"],["electric potential","volt (V)","kg·m²·s⁻³·A⁻¹"],["electrical resistance","ohm (Ω)","kg·m²·s⁻³·A⁻²"],["capacitance","farad (F)","kg⁻¹·m⁻²·s⁴·A²"],["inductance","henry (H)","kg·m²·s⁻²·A⁻²"],["magnetic flux","weber (Wb)","kg·m²·s⁻²·A⁻¹"],["magnetic flux density","tesla (T)","kg·s⁻²·A⁻¹"],["frequency","hertz (Hz)","s⁻¹"],["electrical conductance","siemens (S)","kg⁻¹·m⁻²·s³·A²"],["absorbed dose","gray (Gy)","m²·s⁻²"],["momentum","kilogram metre per second","kg·m·s⁻¹"],["angular momentum","joule second","kg·m²·s⁻¹"],["the Planck constant h","joule second","kg·m²·s⁻¹"],["the gravitational constant G","N·m²·kg⁻²","m³·kg⁻¹·s⁻²"],["the Boltzmann constant k_B","joule per kelvin","kg·m²·s⁻²·K⁻¹"],["the vacuum permittivity ε₀","farad per metre","kg⁻¹·m⁻³·s⁴·A²"],["the vacuum permeability μ₀","henry per metre","kg·m·s⁻²·A⁻²"],["dynamic viscosity","pascal second","kg·m⁻¹·s⁻¹"],["surface tension","newton per metre","kg·s⁻²"],["electric field","volt per metre","kg·m·s⁻³·A⁻¹"],["torque","newton metre","kg·m²·s⁻²"],["the Stefan–Boltzmann constant σ","W·m⁻²·K⁻⁴","kg·s⁻³·K⁻⁴"],["entropy","joule per kelvin","kg·m²·s⁻²·K⁻¹"],["density","kilogram per cubic metre","kg·m⁻³"],["acceleration","metre per second squared","m·s⁻²"]],"r":[["emc","E=mc^2"],["fma","F=ma"],["pmv","p=mv"],["ehv","E=h\\nu"],["db","\\lambda=\\dfrac{h}{p}"],["grav","F=\\dfrac{Gm_1m_2}{r^2}"],["ke","E_k=\\tfrac12 mv^2"],["piv","P=IV"],["ohm","V=IR"],["pir","P=I^2R"],["lor","F=qvB"],["kep","E_k=\\dfrac{p^2}{2m}"],["sho","\\omega=\\sqrt{\\dfrac{k}{m}}"],["pend","T=2\\pi\\sqrt{\\dfrac{L}{g}}"],["fall","v=\\sqrt{2gh}"],["hooke","F=kx"],["gas","pV=nRT"],["light","c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}"],["cap","U=\\tfrac12 CV^2"],["ind","U=\\tfrac12 LI^2"],["rc","\\tau=RC"],["cent","a=\\dfrac{v^2}{r}"],["pres","p=\\dfrac{F}{A}"],["work","W=Fd"],["esc","v_{\\mathrm{esc}}=\\sqrt{\\dfrac{2GM}{r}}"],["pe","U=mgh"],["wave","v=f\\lambda"],["coul","F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r^2}"],["imp","J=F\\,\\Delta t"]],"w":[["emc","E=mc","E=mc^2"],["fma","F=mv","F=ma"],["pmv","p=mv^2","p=mv"],["ehv","E=\\dfrac{h}{\\nu}","E=h\\nu"],["db","\\lambda=hp","\\lambda=\\dfrac{h}{p}"],["grav","F=\\dfrac{Gm_1m_2}{r}","F=\\dfrac{Gm_1m_2}{r^2}"],["ke","E_k=\\tfrac12 mv","E_k=\\tfrac12 mv^2"],["piv","P=IV^2","P=IV"],["ohm","V=\\dfrac{I}{R}","V=IR"],["sho","\\omega=\\sqrt{\\dfrac{m}{k}}","\\omega=\\sqrt{\\dfrac{k}{m}}"],["pend","T=2\\pi\\sqrt{\\dfrac{g}{L}}","T=2\\pi\\sqrt{\\dfrac{L}{g}}"],["fall","v=\\sqrt{2gh^2}","v=\\sqrt{2gh}"],["light","c=\\sqrt{\\mu_0\\varepsilon_0}","c=\\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}"],["cap","U=\\tfrac12 CV","U=\\tfrac12 CV^2"],["rc","\\tau=\\dfrac{R}{C}","\\tau=RC"],["cent","a=\\dfrac{v}{r^2}","a=\\dfrac{v^2}{r}"],["esc","v_{\\mathrm{esc}}=\\sqrt{2GMr}","v_{\\mathrm{esc}}=\\sqrt{\\dfrac{2GM}{r}}"],["lor","F=\\dfrac{qB}{v}","F=qvB"],["wave","v=\\dfrac{f}{\\lambda}","v=f\\lambda"],["coul","F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r}","F=\\dfrac{q_1q_2}{4\\pi\\varepsilon_0 r^2}"]]};
+/* filled from the Physics questions in the library (see pbuild) */
+const PHY={tl:[],q:[],u:[],r:[],w:[]};
 const PDIM={mass:['mass','kg'],length:['length','m'],time:['time','s'],energy:['energy','J'],temperature:['temperature','K'],speed:['speed','m/s']};
 const PDAY={tl:6,hl:8,un:6},PFREE={tl:6,hl:10,un:10};
 const PNAME={pn:'Nobel physics',tl:'Timeline',hl:'Higher or lower',un:'Units and dimensions'};
@@ -1342,8 +1358,8 @@ function pmake(kind,day){
   return pwith(day?`physics-${kind}-${day}`:null,()=>{
     if(kind==='tl'){const ys=new Set,ev=[];for(const e of nshuf(PHY.tl)){if(ys.has(e[0]))continue;ys.add(e[0]);ev.push(e);if(ev.length>=n)break}
       let order=nshuf(ev.map((_,i)=>i));if(order.every((x,i)=>!i||ev[order[i-1]][0]<ev[x][0]))order.reverse();
-      return{kind,day,size:n,ev,order:order.map(i=>ev[i]),done:false,start:Date.now()}}
-    if(kind==='hl'){const dims=Object.keys(PDIM),qs=[];let last=null;
+      return{kind,day,size:ev.length,ev,order:order.map(i=>ev[i]),done:false,start:Date.now()}}
+    if(kind==='hl'){const dims=Object.keys(PDIM).filter(d=>PHY.q.filter(q=>q[0]===d).length>1),qs=[];let last=null;
       for(let i=0;i<n;i++){let d;do d=ppick(dims);while(d===last&&dims.length>1);last=d;
         const pool=PHY.q.filter(q=>q[0]===d);let a,b,tries=0;
         do{a=ppick(pool);b=ppick(pool);tries++}while((a===b||Math.abs(Math.log10(a[2]/b[2]))<Math.log10(1.5)||tries<150&&Math.abs(Math.log10(a[2]/b[2]))>3||qs.some(q=>q.a===a&&q.b===b||q.a===b&&q.b===a))&&tries<300);
@@ -1351,7 +1367,8 @@ function pmake(kind,day){
       return{kind,day,size:n,qs,i:0,done:false,start:Date.now()}}
     if(kind==='un'){const qs=[];const units=nshuf(PHY.u),wrong=nshuf(PHY.w);let ui=0,wi=0;
       for(let i=0;i<n;i++){
-        if(i%2===0){const u=units[ui++%units.length],others=nshuf(PHY.u.filter(x=>x[2]!==u[2]));const opts=[u[2]];
+        const canU=new Set(PHY.u.map(x=>x[2])).size>1,canE=PHY.w.length>0&&PHY.r.length>3;
+        if(canU&&(i%2===0||!canE)){const u=units[ui++%units.length],others=nshuf(PHY.u.filter(x=>x[2]!==u[2]));const opts=[u[2]];
           for(const o of others){if(!opts.includes(o[2]))opts.push(o[2]);if(opts.length>=4)break}
           qs.push({type:'unit',u,opts:nshuf(opts),right:u[2],ans:null})}
         else{const w=wrong[wi++%wrong.length],ok=nshuf(PHY.r.filter(r=>r[0]!==w[0])).slice(0,3).map(r=>r[1]);
@@ -1376,9 +1393,10 @@ function pres(){
       el('div',{className:'row',style:'margin-top:8px'},
         G.day?btn('Next round',()=>pnext(G.day),'b go'):btn('Play again',()=>{PG=pmake(G.kind,null);view();pane().scrollTop=0},'b go'),
         G.day?btn('Copy physics result',()=>pcopy(G.day)):null)))}
-const pnext=day=>{const r=pdays()[day]||{},k=['pn','tl','hl','un'].find(k=>!r[k]&&(k!=='pn'||nhave('P')));if(!k){PG=null;NV='hub';view();pane().scrollTop=0;return}pstart(k,day)};
+const pnext=day=>{const r=pdays()[day]||{},k=['pn','tl','hl','un'].find(k=>!r[k]&&pready(k));if(!k){PG=null;NV='hub';view();pane().scrollTop=0;return}pstart(k,day)};
 function pstart(kind,day){
   if(kind==='pn'){if(!ndeal(day,'pn'))return toast('Add the Physics Nobel Prizes in the Nobel tab to play this round.');NV='nobel';view();pane().scrollTop=0;return}
+  if(!pready(kind))return toast('Add physics questions first: Games › Physics questions.');
   PG=pmake(kind,day);if(day)PG.retry=!!(pdays()[day]||{})[kind];NV=kind;view();pane().scrollTop=0}
 
 /* ----- timeline ----- */
@@ -1461,13 +1479,13 @@ function ghub(v){
     el('p',{textContent:'5 boxes from all six fields, on Intermediate.'}),
     mine?el('p',{className:'ng-dres',textContent:`Your result: ${mine.s}/${mine.n} in ${ntime(mine.t)}`+(mine.h?`, ${mine.h} ${mine.h===1?'hint':'hints'}`:'')}):null,
     el('div',{className:'row'},btn(mine?'Play again (won’t count)':'Play',()=>{if(!ndeal(day))return toast('There are not enough Nobel Prizes in your library yet.');NV='nobel';view();pane().scrollTop=0},mine?'b':'b go'),mine?btn('Copy result',()=>ncopy(day,mine)):null));
-  const rounds=['pn','tl','hl','un'],left=rounds.filter(k=>!pr[k]);
+  const rounds=['pn','tl','hl','un'],left=rounds.filter(k=>!pr[k]&&pready(k));
   const phy=el('section',{className:'ng-daily pd'},el('h3',{textContent:'Physics daily'}),
     el('p',{textContent:'Four rounds: a Physics Nobel board on Hard, a timeline, higher or lower, and units.'}),
     el('ul',{className:'pd-list'},...rounds.map(k=>el('li',{},el('span',{textContent:PNAME[k]}),
       pr[k]?el('b',{textContent:`${pr[k].s}/${pr[k].n}`}):el('small',{textContent:'not played'}),
-      (k==='pn'&&!nhave('P'))?el('small',{textContent:'needs Nobel Prizes'}):btn(pr[k]?'Again':'Play',()=>pstart(k,day),pr[k]?'b':'b go')))),
-    el('div',{className:'row'},left.length&&left.length<4?btn('Continue',()=>pnext(day),'b go'):null,left.length===4?btn('Start the four rounds',()=>pnext(day),'b go'):null,left.length<4?btn('Copy physics result',()=>pcopy(day)):null));
+      !pready(k)?el('small',{textContent:k==='pn'?'needs Nobel Prizes':'needs questions'}):btn(pr[k]?'Again':'Play',()=>pstart(k,day),pr[k]?'b':'b go')))),
+    el('div',{className:'row'},left.length&&rounds.some(k=>pr[k])?btn('Continue',()=>pnext(day),'b go'):null,left.length&&!rounds.some(k=>pr[k])?btn('Start the rounds',()=>pnext(day),'b go'):null,rounds.some(k=>pr[k])?btn('Copy physics result',()=>pcopy(day)):null));
   const tile=(t,d,f)=>el('button',{type:'button',className:'gh-tile',onclick:f},el('b',{textContent:t}),el('span',{textContent:d}));
   pset(v,el('div',{className:'gh'},
     el('h2',{textContent:'Games'}),
@@ -1481,7 +1499,86 @@ function ghub(v){
       tile('Nobel game','Sort laureates and discoveries into prize boxes. Choose fields, years and difficulty.',()=>{NV='nobel';NGset=true;view();pane().scrollTop=0}),
       tile('Timeline','Put physics discoveries in order, from Kepler to the black hole image.',()=>pstart('tl',null)),
       tile('Higher or lower','Masses, lengths, times, energies, temperatures and speeds, from the Planck scale to the universe.',()=>pstart('hl',null)),
-      tile('Units and dimensions','SI base units, and spotting the dimensionally wrong equation.',()=>pstart('un',null)))))}
+      tile('Units and dimensions','SI base units, and spotting the dimensionally wrong equation.',()=>pstart('un',null))),
+    el('h3',{className:'ng-own',textContent:'Questions'}),
+    el('div',{className:'gh-grid'},tile('Physics questions',`${PHY.tl.length} timeline events, ${PHY.q.length} quantities, ${PHY.u.length} units and ${PHY.r.length} equations. See, add and edit them.`,()=>{NV='pdata';view();pane().scrollTop=0}),
+      tile('Nobel Prizes',`${Object.values(NOBEL.p).flat().length} prizes. See, add and edit them in the Nobel tab.`,toNob))))}
+/* ---------- Physics questions: timeline events, quantities, units and equations, kept in the library ---------- */
+let phys=[],hloaded=false,PQt='event',PQq='';
+const PQT={event:['Timeline events','event'],quantity:['Quantities','quantity'],unit:['Units','unit'],equation:['Equations','equation']};
+const pnumv=x=>{const v=typeof x==='number'?x:parseFloat(String(x).replace(/\s/g,'').replace(/[×x]10\^?/i,'e').replace(/−/g,'-'));return isFinite(v)?v:NaN};
+function hwrap(id,x){const t=PQT[x.type]?x.type:'event',h={id,type:t};
+  if(t==='event'){h.year=Math.round(+x.year)||0;h.text=str(x.text)}
+  if(t==='quantity'){h.dim=PDIM[x.dim]?x.dim:'mass';h.name=str(x.name);h.value=pnumv(x.value)}
+  if(t==='unit'){h.quantity=str(x.quantity);h.unit=str(x.unit);h.base=str(x.base)}
+  if(t==='equation'){h.right=str(x.right);h.wrong=str(x.wrong)}
+  h._s=norm(Object.values(h).join('\n'));return h}
+const hbody=({id,_s,...b})=>b;
+/* the games' lists, in a fixed order so that everyone with the same library gets the same daily */
+function pbuild(){const by=t=>phys.filter(x=>x.type===t).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
+  PHY.tl=by('event').filter(x=>x.text).map(x=>[x.year,x.text]);
+  PHY.q=by('quantity').filter(x=>x.name&&x.value>0).map(x=>[x.dim,x.name,x.value]);
+  PHY.u=by('unit').filter(x=>x.quantity&&x.base).map(x=>[x.quantity,x.unit,x.base]);
+  const E=by('equation').filter(x=>x.right);PHY.r=E.map(x=>[x.id,x.right]);PHY.w=E.filter(x=>x.wrong).map(x=>[x.id,x.wrong,x.right])}
+const pready=k=>k==='pn'?nhave('P'):k==='tl'?new Set(PHY.tl.map(e=>e[0])).size>2:k==='hl'?Object.keys(PDIM).some(d=>PHY.q.filter(q=>q[0]===d).length>1):
+  k==='un'?new Set(PHY.u.map(x=>x[2])).size>1||PHY.w.length>0&&PHY.r.length>3:false;
+/* typing kg m^2 s^-2 gives kg·m²·s⁻² */
+const SUP={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+const pbase=t=>t.trim().replace(/\^\{?(-?\d+)\}?/g,(_,d)=>[...d].map(c=>SUP[c]).join('')).replace(/\s*[*·.]\s*|\s+/g,'·');
+
+function pdView(v){
+  const head=el('div',{className:'ng-top'},el('h2',{textContent:'Physics questions'}),btn('Back to games',()=>{NV='hub';view();pane().scrollTop=0}));
+  const tabs=el('div',{className:'fm pq-tabs',role:'group','aria-label':'Question type'},...Object.entries(PQT).map(([t,[l]])=>{const b=el('button',{type:'button',onclick:()=>{PQt=t;PQq='';view()}},l+' ',el('small',{textContent:phys.filter(x=>x.type===t).length}));b.setAttribute('aria-pressed',PQt===t);return b}));
+  const q=el('input',{type:'search',value:PQq,placeholder:'Search',autocomplete:'off',oninput:e=>{PQq=e.target.value;pqList()}});q.setAttribute('aria-label','Search questions');
+  pset(v,head,el('p',{className:'ng-help',textContent:'These lists feed the Timeline, Higher or lower and Units games, and the Physics daily. Changes count from the next game you start.'}),
+    el('div',{className:'row'},btn('Add',()=>pqEdit(null),'b go ed'),btn('Import backup',()=>$('imp').click(),'b ed')),tabs,el('div',{className:'pq-search'},q),el('div',{id:'pql'}));
+  pqList()}
+function pqList(){
+  const L=$('pql');if(!L)return;const w=norm(PQq).split(/\s+/).filter(Boolean);
+  const a=phys.filter(x=>x.type===PQt&&w.every(t=>x._s.includes(t))).sort(PQt==='event'?(x,y)=>x.year-y.year:PQt==='quantity'?(x,y)=>coll.compare(x.dim,y.dim)||x.value-y.value:PQt==='unit'?(x,y)=>coll.compare(x.quantity,y.quantity):(x,y)=>coll.compare(x.right,y.right));
+  if(!a.length)return L.replaceChildren(el('div',{className:'nb-empty'},el('p',{textContent:!hloaded?'Loading…':phys.length?'Nothing here yet, or nothing matches.':
+    window.RO?'No physics questions have been added to this library yet.':'No physics questions yet. Import physics_questions.json with Import backup to add the standard set, or add your own.'})));
+  const row=x=>{const b=el('button',{type:'button',className:'pq-row',onclick:()=>{if(!window.RO)pqEdit(x)}});if(window.RO)b.style.cursor='default';
+    if(x.type==='event')b.append(el('b',{textContent:x.year<0?`${-x.year} BC`:x.year}),el('span',{textContent:x.text}));
+    if(x.type==='quantity')b.append(el('b',{textContent:x.dim}),el('span',{textContent:x.name}),el('span',{className:'pq-v',innerHTML:isFinite(x.value)&&x.value>0?pnum(x.value,PDIM[x.dim][1]):'?'}));
+    if(x.type==='unit')b.append(el('b',{textContent:x.quantity}),el('span',{textContent:x.base}),el('span',{className:'pq-v',textContent:x.unit}));
+    if(x.type==='equation')b.append(el('span',{innerHTML:ptex(x.right)}),x.wrong?el('span',{className:'pq-v'},'wrong form: ',el('span',{innerHTML:ptex(x.wrong)})):el('span',{className:'pq-v',textContent:'no wrong form'}));
+    b.classList.add('pq-'+x.type);return b};
+  L.replaceChildren(el('p',{className:'nb-n',textContent:`${a.length} ${a.length===1?'entry':'entries'}`}),el('div',{className:'pq-rows'},...a.map(row)))}
+
+/* ----- the editor: one dialog, its fields depend on the type ----- */
+const pqd=el('dialog',{id:'pdlg'});document.body.append(pqd);let PQE=null;
+function pqEdit(x){
+  const t=x?.type||PQt,d=x?{...x}:{type:t,year:'',text:'',dim:'mass',name:'',value:'',quantity:'',unit:'',base:'',right:'',wrong:''};
+  if(x&&t==='quantity')d.value=String(x.value);
+  PQE={id:x?.id||null,t,d,was:JSON.stringify(d)};
+  const f=(k,label,small,tag='input',extra={})=>{const i=el(tag,{id:'pq-'+k,value:d[k]??'',autocomplete:'off',spellcheck:false,...extra,oninput:e=>{d[k]=e.target.value;prev()}});return el('label',{className:extra.wide===false?'':'w'},label,i,small?el('small',{textContent:small}):null)};
+  const pv=el('div',{className:'cp',role:'status'});
+  const prev=()=>{if(t==='equation'){pv.replaceChildren(el('div',{innerHTML:d.right?ptex(d.right):'Correct form'}),d.wrong?el('div',{style:'color:var(--err)',innerHTML:ptex(d.wrong)}):null)}
+    if(t==='unit')pv.textContent=d.base?pbase(d.base):'kg·m²·s⁻²';if(t==='quantity'){const v=pnumv(d.value);pv.innerHTML=isFinite(v)&&v>0?pnum(v,PDIM[d.dim][1]):'Value'}};
+  const dims=el('select',{id:'pq-dim',onchange:e=>{d.dim=e.target.value;prev()}},...Object.entries(PDIM).map(([k,[n,u]])=>new Option(`${n} (${u})`,k)));dims.value=d.dim;
+  const body=t==='event'?[f('year','Year','Use a minus sign for years BC.','input',{inputMode:'numeric',wide:false}),f('text','Event','For example: Faraday discovers electromagnetic induction','textarea')]:
+    t==='quantity'?[el('label',{},'Kind',dims),f('value','Value in SI units','For example 1.989e30 or 6.02×10^23','input',{wide:false}),f('name','Name','For example: The Sun'),pv]:
+    t==='unit'?[f('quantity','Quantity','For example: magnetic flux'),f('unit','Unit name','For example: weber (Wb)'),f('base','In SI base units','Type kg m^2 s^-2 and it becomes kg·m²·s⁻².'),pv]:
+    [f('right','Correct equation','LaTeX, for example E=mc^2'),f('wrong','Dimensionally wrong version','Optional. Used for “Which equation is dimensionally wrong?”, for example E=mc'),pv];
+  pqd.replaceChildren(el('h2',{textContent:(x?'Edit ':'New ')+PQT[t][1]}),el('form',{onsubmit:pqSave},...body,
+    el('div',{className:'row'},x?btn('Delete',pqDel,'b bad'):null,el('span',{style:'flex:1'}),btn('Cancel',pqStop),el('button',{className:'b go',id:'pq-ok',textContent:'Save'}))));
+  prev();pqd.showModal();pqd.querySelector('input,textarea')?.focus()}
+pqd.oncancel=e=>{e.preventDefault();pqStop()};
+async function pqStop(){if(PQE&&JSON.stringify(PQE.d)!==PQE.was&&!await ask('You have unsaved changes. Discard them?','Discard changes'))return;PQE=null;pqd.close()}
+async function pqSave(e){e.preventDefault();const E=PQE,d=E.d,t=E.t,b={type:t};
+  const no=(k,m)=>{$('pq-'+k)?.focus();toast(m);return true};
+  if(t==='event'){const y=+String(d.year).trim();if(!/^-?\d{1,4}$/.test(String(d.year).trim()))return no('year','Write the year as a number.');b.year=y;b.text=d.text.trim();if(!b.text)return no('text','Describe the event.')}
+  if(t==='quantity'){b.dim=d.dim;b.name=d.name.trim();b.value=pnumv(d.value);if(!(b.value>0))return no('value','Write a positive number, for example 1.989e30.');if(!b.name)return no('name','Give the quantity a name.')}
+  if(t==='unit'){b.quantity=d.quantity.trim();b.unit=d.unit.trim();b.base=pbase(d.base);if(!b.quantity)return no('quantity','Name the quantity.');if(!b.base)return no('base','Write the unit in SI base units.')}
+  if(t==='equation'){b.right=d.right.trim();b.wrong=d.wrong.trim();if(!b.right)return no('right','Write the correct equation.')}
+  if(!db)return toast('Not connected to your library yet. Try again shortly.');
+  const ref=E.id?db.doc('physics/'+E.id):db.collection('physics').doc();E.id=ref.id;$('pq-ok').disabled=true;
+  try{await ref.set(b);phys=phys.filter(x=>x.id!==ref.id);phys.push(hwrap(ref.id,b));pbuild();PQE=null;pqd.close();if(NV==='pdata')view();toast('Saved')}
+  catch{$('pq-ok').disabled=false;toast('Saving failed. Try again.')}}
+async function pqDel(){const E=PQE;if(!await ask('Delete this entry? This cannot be undone.','Delete'))return;
+  try{await db.doc('physics/'+E.id).delete();phys=phys.filter(x=>x.id!==E.id);pbuild();PQE=null;pqd.close();if(NV==='pdata')view();toast('Deleted')}catch{toast('Deleting failed. Try again.')}}
+
 /* ---------- backup ---------- */
 $('exp').onclick=async()=>{
   const n=new Date(),day=[n.getFullYear(),n.getMonth()+1,n.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
@@ -1491,20 +1588,20 @@ $('exp').onclick=async()=>{
   for(const{_s,...r}of recs){const g=[];for(const f of r.figures){const data=await pack(f.id);g.push(data?{...f,data}:f)}out.push({...r,figures:g})}
   for(const{_s,...x}of scis){const data=x.photo?await pack(x.photo):null;people.push(data?{...x,photoData:data}:x)}
   const prizes=[];for(const{_s,...x}of[...nobs].sort((a,b)=>a.year-b.year||coll.compare(a.id,b.id))){const g=[];for(const f of x.figures){const data=await pack(f.id);g.push(data?{...f,data}:f)}prizes.push({...x,figures:g})}
-  const data=JSON.stringify({records:out,constants:cons.map(({_s,...k})=>k),scientists:people,nobel:prizes},null,1);
+  const data=JSON.stringify({records:out,constants:cons.map(({_s,...k})=>k),scientists:people,nobel:prizes,physics:[...phys].sort((a,b)=>a.id<b.id?-1:1).map(({_s,...x})=>x)},null,1);
   try{const d=await window.claude?.use('downloads');if(!d)return toast('Downloads are not available in this view.');
     await d.save({filename:`formula-library-${day}.json`,data});if(miss)toast(`Backup saved, but ${miss} of your figures could not be included.`)}catch{toast('The backup was not downloaded.')}};
 $('imp').onclick=()=>$('file').click();
 $('file').onchange=async e=>{
-  const f=e.target.files[0];e.target.value='';if(!f)return;let a,ks,ps,ns;
-  try{const j=JSON.parse(await f.text());a=Array.isArray(j)?j:Array.isArray(j?.records)?j.records:j&&typeof j==='object'&&['constants','scientists','nobel'].some(k=>Array.isArray(j[k]))?[]:null;if(!Array.isArray(a))throw 0;ns=(Array.isArray(j.nobel)?j.nobel:[]).filter(x=>x&&typeof x==='object'&&+x.year>=1901);ks=(Array.isArray(j.constants)?j.constants:[]).filter(x=>x&&typeof x==='object'&&typeof x.name==='string'&&x.name.trim());ps=(Array.isArray(j.scientists)?j.scientists:[]).filter(x=>x&&typeof x==='object'&&typeof x.name==='string'&&x.name.trim());a=a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string'&&x.name.trim())}catch{return toast('That file is not a library backup.')}
-  if(!a.length&&!ks.length&&!ps.length&&!ns.length)return toast('No records found in that file.');
-  if(!db||!loaded||!sloaded||!nloaded)return toast('Not connected to your library yet. Try again shortly.');
-  const id=x=>/^[\w-]{1,100}$/.test(x.id||'')?x.id:null,over=a.filter(x=>id(x)&&recs.some(r=>r.id===x.id)).length+ks.filter(x=>id(x)&&cons.some(r=>r.id===x.id)).length+ps.filter(x=>id(x)&&scis.some(r=>r.id===x.id)).length+ns.filter(x=>id(x)&&nobs.some(r=>r.id===x.id)).length;
-  const what=[a.length?`${a.length} ${a.length===1?'record':'records'}`:'',ks.length?`${ks.length} ${ks.length===1?'constant':'constants'}`:'',ps.length?`${ps.length} ${ps.length===1?'scientist':'scientists'}`:'',ns.length?`${ns.length} Nobel ${ns.length===1?'Prize':'Prizes'}`:''].filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1');
-  const F={records:new Set(a.map(id).filter(Boolean)),constants:new Set(ks.map(id).filter(Boolean)),scientists:new Set(ps.map(id).filter(Boolean)),nobel:new Set(ns.map(id).filter(Boolean))};
-  const secs=m=>m==='all'?['records','constants','scientists','nobel']:m==='eq'?['records']:[],have=()=>({records:recs,constants:cons,scientists:scis,nobel:nobs});
-  const lose=m=>secs(m).map(k=>{const n=have()[k].filter(r=>!F[k].has(r.id)).length;return n?`${n} ${({records:['record','records'],constants:['constant','constants'],scientists:['scientist','scientists'],nobel:['Nobel Prize','Nobel Prizes']})[k][n===1?0:1]}`:''}).filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1');
+  const f=e.target.files[0];e.target.value='';if(!f)return;let a,ks,ps,ns,hs;
+  try{const j=JSON.parse(await f.text());a=Array.isArray(j)?j:Array.isArray(j?.records)?j.records:j&&typeof j==='object'&&['constants','scientists','nobel','physics'].some(k=>Array.isArray(j[k]))?[]:null;if(!Array.isArray(a))throw 0;ns=(Array.isArray(j.nobel)?j.nobel:[]).filter(x=>x&&typeof x==='object'&&+x.year>=1901);hs=(Array.isArray(j.physics)?j.physics:[]).filter(x=>x&&typeof x==='object'&&PQT[x.type]);ks=(Array.isArray(j.constants)?j.constants:[]).filter(x=>x&&typeof x==='object'&&typeof x.name==='string'&&x.name.trim());ps=(Array.isArray(j.scientists)?j.scientists:[]).filter(x=>x&&typeof x==='object'&&typeof x.name==='string'&&x.name.trim());a=a.filter(x=>x&&typeof x==='object'&&typeof x.name==='string'&&x.name.trim())}catch{return toast('That file is not a library backup.')}
+  if(!a.length&&!ks.length&&!ps.length&&!ns.length&&!hs.length)return toast('No records found in that file.');
+  if(!db||!loaded||!sloaded||!nloaded||!hloaded)return toast('Not connected to your library yet. Try again shortly.');
+  const id=x=>/^[\w-]{1,100}$/.test(x.id||'')?x.id:null,over=a.filter(x=>id(x)&&recs.some(r=>r.id===x.id)).length+ks.filter(x=>id(x)&&cons.some(r=>r.id===x.id)).length+ps.filter(x=>id(x)&&scis.some(r=>r.id===x.id)).length+ns.filter(x=>id(x)&&nobs.some(r=>r.id===x.id)).length+hs.filter(x=>id(x)&&phys.some(r=>r.id===x.id)).length;
+  const what=[a.length?`${a.length} ${a.length===1?'record':'records'}`:'',ks.length?`${ks.length} ${ks.length===1?'constant':'constants'}`:'',ps.length?`${ps.length} ${ps.length===1?'scientist':'scientists'}`:'',ns.length?`${ns.length} Nobel ${ns.length===1?'Prize':'Prizes'}`:'',hs.length?`${hs.length} physics ${hs.length===1?'question':'questions'}`:''].filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1');
+  const F={records:new Set(a.map(id).filter(Boolean)),constants:new Set(ks.map(id).filter(Boolean)),scientists:new Set(ps.map(id).filter(Boolean)),nobel:new Set(ns.map(id).filter(Boolean)),physics:new Set(hs.map(id).filter(Boolean))};
+  const secs=m=>m==='all'?['records','constants','scientists','nobel','physics']:m==='eq'?['records']:[],have=()=>({records:recs,constants:cons,scientists:scis,nobel:nobs,physics:phys});
+  const lose=m=>secs(m).map(k=>{const n=have()[k].filter(r=>!F[k].has(r.id)).length;return n?`${n} ${({records:['record','records'],constants:['constant','constants'],scientists:['scientist','scientists'],nobel:['Nobel Prize','Nobel Prizes'],physics:['physics question','physics questions']})[k][n===1?0:1]}`:''}).filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1');
   const mode=await new Promise(res=>{const d=$('idlg');
     $('iwhat').textContent=`The file has ${what}.`+(over?` ${over} of them are already in your library and will be updated to the file’s version.`:'');
     $('i-add').checked=true;
@@ -1514,7 +1611,7 @@ $('file').onchange=async e=>{
     document.querySelectorAll('[name=i-m]').forEach(r=>r.onchange=upd);upd();
     let ok=null;$('iyes').onclick=()=>{ok=document.querySelector('[name=i-m]:checked').value;d.close()};$('ino').onclick=()=>d.close();d.onclose=()=>res(ok);d.showModal()});
   if(!mode)return;
-  const got={records:new Set,constants:new Set,scientists:new Set,nobel:new Set};
+  const got={records:new Set,constants:new Set,scientists:new Set,nobel:new Set,physics:new Set};
   const put=async(k,x,b)=>{const c=db.collection(k),d=id(x)?c.doc(id(x)):c.doc();await d.set(b);got[k].add(d.id)};
   const prev=[...recs.flatMap(r=>r.figures.map(f=>f.id)),...scis.map(x=>x.photo),...nobs.flatMap(r=>r.figures.map(f=>f.id))].filter(Boolean);let n=0;
   const inUse=i=>recs.some(r=>r.figures.some(y=>y.id===i))||scis.some(x=>x.photo===i)||nobs.some(r=>r.figures.some(y=>y.id===i));
@@ -1528,13 +1625,14 @@ $('file').onchange=async e=>{
     for(const x of ks){const{id:_,_s,...b}=kwrap('x',x);await put('constants',x,b);n++}
     for(const x of ps){const{id:_,_s,...b}=swrap('x',x);if(b.photo)b.photo=await unpack(b.photo,x.photoData);await put('scientists',x,b);n++}
     for(const x of ns){const b=nbody(nwrap('x',x));for(const f of b.figures)f.id=await unpack(f.id,(Array.isArray(x.figures)?x.figures:[]).find(y=>y?.id===f.id)?.data);await put('nobel',x,b);n++}
+    for(const x of hs){await put('physics',x,hbody(hwrap('x',x)));n++}
     let gone=0;
     try{for(const k of secs(mode))for(const r of have()[k].filter(r=>!got[k].has(r.id))){await db.doc(k+'/'+r.id).delete();gone++}}
     catch{toast('The file was imported, but some old items could not be deleted. Try again.')}
-    for(const k of secs(mode)){const keep=r=>got[k].has(r.id);if(k==='records')recs=recs.filter(keep);if(k==='constants')cons=cons.filter(keep);if(k==='scientists')scis=scis.filter(keep);if(k==='nobel')nobs=nobs.filter(keep)}
+    for(const k of secs(mode)){const keep=r=>got[k].has(r.id);if(k==='records')recs=recs.filter(keep);if(k==='constants')cons=cons.filter(keep);if(k==='scientists')scis=scis.filter(keep);if(k==='nobel')nobs=nobs.filter(keep);if(k==='physics')phys=phys.filter(keep)}
     if(gone){if(S.sel&&!cur()){S.sel=null;S.v='list'}if(S.sc&&!scis.some(x=>x.id===S.sc))S.sc=null;S.trail=S.trail.filter(t=>recs.some(r=>r.id===t));all();if(S.page!=='eq')view()}
     toast(`Imported ${what}`+(gone?`, and deleted ${gone} old ${gone===1?'item':'items'}`:''));release(prev)}
-  catch{toast(`Stopped after ${n} of ${a.length+ks.length+ps.length+ns.length} items. Import the file again to finish.`)}};
+  catch{toast(`Stopped after ${n} of ${a.length+ks.length+ps.length+ns.length+hs.length} items. Import the file again to finish.`)}};
 
 /* ---------- unsaved draft ---------- */
 const keep=()=>{try{dirty()?localStorage.setItem('formula-library-draft',JSON.stringify(S.edit)):localStorage.removeItem('formula-library-draft')}catch{}};
@@ -1552,18 +1650,23 @@ async function start(d){
     const old=JSON.stringify(cons.map(k=>k.name));cons=s.docs.map(x=>kwrap(x.id,x.data()));
     if(!s.metadata.fromCache||cons.length)cloaded=true;
     if(old!==JSON.stringify(cons.map(k=>k.name))){names();if(!S.edit&&!S.game&&S.page==='eq'&&S.sel)view()}
-    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length;if(S.page==='const')clist();
+    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length&&!phys.length;if(S.page==='const')clist();
   },()=>{});
   db.collection('nobel').onSnapshot(s=>{
     nobs=s.docs.map(x=>nwrap(x.id,x.data()));nloaded=true;nbuild();
-    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length;
+    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length&&!phys.length;
     if(S.page==='nob'&&!S.nd)view();if(S.page==='nobel'&&(NV==='hub'||NGset&&NV==='nobel'))view();
   },()=>{nloaded=true;if(S.page==='nob')view()});
+  db.collection('physics').onSnapshot(s=>{
+    phys=s.docs.map(x=>hwrap(x.id,x.data()));hloaded=true;pbuild();
+    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length&&!phys.length;
+    if(S.page==='nobel'&&(NV==='hub'||NV==='pdata')&&!PQE)view();
+  },()=>{hloaded=true});
   db.collection('scientists').onSnapshot(s=>{
     const old=JSON.stringify(scis.map(k=>k.name));scis=s.docs.map(x=>swrap(x.id,x.data()));
     if(!s.metadata.fromCache)sloaded=true;
     if(old!==JSON.stringify(scis.map(k=>k.name))){names();if(!S.edit&&!S.game&&S.page==='eq'&&(S.sel||!cur()))view()}
-    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length;if(S.page==='sci'){if(S.sc)view();else slist()}
+    $('exp').disabled=!recs.length&&!cons.length&&!scis.length&&!nobs.length&&!phys.length;if(S.page==='sci'){if(S.sc)view();else slist()}
   },()=>{});
   db.collection('records').onSnapshot(s=>{
     const sig=()=>JSON.stringify([cur()||0,recs.map(r=>r.name),cons.map(r=>r.name),scis.map(r=>r.name)]),old=sig();
