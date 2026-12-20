@@ -303,8 +303,8 @@ button.nb.nbl{border:0;cursor:pointer;text-decoration:underline;text-underline-o
 /* ---------- labels column / fold-out ---------- */
 #lside{display:none}
 @media(min-width:1000px){
-  body[data-page=eq]:not([data-game]) #app{grid-template-columns:minmax(220px,280px) minmax(0,1fr) minmax(190px,250px)}
-  body[data-page=eq]:not([data-game]) #lside{display:flex;flex-direction:column;gap:10px;background:var(--side);border-left:1px solid var(--line);overflow-y:auto;padding:12px 12px 24px}
+  body[data-page=eq]:not([data-game]) #app{grid-template-columns:minmax(180px,230px) minmax(220px,280px) minmax(0,1fr)}
+  body[data-page=eq]:not([data-game]) #lside{display:flex;flex-direction:column;gap:10px;background:color-mix(in srgb,var(--side) 60%,var(--bg));border-right:1px solid var(--line);overflow-y:auto;padding:12px 12px 24px}
   #lside>*{flex:none}#lside .lh{font-size:14px;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
   #lside #lq{width:100%;height:40px;padding:0 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
   #lside .fm{gap:4px}#lside .fm span{width:100%}#lside .fm button{flex:1;padding:0 8px}
@@ -316,6 +316,13 @@ button.nb.nbl{border:0;cursor:pointer;text-decoration:underline;text-underline-o
   #tools:not(.lopen) :is(#fm,#lq,#lbls){display:none}
   #tools #fm,#tools #lq{grid-column:1/-1}#tools #lq{height:40px;padding:0 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
   #tools.lopen #lbls{max-height:40vh}}
+</style>
+<style>
+/* ---------- backup buttons at the top of the list ---------- */
+aside .atop{position:sticky;top:0;z-index:2;background:var(--side);border-bottom:1px solid var(--line)}aside #backup{padding:10px 12px 4px;gap:6px 8px}aside .atop #count{padding:4px 16px 8px}
+aside #backup button{min-height:36px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);text-decoration:none;color:var(--ink);font-weight:600}
+aside #backup button:hover:enabled{border-color:var(--ink)}aside #backup button:disabled{opacity:.5}
+aside #backup span{flex-basis:100%;font-size:13px;line-height:1.35}
 </style>
 <div id="app">
 <aside aria-label="Records"><p id="count"><span id="n" role="status">Loading your records…</span><button id="clear" hidden>Clear filters</button></p><ul id="list"></ul>
@@ -1644,7 +1651,9 @@ function ltxt(){const n=S.fl.length,o=$('tools').classList.contains('lopen');lto
 function lfil(){try{const w=norm(lq.value).trim();for(const b of $('lbls').querySelectorAll('.lf'))b.hidden=!!w&&!norm(b.firstChild.textContent).includes(w);ltxt()}catch{}}
 const lwide=matchMedia('(min-width:1000px)');
 function lplace(){if(lwide.matches){ltog.remove();lside.append(lhead,$('fm'),lq,$('lbls'))}else $('tools').append(ltog,$('fm'),lq,$('lbls'));ltxt()}
-$('app').append(lside);lwide.addEventListener('change',lplace);lplace();
+$('app').prepend(lside);
+/* backup buttons at the top of the list, where they stay in reach */
+{const bk=$('backup'),ad=bk.parentNode,top=el('div',{className:'atop'});top.append(bk,$('count'));ad.prepend(top)}lwide.addEventListener('change',lplace);lplace();
 
 /* ---------- backup ---------- */
 $('exp').onclick=async()=>{
